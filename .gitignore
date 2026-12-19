@@ -1,0 +1,5 @@
+# 원본·예전 그림은 저장소 밖(feedback_v3/qr_capture_raw)에 둔다. 실수로 들어와도 올라가지 않게 막는다.
+_capture_logs/
+_old_capture_*/
+_raw*/
+*.raw.png

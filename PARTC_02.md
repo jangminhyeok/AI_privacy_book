@@ -1,0 +1,1549 @@
+# 『AI 시대의 프라이버시와 보안』 참고문헌
+
+이 책을 쓰고 고치는 과정에서 참고한 자료를 장·절 순서로 모았습니다. 각 항목은 "무엇을 확인한 자료인지: 주소" 형식입니다.
+
+- 항목 수: 1403개
+- 링크 확인 기준일: 2026년 10월. 웹 페이지는 이후 바뀌거나 사라질 수 있습니다.
+- 서비스 정책, 메뉴 이름, 가격, 법령은 바뀔 수 있으니 최신 내용은 각 기관과 회사의 공식 안내를 확인해 주세요.
+- 본문에서 직접 인용한 문장의 출처는 책의 각주에도 적었습니다.
+
+## 들어가는 글
+
+- SK텔레콤 개인정보 유출 제재 및 유심정보 유출 규모: https://m.korea.kr/news/policyNewsView.do?newsId=156721774
+- 쿠팡 개인정보 유출 사고 범정부 대응: https://www.kmcc.go.kr/download.do?fileSeq=62344
+- 쿠팡 개인정보 유출 사고 악용 피싱·스미싱 주의: https://www.kmcc.go.kr/download.do?fileSeq=62184
+- 생성형 AI 개발·활용 과정의 개인정보 처리 기준: https://www.korea.kr/briefing/pressReleaseView.do?newsId=156733802
+- 인공지능기본법 시행 및 지원데스크 운영: https://www.korea.kr/news/policyNewsView.do?newsId=148958460
+- EU AI Act 범용 AI 모델 의무 적용: https://digital-strategy.ec.europa.eu/en/factpages/general-purpose-ai-obligations-under-ai-act
+- IBM 2025 데이터 유출 비용 및 AI 보안 거버넌스 보고서: https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications%2C-97-of-which-reported-lacking-proper-ai-access-controls
+- 경찰청 딥페이크 성범죄 대응 및 국제공조: https://www.korea.kr/briefing/pressReleaseView.do?newsId=156674199
+- 디지털 성범죄 피해자 지원 체계 및 AI 기반 삭제지원 고도화: https://www.korea.kr/news/policyNewsView.do?newsId=148939613
+
+## 1장 프라이버시, 왜 AI 시대의 화두인가?
+
+### 01. AI의 눈과 귀: 데이터 없이 못 사는 AI
+
+- GPT-3 학습 데이터 규모 논문: https://arxiv.org/abs/2005.14165
+- LAION-5B 데이터셋 규모 논문: https://arxiv.org/abs/2210.08402
+- Meta 2024년 연차보고서/ARPP: https://financialreports.eu/filings/meta-platforms-inc/annual-report/2024/28907578/
+- ChatGPT 공개 5일 만의 100만 사용자 달성: https://indianexpress.com/article/technology/artificial-intelligence/chatgpt-hit-1-million-users-5-days-vs-netflix-facebook-instagram-spotify-mark-8394119/lite/
+- Meta 투자자 정보: https://investor.atmeta.com
+- Meta 광고 수익: https://investor.atmeta.com/files/doc_financials/2024/q4/Earnings-Presentation-Q4-2024.pdf
+- Meta 2025년 연차보고서/광고 수익: https://materials.proxyvote.com/Approved/30303M/20260401/AR_633982.PDF
+- Alphabet/Google 2025년 Form 10-K 광고 수익: https://s206.q4cdn.com/479360582/files/doc_financials/2025/q4/GOOG-10-K-2025.pdf
+- 삼성전자 ChatGPT 기밀 입력 사고: https://www.economist.com/business/2023/04/13/samsung-workers-leaked-company-secrets-by-using-chatgpt
+- 이코노미스트 “데이터는 새로운 석유” 표제: https://www.economist.com/leaders/2017/05/06/the-worlds-most-valuable-resource-is-no-longer-oil-but-data
+- Clearview AI 얼굴 이미지 데이터베이스 규모: https://www.engadget.com/clearview-ceo-claims-companys-database-of-scraped-images-is-now-30-billion-strong-174921576.html/
+- Amazon Mechanical Turk 서비스 종료 공지(2026-09-30 종료): https://www.mturk.com/
+- AI 시장 규모 추정: https://www.precedenceresearch.com/ai
+- 이코노미스트 “데이터는 새로운 석유” 표제: https://www.realclearmarkets.com/2017/05/06/world039s_most_valuable_resource_is_no_longer_oil_but_data_204238.html
+- Clearview AI 얼굴 이미지 데이터베이스 규모: https://www.reuters.com/technology/clearview-ai-says-its-database-has-30-billion-images-2023-04-03/
+- GPT-3 학습 데이터 규모 논문: https://www.sciencestack.ai/arxiv/2005.14165
+- Meta 2024년 연차보고서/ARPP: https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm
+- Meta 2025년 연차보고서/광고 수익: https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm
+- Alphabet/Google 2025년 Form 10-K 광고 수익: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm
+- Facebook 지역별 ARPU 통계: https://www.statista.com/statistics/251328/facebooks-average-revenue-per-user-by-region/
+- 전 세계 빅데이터 시장 규모 통계: https://www.statista.com/statistics/551501/worldwide-big-data-business-analytics-revenue/
+- ChatGPT 공개 5일 만에 100만 명 돌파(Entrepreneur India): https://india.entrepreneur.com/news-and-trends/internet-sensation-chatgpt-crosses-1-million-users-in-5-days/440390
+- ChatGPT 5일 만에 100만 명 돌파 발표(Tech Startups, 2022-12-05): https://techstartups.com/2022/12/05/chatgpt-crosses-1-million-users-five-days-launch/
+- 서비스별 100만 명 도달 기간 비교 차트(Statista 차트, The Wire 재게재): https://thewire.in/tech/chart-chatgpt-sprints-to-one-million-users
+- 서비스별 100만 명 도달 기간 비교(Colorlib 통계 정리): https://colorlib.com/wp/chatgpt-statistics/
+- GPT-4 학습 데이터 비공개(OpenAI GPT-4 기술 보고서, 2023): https://cdn.openai.com/papers/gpt-4.pdf
+- Stable Diffusion v1-4의 LAION 데이터 사용(Hugging Face 모델 카드): https://huggingface.co/CompVis/stable-diffusion-v1-4
+- LAION-5B 아동 성착취물 발견과 배포 중단(Engadget, 2023-12): https://www.engadget.com/researchers-found-child-abuse-material-in-the-largest-ai-image-generation-dataset-154006002.html
+- 클리어뷰 AI 이미지 수집 규모(Silicon Republic, 2024-09-04): https://siliconrepublic.com/?p=1092651
+- 클리어뷰 AI 공식 홈페이지의 수집 규모 표기: https://www.clearview.ai/
+- 클리어뷰 AI 300억 장 보도(BBC, 2023-03-27): https://www.bbc.com/news/technology-65057011
+- 네덜란드 개인정보 감독기구의 클리어뷰 AI 과징금(NOS, 2024-09-03): https://nos.nl/l/2535700
+- 클리어뷰 AI 네덜란드 과징금(TechCrunch, 2024-09-03): https://techcrunch.com/2024/09/03/clearview-ai-hit-with-its-largest-gdpr-fine-yet-as-dutch-regulator-considers-holding-execs-personally-liable
+- IDC 2019년 빅데이터·분석 시장 2022년 전망치(Business Wire, 2019-04-04): https://www.businesswire.com/news/home/20190404005662/en/IDC-Forecasts-Revenues-Big-Data-Business-Analytics
+- IDC 빅데이터·분석 지출 전망 수정(Business Wire, 2021-08-17): https://www.businesswire.com/news/home/20210817005182/en/
+- IDC 2023년 AI 중심 시스템 지출 전망(2023-03-07): https://www.idc.com/resource-center/press-releases/worldwide-spending-on-ai-centric-systems-forecast-to-reach-154-billion-in-2023-according-to-idc/
+- 구글은 개인정보를 판매하지 않는다는 처리방침 문구(Google Privacy Policy): https://policies.google.com/privacy?hl=en
+- 메타 2023년 4분기 지역별 이용자당 매출(Earnings Presentation): https://investor.atmeta.com/files/doc_financials/2023/q4/Earnings-Presentation-Q4-2023.pdf
+- 구글 내 광고 센터에서 맞춤형 광고 조정(구글 도움말): https://support.google.com/My-Ad-Center-Help/answer/12155451
+
+### 02. 프라이버시란 무엇인가
+
+- Helen Nissenbaum 맥락적 무결성 이론: https://crypto.stanford.edu/portia/papers/RevnissenbaumDTP31.pdf
+- Helen Nissenbaum Privacy as Contextual Integrity 논문: https://digitalcommons.law.uw.edu/wlr/vol79/iss1/10/
+- GDPR 정보주체 권리 조문: https://gdpr-info.eu/chapter-3/
+- Warren·Brandeis 프라이버시권 논문: https://groups.csail.mit.edu/mac/classes/6.805/articles/privacy/Privacy_brand_warr2.html
+- 영국 ICO 문서 메타데이터 안내: https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/foi-and-eir/freedom-of-information-and-environmental-information-regulations/metadata-in-documents/
+- 모자이크 효과 개념: https://interparestrustai.org/terminology/term/mosaic%20effect
+- Helen Nissenbaum 맥락적 무결성 이론: https://nissenbaum.tech.cornell.edu/papers/Contextual%20Integrity%20Up%20and%20Down.pdf
+- Helen Nissenbaum 맥락적 무결성 이론: https://nissenbaum.tech.cornell.edu/papers/H.%20Nissenbaum%2C%20_Privacy%20as%20Contextual%20Integrity.pdf
+- 칼 뉴포트 Digital Minimalism 서지: https://openlibrary.org/books/OL37845644M/Digital_Minimalism
+- Alan Westin Privacy and Freedom 서지: https://openlibrary.org/books/OL47020454M/Privacy_and_freedom
+- Alan Westin Privacy and Freedom 서지: https://openlibrary.org/works/OL4083191W/Privacy_and_freedom
+- Daniel Solove 프라이버시 개념 분류 논문: https://scholarship.law.vanderbilt.edu/vlr/vol63/iss5/1/
+- Helen Nissenbaum 맥락적 무결성 이론: https://theory.stanford.edu/~jcm/papers/barth-datta-mitchell-nissenbaum-2006.pdf
+- Warren·Brandeis 프라이버시권 논문: https://www.brandeis.edu/now/2013/july/privacy.html
+- Target 임신 예측 광고 사례: https://www.forbes.com/sites/kashmirhill/2012/02/16/how-target-figured-out-a-teen-girl-was-pregnant-before-her-father-did/
+- Warren·Brandeis 프라이버시권 논문: https://www.gutenberg.org/cache/epub/37368/pg37368-images.html
+- Warren·Brandeis 프라이버시권 논문 JSTOR 원자료: https://www.jstor.org/stable/i256795
+- Alan Westin Privacy and Freedom 인용 자료: https://www.ncbi.nlm.nih.gov/books/NBK236546/
+- 워런·브랜다이스 집필 동기 일화 반박(배런 1979 강의 자료, Pomona; 2026-10-25 재확인 시 404): https://carneades.pomona.edu/2016-Law/24.WarrenBrandeis.html
+- 워런·브랜다이스 집필 배경 재검토(가이다 2008, SSRN): https://papers.ssrn.com/abstract=1026680
+- 「대한민국헌법」 제17조(WIPO Lex 게시본): https://www.wipo.int/wipolex/zh/text/497855
+- 「대한민국헌법」 제17조(국가법령정보센터 조문 링크): https://www.law.go.kr/LSW/LsiJoLinkP.do?docType=JO&lsNm=대한민국헌법&joNo=001700
+- 헌법재판소 99헌마513 등 개인정보자기결정권 결정 요지(bigcase.ai): https://bigcase.ai/cases/헌법재판소/99헌마513,2004헌마190(병합)
+- 헌법재판소 99헌마513 등 결정문(국가법령정보센터): https://www.law.go.kr/LSW/detcInfoP.do?detcSeq=137747
+- 독일 인구조사 판결 30주년 해설(netzpolitik.org, 2013): https://netzpolitik.org/2013/alles-gute-zum-30-geburtstag-des-volkszaehlungsurteils/
+- 독일 연방헌법재판소 인구조사 판결 BVerfGE 65, 1(베른대 DFR): https://www.servat.unibe.ch/dfr/bv065001.html
+- 앨런 웨스틴 『프라이버시와 자유』의 정의(TeachPrivacy): https://teachprivacy.com/alan-westin-privacy-and-freedom/
+- 앨런 웨스틴 직함과 경력(《보스턴글로브》 부고, 2013-02-23): https://www.bostonglobe.com/metro/obituaries/2013/02/23/alan-westin-information-age-scholar-privacy-dies/Y9dGJ1UHcGR1vw4zTFgtAN/story.html
+- 니센바움 맥락적 무결성 개념(Wikipedia): https://en.wikipedia.org/wiki/Contextual_integrity
+- 니센바움 맥락적 무결성 5요소(Barth·Datta·Mitchell·Nissenbaum 2006): https://nissenbaum.tech.cornell.edu/papers/Privacy%20and%20Contextual%20Integrity%20-%20Frameworks%20and%20Applications.pdf
+- FTC 베터헬프 건강 정보 광고 공유 금지 최종 명령(2023-07): https://www.ftc.gov/news-events/news/press-releases/2023/07/ftc-gives-final-approval-order-banning-betterhelp-sharing-sensitive-health-data-advertising
+- 소셜 미디어 데이터로 우울증 예측 연구(ICWSM 2013): https://ojs.aaai.org/index.php/ICWSM/article/view/14432
+- 타겟 임신 예측 일화의 경위(KDnuggets, 2014-05): https://www.kdnuggets.com/2014/05/target-predict-teen-pregnancy-inside-story.html
+- 타겟 임신 예측 보도(Vice): https://vice.com/en/article/target-knows-you-re-pregnant
+- 메타 민감 주제 광고 타기팅 옵션 삭제(NBC News): https://www.nbcnews.com/news/amp/rcna5029
+- 메타 'Removing Certain Ad Targeting Options' 공식 발표: https://www.facebook.com/business/news/removing-certain-ad-targeting-options-and-expanding-our-ad-controls
+
+### 03. AI 시대의 프라이버시, 무엇이 다를까
+
+- Retorio 영상면접 AI 평가 편향 실험: https://interaktiv.br.de/ki-bewerbung/en/
+- 컴퓨터 기반 성격 판단 연구: https://news.stanford.edu/stories/2015/01/personality-computer-knows-011215
+- 신용카드 거래 데이터 재식별 연구: https://phys.org/news/2015-01-anonymous-credit-card-isnt.html
+- 컴퓨터 기반 성격 판단 연구: https://pmc.ncbi.nlm.nih.gov/articles/PMC4313801/
+- HBS/Accenture hidden workers 채용 필터링 보고서: https://www.hbs.edu/managing-the-future-of-work/Documents/research/hiddenworkers09032021.pdf
+- 개인정보 보호법 제37조의2 자동화된 결정에 대한 정보주체 권리: https://www.law.go.kr/LSW/lsLinkCommonInfo.do?ancYnChk=&chrClsCd=010202&lsJoLnkSeq=1029334889
+- Amazon 채용 AI 성별 편향 사례: https://www.investing.com/news/stock-market-news/amazon-scraps-secret-ai-recruiting-tool-that-showed-bias-against-women-1637988
+- 신용카드 익명 데이터 재식별 Nature 보도: https://www.nature.com/articles/nature.2015.16817
+- 최신 AI/프라이버시 학술 연구: https://www.nature.com/articles/s41586-025-09422-z
+- 시공간 위치 데이터 4점 식별 연구: https://www.nature.com/articles/srep01376
+- Facebook Likes 성향 추론 연구: https://www.pnas.org/doi/10.1073/pnas.1218772110
+- 컴퓨터 기반 성격 판단 연구: https://www.pnas.org/doi/10.1073/pnas.1418680112
+- 정치 마이크로타겟팅 설득 효과 연구: https://pmc.ncbi.nlm.nih.gov/articles/PMC10288628/
+- 숏폼 영상 문제적 사용과 보상 체계 연구: https://pmc.ncbi.nlm.nih.gov/articles/PMC9431021/
+- COMPAS 재범 위험 예측 편향: https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm
+- COMPAS 재범 위험 예측 편향: https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing
+- 필터 버블과 추천 시스템 체계적 검토: https://arxiv.org/abs/2307.01221
+- Amazon 채용 AI 편향 Reuters 보도: https://www.reuters.com/article/world/insight-amazon-scraps-secret-ai-recruiting-tool-that-showed-bias-against-women-idUSKCN1MK0AG/
+- Facebook Likes 성향 추론 연구: https://www.sciencedaily.com/releases/2013/03/130311151110.htm
+- Retorio 영상면접 AI 평가 편향 실험: https://www.technologyreview.com/2021/07/07/1027916/we-tested-ai-interview-tools/
+- Amazon 채용 AI 성별 편향 사례: https://www.theguardian.com/technology/2018/oct/10/amazon-hiring-ai-gender-bias-recruiting-engine
+- 스위니 재식별 연구 프로젝트 페이지(Data Privacy Lab): https://dataprivacylab.org/projects/identifiability
+- 위치 데이터 4개 지점으로 95% 고유 식별(드 몽조예 외 2013, PMC 사본): https://pmc.ncbi.nlm.nih.gov/articles/PMC3607247
+- 위치 데이터 고유성 연구 루뱅대 저장소 사본: https://research.dial.uclouvain.be/handle/2078.5/254832
+- 「개인정보 보호법」 제28조의2 가명정보 처리 해설(korea.legal): https://korea.legal/wiki/개인정보-보호법-제28조의2/
+- 「개인정보 보호법」 제28조의5 재식별 금지 해설(korea.legal): https://korea.legal/wiki/개인정보-보호법-제28조의5/
+- 속성 추론 공격 용어 사용 예(arXiv 2306.02488): https://arxiv.org/pdf/2306.02488
+- 속성 추론 공격 초기 연구 예(WWW 2009): https://archives.iw3c2.org/www2009/proceedings/pdf/p531.pdf
+- '좋아요'로 성별·인종·정당 등 예측 정확도(코신스키 외 2013, PMC 사본): https://pmc.ncbi.nlm.nih.gov/articles/PMC3625324/
+- 「개인정보 보호법」 제37조의2 자동화된 결정 해설(itwiki): https://www.itwiki.kr/w/개인정보_보호법_제37조의2
+- 자동화된 결정 대응권 해설(화우 뉴스레터, 2024-05-27): https://www.hwawoo.com/newsletter/2024_05_27/240527_k_t.pdf
+- COMPAS 개발사 노스포인트(현 equivant)의 반론: https://www.equivant.com/?p=2091
+- COMPAS 공정성 논쟁 사례 자료(CUNY Manifold): https://cuny.manifoldapp.org/read/case-study-compas-and-the-fairness-wars-auditing-the-algorithm-yourself/
+- 숏폼과 도파민 설명의 과장 지적(The White Hatter): https://www.thewhitehatter.ca/post/dopamine-facts-vs-fear
+- '둠스크롤링' 사전 정의(메리엄-웹스터): https://www.merriam-webster.com/dictionary/doomscrollers
+- '둠스크롤링' 용어 설명(Wikipedia): https://en.wikipedia.org/wiki/Doomscrolling
+- 필터 버블 개념과 실증 논쟁(Internet Policy Review): https://policyreview.info/node/1426
+- 민감정보의 법적 의미와 유형 해설(nepla.ai): https://www.nepla.ai/wiki/it-정보-방송통신/개인정보-위치정보-신용정보/민감정보의-처리/민감정보의-의미와-유형-0vyn50d38d7p
+- 생체정보 처리 관련 보도(보안뉴스): https://m.boannews.com/html/detail.html?idx=93185
+- equivant Court, 회사 연혁(2024-08-28): https://equivant-court.com/the-history-of-equivant-a-story-of-growth-and-a-commitment-to-simplify-justice/
+- 《주간경향》, 『생각 조종자들』 소개(2011): https://weekly.khan.co.kr/article/201110181708521
+
+### 04. AI, 선을 넘다: 우리의 일상에 파고든 위협
+
+- 삼성전자 ChatGPT 입력 사고 보도(《이코노미스트》, 2023-03-30): https://economist.co.kr/article/view/ecn202303300057
+- AI 사고 통계 보도: https://aimatters.co.kr/news-report/ai-report/23652/
+- 이루다 개인정보 활용 논란: https://cm.asiae.co.kr/en/article/2021042814082560131
+- 이루다 개인정보 활용 논란: https://en.yna.co.kr/view/AEN20210428009552315
+- Stanford AI Index AI 사고 통계: https://hai.stanford.edu/ai-index/2025-ai-index-report/responsible-ai
+- Stanford 2025 AI Index 전체 보고서: https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf
+- 섀도우 AI와 직장 내 생성형 AI 사용 조사: https://info.menlosecurity.com/rs/281-OWV-899/images/How-AI-Is-Shaping-the-Modern-Workspace_Report.pdf
+- Cisco 생성형 AI 개인정보·보안 조사: https://investor.cisco.com/news/news-details/2024/More-than-1-in-4-Organizations-Banned-Use-of-GenAI-Over-Privacy-and-Data-Security-Risks---New-Cisco-Study/default.aspx
+- 방송사 뉴스 콘텐츠 AI 학습 소송 및 AI 저작권 협의체: https://news.mbc.co.kr/replay/2025/nwdesk/article/6735852_36799.html
+- GenAI 관련 DLP 사고 증가와 Shadow AI 위험: https://www.paloaltonetworks.com/cyberpedia/what-is-shadow-ai
+- 섀도우 AI와 직장 내 생성형 AI 사용 조사: https://sea.peoplemattersglobal.com/news/technology/ai-data-leaks-soar-as-employees-bypass-company-rules-45605
+- 삼성전자 ChatGPT 기밀 입력 사고: https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak/
+- 이루다 개인정보 무단 활용 손해배상 판결 보도: https://v.daum.net/v/20250715220227857
+- 삼성전자 ChatGPT 기밀 입력 사고: https://www.bloomberg.com/news/articles/2023-05-02/samsung-bans-staff-s-ai-use-after-spotting-chatgpt-data-leak
+- 삼성전자 ChatGPT 기밀 입력 사고: https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-chatgpt-for-staff-after-misuse-of-chatbot.html
+- 이루다 손해배상 판결 보도: https://www.fnnews.com/news/202507151706481204
+- 섀도우 AI와 직장 내 생성형 AI 사용 조사: https://www.gallup.com/workplace/701195/frequent-workplace-continued-rise.aspx
+- 이루다 개인정보 활용 논란: https://www.hankyung.com/article/2021012235291
+- 섀도우 AI와 직장 내 생성형 AI 사용 조사: https://www.infosecurity-magazine.com/news/gartner-40-firms-hit-shadow-ai/
+- 섀도우 AI와 직장 내 생성형 AI 사용 조사: https://www.itpro.com/technology/artificial-intelligence/gartner-says-40-percent-of-enterprises-will-experience-shadow-ai-breaches-by-2030-educating-staff-is-the-key-to-avoiding-disaster
+- 섀도우 AI와 직장 내 생성형 AI 사용 조사: https://www.okta.com/pt-br/newsroom/articles/how-csuite-leaders-are-taming-shadow-ai/
+- 삼성전자 ChatGPT 기밀 입력 사고: https://www.tomshardware.com/news/samsung-fab-workers-leak-confidential-data-to-chatgpt
+- 이루다 개인정보 활용 논란: https://zdnet.co.kr/view/?no=20210112150842
+- 이루다 2020년 12월 출시와 서비스 구조(CIO Korea): https://www.cio.com/article/3523119/
+- 이루다 논란과 출시 경위(뉴시스, 2021-01-15): https://www.newsis.com/view/NISX20210115_0001306849
+- 스캐터랩 약 60만 명 카카오톡 대화 94억 건 수집(바이라인네트워크, 2021-04-29): https://byline.network/2021/04/29-101
+- 개인정보위 스캐터랩 처분 내용(아이뉴스24, 2021-04-28): https://www.inews24.com/view/1362652
+- 이루다 1심 판결 해설(서울동부지법 2021가합104007, 넵플라): https://www.nepla.ai/wiki/it-정보-방송통신/개인정보-위치정보-신용정보/-사례분석-이루다-ai-1심-판결-해설-개인정보·민감정보-무단-ai-학습-서울동부지방법원-2021가합104007-판결-6349gplp29zx
+- 이루다가 실명·주소를 말한 사례 보도(경향신문, 2021-01-11): https://www.khan.co.kr/article/202101111730001
+- 이루다 앱 삭제와 데이터 처리 보도(뉴시스, 2021-01-22): https://mobile.newsis.com/view/NISX20210122_0001314853
+- 생성형 AI 관련 데이터 보안 사고 증가 보고서(팔로알토 네트웍스 State of GenAI 2025): https://www.paloaltonetworks.com/resources/research/state-of-genai-2025
+- 베리타스 국내 직장인 생성형 AI 인식 조사(바이라인네트워크, 2024-02-22): https://byline.network/2024/02/22-310
+- 가트너 섀도우 AI 조사(69%, 2030년 40% 이상, 2025-11-19): https://www.gartner.com/en/newsroom/press-releases/2025-11-19-gartner-identifies-critical-genai-blind-spots-that-cios-must-urgently-address0
+- ChatGPT 학습 데이터 추출 연구 보도(Dark Reading): https://www.darkreading.com/cyber-risk/researchers-simple-technique-extract-chatgpt-training-data
+- ChatGPT 대화 삭제·보관 안내(오픈AI 도움말): https://help.openai.com/en/articles/8809935-deleting-and-archiving-chats-in-chatgpt
+
+### 05. 프라이버시 패러독스: 알면서도 누르는 전체 동의
+
+- 다크패턴 유형 및 규제 자료: https://blog.raidboxes.io/en/security/dark-patterns/
+- 카카오페이·알리페이 개인정보 제공 및 제재: https://cm.asiae.co.kr/en/article/2025012307523624301
+- Roach Motel 다크패턴 개념: https://en.wikipedia.org/wiki/Roach_Motel
+- 카카오페이·알리페이 개인정보 제공 의혹 보도: https://en.yna.co.kr/view/AEN20240813003351320
+- 카카오페이·알리페이 개인정보 제공 의혹 보도: https://koreajoongangdaily.joins.com/news/2024-08-13/business/industry/Kakao-Pay-violated-personal-data-laws-in-bid-to-get-on-Apple-App-store-FSS/2111876
+- 쿠팡 개인정보 유출 사건 보도: https://en.yna.co.kr/view/AEN20251209006652315
+- 프라이버시 패러독스 연구: https://firstmonday.org/ojs/index.php/fm/article/view/1394
+- 손전등 제품/권한 사례 보조 자료: https://images.thdstatic.com/catalog/pdfImages/bc/bcd0691d-4840-4157-9e9a-1c143a4f7263.pdf
+- OECD 다크패턴 정책 보고서: https://one.oecd.org/document/DSTI/CP%282021%2912/FINAL/en/pdf
+- 프라이버시 패러독스 연구: https://shiftleft.com/mirrors/www.hpl.hp.com/techreports/2001/HPL-2001-49.html
+- 프라이버시 패러독스 연구: https://shiftleft.com/mirrors/www.hpl.hp.com/techreports/2001/HPL-2001-49.pdf
+- 쿠팡 개인정보 유출 사건 TechCrunch 보도: https://techcrunch.com/2025/12/01/koreas-coupang-says-data-breach-exposed-nearly-34m-customers-personal-information/
+- 학습된 무력감 개념: https://www.britannica.com/science/learned-helplessness
+- 한국소비자원 온라인 쇼핑몰 다크패턴 실태조사: https://www.kca.go.kr/kca/sub.do?menukey=5084&mode=view&no=1003584350
+- LinkedIn 스팸 초대 소송 합의 보도: https://time.com/4062519/linkedn-spam-settlement/
+- 다크패턴 전자상거래법 규제 시행 보도: https://v.daum.net/v/20250213164017425
+- 다크패턴 Bait and Switch 유형: https://www.deceptive.design/types/bait-and-switch
+- 다크패턴 Privacy Zuckering 유형: https://www.deceptive.design/types/privacy-zuckering
+- 숙박 플랫폼 숨은 비용·다크패턴 사례: https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01321846638986336
+- 이데일리 개인정보·다크패턴 보도: https://www.edaily.co.kr/news/read?newsId=01095526629211936&mediaCodeNo=257
+- 이데일리 개인정보·다크패턴 보도: https://www.edaily.co.kr/news/read?newsId=02391126638891872
+- 이투데이 개인정보·플랫폼 규제 보도: https://www.etoday.co.kr/news/view/2020640
+- 숙박 플랫폼 숨은 비용·다크패턴 사례: https://www.etoday.co.kr/news/view/2299540
+- 다크패턴 유형 및 규제 자료: https://www.ftc.gov/reports/bringing-dark-patterns-light
+- 숙박 플랫폼 숨은 비용·다크패턴 사례: https://www.kfcf.or.kr/news/news/read.do?no=2596
+- 국민일보 프라이버시 패러독스 보도: https://www.kmib.co.kr/article/view.asp?arcid=0018842269
+- 공정거래위원회 전자상거래법 시행령·시행규칙 개정: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=43795&pageIndex=1&pageUnit=10&searchCnd=all&searchCtgry=01%2C02
+- 공정거래위원회 6개 유형 온라인 다크패턴 규제 문답서: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=43802&pageIndex=1&pageUnit=10&rltnNttSn=43750&searchCnd=all&searchViolt=000002
+- LinkedIn 연락처 초대 소송 보도: https://www.theguardian.com/technology/2015/oct/07/linkedin-lawsuit-add-connection-feature
+
+### 06. 희망은 있을까: 지금 시작하는 보안 응급처치
+
+- 건강·당뇨 관심사 광고 세그먼트: https://adsdatadirect.com/case-studies/ads-diabetes-fact-sheet/
+- 건강·당뇨 관심사 광고 세그먼트: https://listgiant.com/lists/health-nutrition/diabetics/
+- 건강·당뇨 관심사 광고 세그먼트: https://www.healthyads.com/first-party-data/diabetes-audience-segment/
+
+## 2장 나도 모르게 수집된 데이터, AI 연료가 되다
+
+### 01. 공짜 점심은 없다, 무료 서비스와 맞바꾼 나의 일상
+
+- Andrew Lewis “무료 서비스의 대가는 사용자 데이터” 인용 출처: https://www.metafilter.com/95152/Userdriven-discontent#3256046
+- DuckDuckGo 검색·브라우징 개인정보 보호: https://duckduckgo.com/duckduckgo-help-pages/privacy/web-tracking-protections/what-is-tracking/
+- Uber 배터리 잔량·가격 차별 논란: https://fortune.com/2026/04/23/amex-uber-fares-charge-more-higher-gift-cards-battery-low/
+- Niantic 스폰서 위치 광고 공식 발표: https://nianticlabs.com/news/sponsored_loc/
+- Pokemon Go 스폰서 위치 광고 보도: https://techcrunch.com/2019/11/06/niantic-will-soon-open-pokemon-gos-sponsored-location-system-to-small-businesses/
+- Facebook 감정 추론 특허 분석: https://www.cbinsights.com/research/facebook-emotion-patents-analysis/
+- Facebook 감정 추적 특허 보도: https://www.digitaltrends.com/social-media/facebook-patents-emotion-tracking/
+- Pokemon Go·Starbucks 제휴 보도: https://www.engadget.com/2016-12-08-pokemon-go-starbucks.html
+- 데이터 브로커 산업 및 규제 자료: https://www.ftc.gov/reports/data-brokers-call-transparency-accountability-report-federal-trade-commission-may-2014
+- 부록 참고도서·기관 소개: https://www.hachettebookgroup.com/titles/shoshana-zuboff/the-age-of-surveillance-capitalism/9781610395694/?lens=publicaffairs
+- 키보드 입력 패턴 기반 감정 인식 연구: https://www.researchgate.net/publication/49592761_Recognising_Emotions_from_Keyboard_Stroke_Pattern
+- Uber 배터리 잔량·가격 차별 논란: https://www.vice.com/en/article/uber-surge-pricing-phone-battery/
+- Pokemon Go·McDonalds 스폰서 위치 보도: https://www.wired.com/story/pokemon-gos-first-sponsored-location-will-be-mcdonalds-in-japan
+- 유발 하라리·트리스탄 해리스 인간 해킹 대담: https://www.wired.com/video/watch/yuval-harari-tristan-harris-humans-get-hacked
+- Uber 배터리 잔량·가격 차별 논란: https://www.wvpe.org/economy-innovation/2016-05-17/this-is-your-brain-on-uber
+
+### 02. 아무도 읽지 않는 개인정보 처리방침의 함정
+
+- GDPR 공식 정보 포털: https://gdpr-info.eu/
+- 개인정보 처리방침 읽기 비용 연구 초안: https://lorrie.cranor.org/pubs/readingPolicyCost-authorDraft.pdf
+- OpenAI 공식 정책 문서 - row privacy policy: https://openai.com/policies/row-privacy-policy/
+- Google Photos 사진 위치정보 확인·편집 도움말: https://support.google.com/photos/answer/6153599
+- Amazon Alexa 음성 검수 보도: https://www.cnbc.com/2019/04/10/amazon-has-thousands-of-people-listening-to-snippets-of-alexa-chats.html
+- Meta/Facebook 공식 약관·정책 - technology terms: https://www.facebook.com/legal/technology_terms
+- Meta/Facebook 공식 약관·정책 - privacy policy: https://www.facebook.com/privacy/policy/
+- Amazon Alexa 음성 검수 보도: https://www.geekwire.com/2019/amazon-confirms-employees-listen-alexa-conversations-help-improve-digital-assistant/
+- Amazon Alexa 음성 검수 보도: https://www.macrumors.com/2019/04/10/amazon-employees-alexa-voice-recordings/
+- Facebook·Google 개인정보 처리방침 분석 보도: https://www.nytimes.com/2019/06/12/opinion/facebook-google-privacy-policies.html
+- Facebook·Google 개인정보 처리방침 분석 보도: https://www.nytimes.com/interactive/2019/06/12/opinion/facebook-google-privacy-policies.html
+- 개인정보 처리방침 읽기 소요 시간 보도: https://www.theatlantic.com/technology/archive/2012/03/reading-the-privacy-policies-you-encounter-in-a-year-would-take-76-work-days/253851/
+- TikTok 개인정보 처리방침: https://www.tiktok.com/legal/page/row/privacy-policy/en
+- TikTok 개인정보 처리방침: https://www.tiktok.com/legal/page/us/privacy-policy/en
+- Terms and Conditions May Apply 다큐멘터리 정보: https://www.yidio.com/movie/terms-and-conditions-may-apply/40136
+
+### 03. 쿠키와 픽셀: 웹 브라우저의 추적 도구
+
+- 초음파 신호 기반 교차기기 추적 광고 보도: https://arstechnica.com/tech-policy/2015/11/beware-of-ads-that-use-inaudible-sound-to-link-your-phone-tv-tablet-and-pc/
+- 쿠키·픽셀·온라인 추적 기술: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies
+- 영국 ICO 애드테크·실시간 입찰 보고서: https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2019/06/update-report-into-adtech-and-real-time-bidding/
+- Google Privacy Sandbox 보고서 - report 2024 q2 q3: https://privacysandbox.google.com/overview/feedback/report-2024-q2-q3
+- Google Campaign Manager 360 추적 태그 도움말: https://support.google.com/campaignmanager/answer/2839090
+- 쿠키·픽셀·온라인 추적 기술: https://support.google.com/google-ads/answer/2454000/about-remarketing-setup?hl=en-gb
+- 쿠키·픽셀·온라인 추적 기술: https://support.google.com/google-ads/answer/7548399
+- 쿠키·픽셀·온라인 추적 기술: https://support.mozilla.org/en-US/kb/third-party-cookies-firefox-tracking-protection
+- EFF 브라우저 지문 고유성 연구 자료: https://coveryourtracks.eff.org/static/browser-uniqueness.pdf
+- EFF Panopticlick 브라우저 지문 연구: https://www.eff.org/deeplinks/2010/05/every-browser-unique-results-fom-panopticlick
+- 쿠키·픽셀·온라인 추적 기술: https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/
+- 캔버스 핑거프린팅 등 지속 추적 기술 연구: https://collaborate.princeton.edu/en/publications/the-web-never-forgets-persistent-tracking-mechanisms-in-the-wild
+- 쿠키·픽셀·온라인 추적 기술: https://www.axios.com/2024/07/22/google-chrome-keeps-cookie-policy
+- FTC Silverpush 코드 사용 앱 개발자 경고서: https://www.ftc.gov/news-events/news/press-releases/2016/03/ftc-issues-warning-letters-app-developers-using-silverpush-code
+- FTC 교차기기 추적 보고서: https://www.ftc.gov/system/files/documents/reports/cross-device-tracking-federal-trade-commission-staff-report-january-2017/ftc_cross-device_tracking_report_1-23-17.pdf
+- Target 임신 예측 마케팅 사례 NYT 보도: https://www.nytimes.com/2012/02/19/magazine/shopping-habits.html
+- 쿠키·픽셀·온라인 추적 기술: https://www.techspot.com/news/107649-google-abandons-plans-phase-out-third-party-cookies.html
+- 지메일 이미지 표시 설정(Gmail 고객센터): https://support.google.com/mail/answer/145919
+- 지메일 이미지 프록시 변경의 영향(Threatpost, 2013): https://threatpost.com/gmail-image-proxy-changes-have-privacy-security-implications/103192
+- 애플 메일 개인정보 보호 발표(애플 보도자료, 2021-06-07): https://apple.co/3g7uhv8
+- iOS 15 메일 개인정보 보호와 추적 픽셀(MacRumors, 2021-06-10): https://www.macrumors.com/2021/06/10/ios-15-mail-privacy-protection-tracking-pixels/
+- 쿠키 동기화 개념 해설(Ad Tech Explained): https://adtechexplained.com/cookie-syncing-explained/
+- 구글 2020년 크롬 서드 파티 쿠키 단계적 폐지 계획(TechCrunch, 2020-01-14): https://techcrunch.com/2020/01/14/google-wants-to-phase-out-support-for-third-party-cookies-in-chrome-within-two-years
+- 크롬 서드 파티 쿠키 폐지 연기(9to5Google, 2024-04-24): https://9to5google.com/2024/04/24/chrome-third-party-cookies-delay/
+- 프라이버시 샌드박스 기술 후속 계획(Privacy Sandbox 블로그, 2025-10-17): https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies
+- 배터리 상태 API와 파이어폭스 기능 제거(UCL, 2016-11): https://www.ucl.ac.uk/news/headlines/2016/nov/firefox-disables-loophole-allows-sites-track-users-battery-status
+- Battery Status API 지원 현황(MDN): https://developer.mozilla.org/en-US/docs/Web/API/Battery_Status_API
+- 브라우저 지문의 고유성 대규모 측정(Gómez-Boix 외, WWW 2018): https://hal.archives-ouvertes.fr/hal-01718234
+- 캔버스 핑거프린팅 원리 회고(Princeton CITP, 2016): https://blog.citp.princeton.edu/2016/01/12/retrospective-look-at-canvas-fingerprinting/
+- 사파리 26.0 핑거프린팅 방어 기능(WebKit): https://webkit.org/blog/17333/webkit-features-in-safari-26-0/
+- 파이어폭스 핑거프린팅 방어(Mozilla 블로그, 2025-11-10): https://blog.mozilla.org/en/firefox/fingerprinting-protections/
+- 브레이브 핑거프린팅 방어 2.0(Brave): https://brave.com/privacy-updates/4-fingerprinting-defenses-2.0/
+- 구글 광고 정책의 핑거프린팅 허용에 대한 영국 ICO 입장(2024-12): https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/12/our-response-to-google-s-policy-change-on-fingerprinting
+- 초음파 비콘 추적 연구와 가청 주파수(Arp 외, IEEE EuroS&P 2017): https://vamos.mlsec.org/docs/2017a-eurosp.pdf
+- 안드로이드 9 백그라운드 센서·마이크 제한(Android 9 동작 변경): https://developer.android.com/about/versions/pie/android-9.0-changes-all
+- 파이어폭스 2022년 서드 파티 쿠키 정책(Mozilla 연간 리뷰): https://blog.mozilla.org/en/mozilla/our-firefox-2022-year-in-review/
+- 구글, 프라이버시 샌드박스 일정 갱신(2021-06, 2022-07): https://blog.google/products/chrome/updated-timeline-privacy-sandbox-milestones/
+- 구글, 프라이버시 샌드박스 일정 갱신(2021-06, 2022-07): https://blog.google/products/chrome/update-testing-privacy-sandbox-web/
+- 《더 레지스터》, 쿠키 폐지 연기(2024-04-24): https://www.theregister.com/2024/04/24/google_delays_cookie_cull/
+
+### 04. 데이터 브로커: 우리의 정보를 사고파는 거래상
+
+- 인천연구원 데이터 브로커 보고서: https://hanzhong.ii.re.kr/base/linked/report/preview?atchSeq=1&boardNo=15768&div=A1&projcd=1023GH0043&seq=3
+- IAB 실시간 입찰·애드테크 보고서: https://iab.hu/wp-content/uploads/2019/07/adtech-real-time-bidding-report-201906.pdf
+- IAB 광고기술/RTB 자료: https://iabtechlab.com/standards/openrtb/
+- 데이터 브로커 산업 및 규제 자료: https://privacyrights.org/resources-tools/reports/registered-data-brokers-united-states-2021
+- 광고 타깃팅 오디언스 세그먼트: https://webbula.com/solution/programmatic-data/audience-segments/
+- 데이터 브로커 산업 및 규제 자료: https://worldmetrics.org/data-brokers-statistics/
+- Acxiom 데이터 브로커 자료: https://www.acxiom.com.mx/datos/
+- Acxiom 데이터 브로커 자료: https://www.acxiom.de/daten/
+- 카카오페이·알리페이 개인정보 제공 및 제재: https://www.ajunews.com/view/20240813144401579
+- 카카오페이·알리페이 개인정보 제공 및 제재: https://www.ajunews.com/view/20260514093251968
+- 실시간 입찰 데이터 반복 판매 보도: https://www.cdpinstitute.org/news/rtb-sells-your-data-hundreds-of-times-over-each-and-every-day/
+- 카카오페이·알리페이 개인정보 제공 및 제재: https://www.chosun.com/economy/economy_general/2024/08/13/GZI7C2Q26JCTTEV34EXE3F4UPI/
+- 유럽 이용자 광고 입찰 데이터 공유 규모 보도: https://www.computing.co.uk/news/4049822/europeans-users-shared-advertisers-376-times-day
+- 데이터 브로커 산업 및 규제 자료: https://www.congress.gov/event/113th-congress/senate-event/LC32303/text
+- 데이터 브로커 산업 및 규제 자료: https://www.eff.org/deeplinks/2013/09/data-broker-acxiom-launches-transparency-tool-consumers-lack-control
+- ICCL 실시간 입찰 대규모 데이터 유출 보고서: https://www.enriquedans.com/wp-content/uploads/2022/05/The-biggest-data-breach-Irish-Council-for-Civil-Liberties.pdf
+- 카카오페이·알리페이 개인정보 제공 및 제재: https://www.fnnews.com/news/202602061625174951
+- 데이터 브로커 산업 및 규제 자료: https://www.ftc.gov/news-events/press-releases/2014/05/ftc-recommends-congress-require-data-broker-industry-be-more
+- 데이터 브로커 산업 및 규제 자료: https://www.ftc.gov/system/files/documents/reports/data-brokers-call-transparency-accountability-report-federal-trade-commission-may-2014/140527databrokerreport.pdf
+- 데이터 브로커 산업 및 규제 자료: https://www.grandviewresearch.com/industry-analysis/data-broker-market-report
+- 한국 데이터산업 2021년 시장 규모: https://www.investkorea.org/ik-en/cntnts/i-310/web.do?clickArea=enmain00009
+- IAB 광고기술/RTB 자료: https://www.iabuk.com/node/30436
+- 카카오페이·알리페이 개인정보 제공 및 제재: https://www.kmib.co.kr/article/view.asp?arcid=0027704391
+- 데이터 브로커 산업 학술 논문: https://www.mdpi.com/1911-8074/16/3/206
+- Newsweek 데이터 브로커 산업 보도: https://www.newsweek.com/secretive-world-selling-data-about-you-464789
+- 데이터 브로커 산업 및 규제 자료: https://www.openpr.com/news/3525078/data-brokers-market-a-comprehensive-overview-of-the-industry-s
+- 카카오페이·알리페이 개인정보 제공 및 제재: https://www.yna.co.kr/view/AKR20240813033851002
+- 실시간 입찰 데이터 방송 규모(ICCL 보도자료, 2022): https://iccl.ie/news/iccl-report-on-the-scale-of-real-time-bidding-data-broadcasts-in-the-u-s-and-europe
+- ICCL 실시간 입찰 보고서 보도(TechCrunch, 2022-05-16): https://techcrunch.com/2022/05/16/iccl-rtb-report-google-gdpr
+- 국내 데이터 산업 시장 규모(바이라인네트워크, 2023-04): https://byline.network/2023/04/0418_03/
+- 개인정보위 카카오페이 처분 결과(정책브리핑, 2025-01-23): https://www.korea.kr/news/policyNewsView.do?newsId=156671770
+- 카카오페이 알리페이 정보 제공과 신용점수 산출(바이라인네트워크, 2024-08): https://byline.network/2024/08/0829-2/
+- 개인정보위 카카오페이 처분 일자·과징금(뉴스서울): https://www.newsseoul.co.kr/news/view/1065589220887880
+- 개인정보위 카카오페이 처분 쟁점(비즈워치, 2025-01-23): https://news.bizwatch.co.kr/article/mobile/2025/01/23/0007
+- 카카오페이 처분 이후 경과(시사경제): https://sateconomy.co.kr/news/view/1065591143472977
+- 카카오페이 처분 이후 경과(SBS Biz): https://biz.sbs.co.kr/amp/article/20000318789
+- 미국 상원 상무위원회 데이터 브로커 보고서 보도자료(2013-12): https://www.commerce.senate.gov/press/dem/release/rockefeller-data-broker-practices-raise-some-serious-consumer-protection-concerns-2013-12/
+- FTC 엑스모드 민감 위치정보 판매 금지(EFF, 2024-01): https://www.eff.org/deeplinks/2024/01/ftc-bars-x-mode-selling-sensitive-location-data
+- FTC 위치 데이터 관련 동의명령안(Inside Privacy): https://www.insideprivacy.com/uncategorized/ftc-announces-proposed-consent-orders-related-to-location-data/
+- 캘리포니아 데이터 브로커 등록·삭제 제도(CPPA): https://cppa.ca.gov/data_brokers
+- 캘리포니아 데이터 브로커 일괄 삭제 플랫폼 DROP: https://privacy.ca.gov/drop-for-data-brokers/
+- 연합뉴스, 카카오페이 본사 압수수색(2026-07-09): https://www.yna.co.kr/view/AKR20260709076500061
+- 한국데이터산업진흥원, 2025 데이터산업현황조사 게시글(2026-05-28): https://kdata.or.kr/kr/board/info_11/boardView.do?bbsIdx=38942
+- 한국데이터산업진흥원, 2025 데이터산업현황조사 게시글(2026-05-28): https://www.data.go.kr/data/15074828/fileData.do
+
+### 05. 추적의 고리를 끊는 웹 브라우저 설정
+
+- DuckDuckGo 검색·브라우징 개인정보 보호: https://chromewebstore.google.com/detail/duckduckgo-for-chrome/bkdgflcldnnnapblkhphbgpggdiikppg
+- 브라우저 추적 차단 도구: https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh
+- DuckDuckGo 검색·브라우징 개인정보 보호: https://duckduckgo.com/duckduckgo-help-pages/desktop/safari/
+- DuckDuckGo 검색·브라우징 개인정보 보호: https://duckduckgo.com/duckduckgo-help-pages/search-privacy
+- DuckDuckGo 검색·브라우징 개인정보 보호: https://duckduckgo.com/privacy
+- DuckDuckGo 검색·브라우징 개인정보 보호: https://help.duckduckgo.com/privacy/web-tracking-protections/
+- 브라우저 추적 차단 도구: https://microsoftedge.microsoft.com/addons/detail/ublock-origin/odfafepnkmbhccpbejgmiehpchacaeak?gl=KR&hl=ko-KR
+- 브라우저 추적 차단 도구: https://microsoftedge.microsoft.com/addons/search/ublock
+- Privacy Badger 추적 차단 방식: https://privacybadger.org/
+- Safari 방문 기록 자동 제거 설정: https://support.apple.com/en-lamr/guide/safari/ibrw1072/mac
+- Safari 크로스 사이트 추적 방지 설정: https://support.apple.com/en-mide/guide/safari/sfri40732
+- Chrome 쿠키 설정 도움말: https://support.google.com/chrome/answer/95647?hl=en-GB
+- Chrome 온디바이스 사이트 데이터 삭제 설정: https://support.google.com/chrome/answer/14114868?hl=en-gb&ref_topic=7438325
+- Chrome Do Not Track 설정 도움말: https://support.google.com/chrome/answer/2790761?co=GENIE.Platform%3DDesktop&hl=en
+- Microsoft Edge 쿠키 차단·삭제 설정: https://support.microsoft.com/en-us/edge/manage-cookies-in-microsoft-edge-view-allow-block-delete-and-use
+- Microsoft Edge InPrivate 한계와 타사 쿠키 차단 설명: https://support.microsoft.com/en-us/edge/browse-inprivate-in-microsoft-edge
+- Microsoft Edge 종료 시 검색 데이터 삭제 설정: https://support.microsoft.com/en-us/microsoft-edge/microsoft-edge-browsing-data-and-privacy-bb8174ba-9d73-dcf2-9b4a-c582b4e640dd
+- Privacy Badger 2020년 기본 동작 변경: https://www.eff.org/deeplinks/2020/10/privacy-badger-changing-protect-you-better
+- 브라우저 추적 차단 도구: https://www.neowin.net/news/ublock-origin-is-no-longer-available-in-edge-add-ons-store-but-you-can-still-install-it/
+- 브라우저 추적 차단 도구: https://www.windowscentral.com/software-apps/ublock-origin-stopped-working-on-microsoft-edge-heres-how-to-get-it-back
+- 구글 2024년 7월 서드 파티 쿠키 폐지 계획 철회(Computerworld): https://www.computerworld.com/article/3476620/google-abandons-plans-to-drop-third-party-cookies-in-chrome.html
+- 크롬 '관련 웹사이트 세트' 지원 중단 공지(Chromium blink-dev): https://groups.google.com/a/chromium.org/g/blink-dev/c/V-wPXyoruac
+- 사파리 서드 파티 쿠키 기본 차단(Sophos): https://www.sophos.com/en-us/blog/apple-safari-now-blocks-all-third-party-cookies-by-default
+- 크롬 시크릿 모드 안내(크롬 도움말 95464): https://support.google.com/chrome/answer/95464
+- ESNI와 HTTPS 연결에서 노출되는 정보(EFF, 2018): https://www.eff.org/deeplinks/2018/09/esni-privacy-protecting-upgrade-https
+- 덕덕고 엣지 확장 프로그램 안내(DuckDuckGo 도움말): https://duckduckgo.com/duckduckgo-help-pages/desktop/microsoft-edge
+- 크롬 웹 스토어의 유블록 오리진 삭제(CyberInsider): https://cyberinsider.com/google-removes-ublock-origin-from-chrome-web-store-in-final-manifest-v2-purge/
+- uBlock Origin Lite 배포처(GitHub uBOL-home): https://github.com/uBlockOrigin/uBOL-home
+- 마이크로소프트 엣지 확장 Manifest V3 전환(Edge 블로그, 2026-08): https://blogs.windows.com/msedgedev/2026/08/07/moving-the-microsoft-edge-extensions-ecosystem-forward-with-manifest-version-3/
+- 프라이버시 배저 사파리판 출시(MacRumors, 2026-10-19): https://macrumors.com/2026/10/19/eff-privacy-badger-safari
+
+## 3장 내 손안의 스파이, 스마트폰과 무료 앱
+
+### 01. 빅테크 기업들의 도청, 논란과 진실
+
+- Apple Siri 의도치 않은 녹음 및 Lopez 합의: https://angeion-public.s3.amazonaws.com/www.lopezvoiceassistantsettlement.com/docs/Apple%20Lopez_Amended%20Final%20Approval%20Order_09%2023%2025.pdf
+- FTC 교차기기 추적 워크숍 녹취록: https://consumer.ftc.gov/system/files/documents/videos/cross-device-tracking-part-1/ftc_cross-device_tracking_workshop_-_transcript_segment_1.pdf
+- Meta Off-Facebook Activity 기술 설명: https://engineering.fb.com/2019/08/20/data-infrastructure/off-facebook-activity/
+- 한겨레 보도: https://japan.hani.co.kr/arti/economy/50558.html
+- Apple Siri 의도치 않은 녹음 및 Lopez 합의: https://lopezvoiceassistantsettlement.com/important-documents
+- Apple Siri 의도치 않은 녹음 및 Lopez 합의: https://lowey.com/news/apple-agrees-to-settle-siri-user-privacy-claims-for-95-million-2/
+- Northeastern 스마트폰 마이크 도청 연구 보도: https://news.northeastern.edu/2018/07/03/does-your-smartphone-listen-to-your-conversations/
+- 뉴스톱 스마트폰 도청·맞춤형 광고 팩트체크: https://www.newstof.com/news/articleView.html?idxno=22795
+- Apple Siri 의도치 않은 녹음 및 Lopez 합의: https://scott-scott.com/court-grants-final-approval-of-95m-apple-siri-settlement/
+- Google Play 광고 ID 개발자 정책 도움말: https://support.google.com/googleplay/android-developer/answer/6048248?hl=en-GB
+- Google·Meta 한국 개인정보보호법 과징금 보도: https://techcrunch.com/2022/09/14/google-meta-fined-71-8m-for-violating-privacy-law-in-south-korea/
+- Google Assistant 의도치 않은 녹음 집단소송: https://techcrunch.com/2026/01/26/google-pays-68-million-to-settle-claims-its-voice-assistant-spied-on-users/
+- CMG Active Listening 광고 영업 및 FTC 제재: https://www.404media.co/heres-the-pitch-deck-for-active-listening-ad-targeting/
+- Apple Siri 의도치 않은 녹음 및 Lopez 합의: https://www.apple.com/newsroom/2019/08/improving-siris-privacy-protections/
+- Apple Siri 의도치 않은 녹음 및 Lopez 합의: https://www.axios.com/2025/01/03/apple-siri-lawsuit-settlement-claim-form
+- Apple Siri 의도치 않은 녹음 및 Lopez 합의: https://www.axios.com/2025/05/13/apple-lopez-voice-assistant-settlement-siri
+- Apple Siri 의도치 않은 녹음 및 Lopez 합의: https://www.axios.com/2025/07/01/apple-settlement-siri-lopez-voice-assistant-claim
+- Amazon Alexa 음성 검수 보도: https://www.bloomberg.com/news/articles/2019-04-10/is-anyone-listening-to-you-on-alexa-a-global-team-reviews-audio
+- Google Assistant 녹음 집단소송 합의 보도: https://www.cbsnews.com/amp/news/google-voice-assistant-lawsuit-settlement-68-million/
+- Facebook 앱 마이크 권한 도움말: https://www.facebook.com/help/fblite/2207256696182627
+- 스마트폰 도청 논란 및 마이크 권한 보도: https://www.fnnews.com/news/202411051201119818
+- CMG Active Listening 광고 영업 및 FTC 제재: https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-require-cox-media-group-two-other-firms-pay-nearly-1-million-settle-charges-they-deceived
+- 한국갤럽 스마트폰 사용률 조사: https://www.gallup.co.kr/gallupdb/reportContent.asp?seqNo=1497
+- 한국경제 CMG Active Listening 보도: https://www.hankyung.com/article/2024090457007
+- 아이뉴스24 스마트폰 도청 논란 보도: https://www.inews24.com/view/1779597
+- 국민일보 스마트폰 도청 논란 보도: https://www.kmib.co.kr/article/view.asp?arcid=0020695072
+- 애플 시리 녹음 소송 합의(르몽드): https://www.lemonde.fr/en/pixels/article/2025/01/03/apple-agrees-to-95m-settlement-in-siri-eavesdropping-suit_6736655_13.html
+- Apple Siri 의도치 않은 녹음 및 Lopez 합의: https://www.lopezvoiceassistantsettlement.com/
+- Google Assistant 의도치 않은 녹음 집단소송: https://www.mealeys.com/mealeys/mealeys-cyber-tech-e-commerce/articles/2457012/-68m-settlement-for-google-assistant-eavesdropping-claims-gets-preliminary-ok
+- 미디어오늘 CMG Active Listening 보도: https://www.mediatoday.co.kr/news/articleView.html?idxno=320756
+- 개인정보보호위원회 Google·Meta 맞춤형 광고 제재소송 승소 영문 보도자료: https://www.pipc.go.kr/eng/user/ltn/new/noticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=2772
+- Philippine News Agency 음성 데이터 논란 보도: https://www.pna.gov.ph/articles/1183708
+- Google Assistant 의도치 않은 녹음 집단소송: https://www.techrepublic.com/article/news-google-assistant-privacy-lawsuit/
+- CMG Active Listening 광고 영업 및 FTC 제재: https://www.techspot.com/news/104566-marketing-firm-admits-eavesdropping-conversations-phone-microphones-serve.html
+- Amazon Alexa 음성 검수 보도: https://www.theguardian.com/technology/2019/apr/11/amazon-alexa-ai-voice-assistant-listening-workers
+- Amazon Alexa 음성 검수 보도: https://www.theguardian.com/technology/2019/apr/11/amazon-staff-listen-to-customers-alexa-recordings-report-says
+- Apple Siri 의도치 않은 녹음 및 Lopez 합의: https://www.theguardian.com/technology/2019/jul/26/apple-contractors-regularly-hear-confidential-details-on-siri-recordings
+- Google Assistant 의도치 않은 녹음 집단소송: https://www.theverge.com/2019/7/11/20690020/google-assistant-home-listen-recordings-vrt-nws
+- CMG 액티브 리스닝 논란과 메타의 조사(ChannelNews): https://www.channelnews.com.au/marketing-firm-admits-listening-in-to-phone-conversations/
+- CMG 액티브 리스닝 홍보 보도(RetailWire): https://retailwire.com/ad-firm-claims-to-use-active-listening-tool-to-reach-consumers
+- 애플 시리 녹음 외주 검토 보도(MIT Technology Review, 2019-07-29): https://www.technologyreview.com/2019/07/29/134008/apple-contractors-hear-confidential-details-from-siri-recordings
+- 애플 시리 소송 9,500만 달러 합의(AP, Washington Times 게재, 2025-01-02): https://www.washingtontimes.com/news/2025/jan/2/apple-pay-95-million-settle-lawsuit-accusing-siri-/
+- 구글 어시스턴트 녹음 사람 검토 보도(VRT NWS 네덜란드어 원문, 2019-07-10): https://www.vrt.be/vrtnws/nl/2019/07/10/google-luistert-mee/
+- 구글 어시스턴트 녹음 사람 검토 보도(Android Authority): https://www.androidauthority.com/google-assistant-recordings-human-listeners-1008135
+- 아마존 알렉사 사람 검토 거부 옵션(ITPro Today): https://itprotoday.com/iot/amazon-gives-option-disable-human-review-alexa
+- 음성 비서 녹음 사람 검토 거부 방법(Mozilla Foundation): https://www.mozillafoundation.org/pl/privacynotincluded/articles/how-to-opt-out-of-human-review-of-your-voice-assistant-recordings/
+- 구글 어시스턴트 6,800만 달러 합의 최종 승인(PPC Land, 2026-10-19): https://ppc.land/googles-68m-assistant-privacy-settlement-wins-final-court-approval/
+- iOS 광고 식별자와 앱 추적 차단(AppleInsider): https://appleinsider.com/articles/21/04/26/how-to-stop-apps-from-tracking-you-in-ios-145
+- 구글·메타 과징금 취소 소송 항소심(시사저널e): https://www.sisajournal-e.com/news/articleView.html?idxno=409339
+- 구글·메타 과징금 소송 경과(CBS노컷뉴스, 2026-08-03): https://v.daum.net/v/20260803050310816
+- 개인정보위 메타 민감정보 수집 216억 원 과징금(파이낸셜뉴스, 2024-11-04): https://www.fnnews.com/news/202411041723430709
+- 아이폰 상태 표시줄의 주황·초록 표시등(애플 지원): https://support.apple.com/en-gb/108331
+- CMG의 대화 청취 기능 주장 보도(Storyboard18): https://www.storyboard18.com/how-it-works/cox-media-group-claims-to-have-capability-to-listen-to-ambient-conversations-of-consumers-for-targeted-ads-19154.htm
+- FTC, CMG 등 합의 명령 확정(2026-08-27): https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-finalizes-orders-cox-media-group-two-other-firms-settling-charges-they-deceived-customers-about
+
+### 02. 손전등 앱이 GPS 권한을 묻는 이유
+
+- iOS 14.5 앱 추적 투명성 옵트아웃 비율 Ars Technica 보도: https://arstechnica.com/gadgets/2021/05/96-of-us-users-opt-out-of-app-tracking-in-ios-14-5-analytics-find/
+- Android 런타임 권한 문제 연구: https://arxiv.org/abs/2106.13012
+- 카카오 오픈채팅 개인정보 유출 행정소송 보도: https://cm.asiae.co.kr/en/article/2026011520343312878
+- Android 앱 권한 요청 개발자 문서: https://developer.android.com/guide/topics/permissions/requesting
+- Google Android 권한 안내 문서: https://developers.google.com/android/guides/permissions
+- 카카오 오픈채팅 개인정보 유출 제재 보도: https://en.yna.co.kr/view/AEN20240523004951315
+- Android 런타임 권한 구조 문서: https://source.android.com/docs/core/permissions/runtime_perms
+- Google 타임라인 데이터 관리 도움말: https://support.google.com/accounts/answer/3118687
+- Google 계정 활동 삭제 도움말: https://support.google.com/accounts/answer/465
+- Apple ATT가 Meta 광고 매출에 미친 영향 보도: https://www.cnbc.com/2022/02/02/facebook-says-apple-ios-privacy-change-will-cost-10-billion-this-year.html
+- iOS 앱 추적 투명성 옵트인율 분석: https://www.flurry.com/blog/ios-14-5-opt-in-rate-idfa-app-tracking-transparency-weekly/
+- 손전등 앱 위치정보 수집 FTC 사건: https://www.ftc.gov/news-events/news/press-releases/2013/12/android-flashlight-app-developer-settles-ftc-charges-it-deceived-consumers
+- 한겨레 보도: https://www.hani.co.kr/arti/society/society_general/1239944.html
+- 카카오 오픈채팅 개인정보 유출 제재 보도: https://www.hankyung.com/article/2024052393731
+- 모바일 앱 접근권한 시행령 개정 법무법인 해설: https://www.kimchang.com/en/insights/detail.kc?idx=17230&sch_section=4
+- 국민일보 손전등 앱 권한 보도: https://www.kmib.co.kr/article/view.asp?arcid=0020128648
+- 개인정보 유출 피해 예방 정부 보도자료: https://www.korea.kr/briefing/pressReleaseView.do?newsId=156192184
+- 스마트폰 앱 접근권한 규제 법무법인 해설: https://www.leeko.com/data2/publication/Newsletter%20-%20March%202017__.htm
+- 스마트폰 앱 접근권한 개인정보보호 안내서: https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=57993
+- FTC 손전등 앱 개발사 최종 명령(2014-04): https://www.ftc.gov/news-events/news/press-releases/2014/04/ftc-approves-final-order-settling-charges-against-flashlight-app-creator
+- 국내 손전등 앱 권한 문제 보도(메트로신문, 2014-11-06): https://www.metroseoul.co.kr/article/2014110600031
+- 안드로이드 런타임 위치 권한(대략적 위치, '이번만 허용'): https://developer.android.com/develop/sensors-and-location/location/permissions/runtime
+- iOS 앱 추적 투명성(ATT) 안내(애플 지원): https://support.apple.com/en-us/102420
+- 카카오톡 권한 구성 보도(뉴스토마토): https://newstomato.com/ReadNews.aspx?no=814615
+- 카카오 오픈채팅 임시 ID 유출 경위(뉴스토마토, 2024-05-23): https://newstomato.com/ReadNews.aspx?no=1230936
+- 개인정보위 카카오 과징금 규모(머니투데이, 2025-08-29): https://www.mt.co.kr/tech/2025/08/29/2025082818041164473
+- 카카오 오픈채팅 암호화 시점 관련 재판 보도(MTN, 2026-09-03): https://news.mtn.co.kr/news-detail/2026090317414139091
+- 카카오 행정소송 입장문(카카오): https://www.kakaocorp.com/page/detail/11094
+- 카카오 과징금 취소 소송 1심 패소(머니투데이, 2026-01-22): https://www.mt.co.kr/tech/2026/01/22/2026012110345986477
+- 카카오톡 친구 추가 허용 설정(바이라인네트워크, 2023-09-13): https://byline.network/2023/09/13-301
+- 앱 광고 라이브러리(SDK)에 대한 FTC 안내(2016-09): https://ftc.gov/news-events/blogs/business-blog/2016/09/ad-libraries-app-developers-check-out-advice
+- FTC 인모비 위치 추적 합의(2016-06-22): https://www.ftc.gov/news-events/news/press-releases/2016/06/mobile-advertising-network-inmobi-settles-ftc-charges-it-tracked-hundreds-millions-consumers
+- FTC 엑스모드(아웃로직) 최종 명령(2024-04): https://www.ftc.gov/news-events/news/press-releases/2024/04/ftc-finalizes-order-x-mode-successor-outlogic-prohibiting-it-sharing-or-selling-sensitive-location
+- 구글 플레이 데이터 공개 요구와 SDK(구글 개발자 문서): https://developers.google.com/android/guides/play-data-disclosure
+- 구글 플레이, 카카오톡 앱 정보(2026-10-22 업데이트): https://play.google.com/store/apps/details?id=com.kakao.talk&hl=ko
+
+### 03. 백그라운드 앱: 화면을 꺼도 이어지는 데이터 수집
+
+- AP 2018년 Google 위치기록 비활성화 후 위치추적 보도: https://techxplore.com/news/2018-08-google-tracks-movements.html
+- Google 위치정보 추적 합의 보도: https://apnews.com/article/971f56ee70554b827116e02ea446b9e6
+- Google 위치 데이터 수집·설정: https://appleinsider.com/articles/18/08/21/android-collects-nearly-10-times-more-user-data-than-apples-ios
+- Google 위치기록 추적 소송 합의 보도: https://arstechnica.com/gadgets/2022/11/google-settles-location-history-lawsuit-with-40-states-will-pay-392-million/
+- Google 위치 데이터 수집·설정: https://digitalcontentnext.org/blog/2018/08/21/google-data-collection-research/
+- Google 위치 데이터 수집·설정: https://digitalcontentnext.org/wp-content/uploads/2018/08/DCN-Google-Data-Collection-Paper.pdf
+- Google 위치 데이터 수집·설정: https://support.google.com/android/answer/15157297
+- Google 위치 데이터 수집·설정: https://www.axios.com/2022/11/14/google-states-privacy-settlement-392-million
+- Google 위치 데이터 수집·설정: https://www.cs.wm.edu/~dcschmidt/PDF/google-data-collection.pdf
+- Google 위치 데이터 수집·설정: https://www.eff.org/deeplinks/2022/06/how-federal-government-buys-our-cell-phone-location-data
+- Google 위치정보 편법 수집 관련 국회 지적 보도: https://www.fnnews.com/ampNews/202310261640270455
+- 위치 데이터 브로커와 민감 위치정보 판매: https://www.ftc.gov/legal-library/browse/cases-proceedings/gravy-analytics-inc-matter-timeline-item-2024-12-03
+- 데이터 브로커 산업 및 규제 자료: https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-orders-data-brokers-restrict-sensitive-location-data-sales
+- Niantic 스폰서 위치 광고 설명: https://www.nianticlabs.com/news/sponsoredlocations
+- Google 위치정보 추적 캘리포니아 9,300만 달러 합의 발표: https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-announces-93-million-settlement-regarding-google%E2%80%99s
+- Google 위치정보 추적 합의 보도: https://www.pbs.org/newshour/politics/google-settles-charges-of-user-location-tracking-charges-for-391-5-million
+- Apple·Google 모바일 OS 데이터 전송 비교 연구: https://www.scss.tcd.ie/doug.leith/pubs/apple_google2.pdf
+- 구글의 슈미트 보고서 반론(AP, Phys.org 게재, 2018-11): https://phys.org/news/2018-11-google-scrutiny-digital-privacy.html
+- 국내 스마트폰 이용 비율 보도(SBS Biz, 2024-07-11): https://biz.sbs.co.kr/amp/article/20000181017
+- 구글 위치 기록·웹 및 앱 활동 기본값(오리건 법무부 보도자료 2022-11-14, NAAG 사본): https://www.naag.org/wp-content/uploads/2025/08/2022.11.14-OR-Press-Release.pdf
+- 구글 애리조나 위치 데이터 소송 8,500만 달러 합의(Axios, 2022-10-04): https://www.axios.com/2022/10/04/google-settles-arizona-location-data-suit-85-million
+- 2022년 원·달러 환율 근거(블록미디어): https://www.blockmedia.co.kr/archives/283779
+- 구글 텍사스 13억 7,500만 달러 합의(National Law Review): https://natlawreview.com/article/texas-ag-announces-1375-billion-settlement-google-privacy-violations
+- 구글 텍사스 합의 국내 보도(헤럴드경제, 2025-12-30): https://www.heraldk.com/article/2025123000252262406
+- 안드로이드 백그라운드 위치 권한(안드로이드 개발자 문서): https://developer.android.com/develop/sensors-and-location/location/permissions/background
+- iOS 13 백그라운드 위치 사용 알림(9to5Mac, 2019-06-08): https://9to5mac.com/2019/06/08/ios-13-location-permissions/
+- 전원 꺼짐 상태 '나의 찾기' 기능(Macworld): https://www.macworld.com/article/2154248/how-to-find-a-missing-iphone-or-ipad-when-its-nearly-out-of-power.html
+- 삼성전자, Samsung Find 안내: https://www.samsung.com/sec/apps/samsung-find/
+
+### 04. 스마트폰의 보이지 않는 센서
+
+- 스마트폰 모션 센서 기반 음성 프라이버시 공격 연구: https://arxiv.org/abs/1907.05972
+- 모바일 조도 센서 기반 PIN 추론 공격 논문: https://arxiv.org/abs/1405.3760
+- 해외 미군 위치 데이터 브로커 판매 문제: https://demandprogress.org/data-brokers-selling-overseas-u-s-military-location-data/
+- Android 모션 센서 공식 문서: https://developer.android.com/develop/sensors-and-location/sensors/sensors_motion
+- Android 센서 개요와 Android 12 센서 샘플링 제한: https://developer.android.com/develop/sensors-and-location/sensors/sensors_overview
+- Android 센서 접근 공식 문서: https://developer.android.com/guide/topics/sensors
+- 데이터 브로커의 국가안보 위협 EPIC 자료: https://epic.org/documents/data-broker-threats-national-security/
+- ACCessory 가속도계 기반 터치 입력 추론 논문: https://hotmobile.org/2012/papers/HotMobile12-final42.pdf
+- 스마트폰 기압계 기반 실내 층수·위치 추론 연구: https://researchers.mq.edu.au/en/publications/scalable-floor-localization-using-barometer-on-smartphone/
+- Android Sensors Off 기능 공식 문서: https://source.android.com/docs/core/interaction/sensors/sensors-off?hl=en
+- 조도 센서 기반 PIN 추론 공격 논문 정보: https://tugraz.elsevierpure.com/en/publications/pin-skimming-exploiting-the-ambient-light-sensor-in-mobile-device
+- Gravy Analytics·Venntel 위치 데이터 판매 FTC 제재: https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-takes-action-against-gravy-analytics-venntel-unlawfully-selling-location-data-tracking-consumers
+- Gravy Analytics·Venntel 민감 위치 데이터 판매 금지 최종명령: https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-finalizes-order-prohibiting-gravy-analytics-venntel-selling-sensitive-location-data
+- 위치 데이터 브로커와 민감 위치정보 판매: https://www.ftc.gov/system/files/ftc_gov/pdf/2123035gravyanalyticscomplaint.pdf
+- 데이터 브로커 산업 및 규제 자료: https://www.lawfaremedia.org/article/tackling-data-brokerage-threats-to-american-national-security
+- 데이터 브로커 산업 학술 논문: https://www.mdpi.com/1424-8220/18/4/1061
+- 데이터 브로커 산업 학술 논문: https://www.mdpi.com/2079-9292/9/6/891
+- 스마트폰 센서 기반 사용자 추론 연구: https://www.tandfonline.com/doi/pdf/10.1080/10095020.2019.1631573
+- Wired 해외 미군 위치 데이터 브로커 보도: https://www.wired.com/story/phone-data-us-soldiers-spies-nuclear-germany/
+- 안드로이드 센서 권한 보호 수준(AOSP AndroidManifest.xml): https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/core/res/AndroidManifest.xml
+- 웹킷 모션 센서 권한(WebKit Bugzilla 201676): https://bugs.webkit.org/show_bug.cgi?id=201676
+- 웹 브라우저의 가속도계·자이로스코프 접근(yal.cc): https://yal.cc/js-device-motion/
+- Generic Sensor API(Chrome for Developers): https://developer.chrome.com/docs/capabilities/web-apis/generic-sensor
+- iOS 모션 센서 권한(Apple Developer Forums): https://developer.apple.com/forums/thread/762886
+- Spearphone 연구 논문 목록(럿거스 WINLAB): https://www.winlab.rutgers.edu/~yychen/papers/
+- ACM WiSec 2021 채택 논문 목록(Spearphone): https://sites.nyuad.nyu.edu/wisec21/accepted-papers
+- 스마트폰 기압 센서 실내 측위 연구(Kern 2019, 오클라호마대): https://shareok.org/handle/11244/342136
+- 스마트폰 기압 센서 정밀도(Bosch Sensortec·NextNav 보도자료): https://nextnav.com/bosch-sensortec-nextnav/
+- FTC 베도야 위원 그레이비 애널리틱스 성명(2024-12-03): https://www.ftc.gov/system/files/ftc_gov/pdf/bedoya-gravy-statement.pdf
+- 그레이비 애널리틱스 해킹(TechCrunch, 2025-01-13): https://techcrunch.com/2025/01/13/gravy-analytics-data-broker-breach-trove-of-location-data-threatens-privacy-millions/
+- 데이터 브로커 파일과 미군 기지 동선 노출(netzpolitik.org, 2024-11-20): https://netzpolitik.org/2024/databroker-files-wie-datenhaendler-nato-und-us-militaer-blossstellen/
+- Muralidharan 외, HotMobile 2014 기압계 논문: https://microsoft.com/en-us/research/wp-content/uploads/2016/02/hotmobile14b.pdf
+
+### 05. 감시를 멈추는 스마트폰 보안 설정 실습
+
+- Google 위치 데이터 수집·설정: https://policies.google.com/technologies/location-data?hl=en-US
+- Google 웹 및 앱 활동 확인·제어 도움말: https://support.google.com/accounts/answer/54068
+- Google 웹 및 앱 활동 오디오 녹음 관리 도움말: https://support.google.com/accounts/answer/6030020?hl=en
+- Android 광고 개인정보 설정 도움말: https://support.google.com/android/answer/13720755?hl=en
+- Android 기기 로그 관리 도움말: https://support.google.com/android/answer/12986432?hl=en
+- Android 개인정보 대시보드 권한 관리 도움말: https://support.google.com/android/answer/13530434?hl=en
+- Google 위치 데이터 수집·설정: https://support.google.com/android/answer/15157297?hl=en
+- Google 검색 기록 삭제 도움말: https://support.google.com/websearch/answer/465?hl=en
+- Facebook 개인정보 설정 도움말: https://www.facebook.com/help/1224342157705160?locale=en_GB
+- Facebook 앱 마이크 권한 도움말: https://www.facebook.com/help/2207256696182627
+- 삼성 One UI 소개 페이지: https://www.samsung.com/sec/one-ui
+- 안드로이드 앱 권한 변경하기(구글 도움말 9431959, 한국어): https://support.google.com/android/answer/9431959?hl=ko
+- 안드로이드 카메라·마이크 사용 여부 확인(구글 도움말 13532937): https://support.google.com/android/answer/13532937
+- 안드로이드 민감 정보 접근 설명(Android Developers): https://developer.android.com/training/permissions/explaining-access
+- 구글 지도 타임라인 기기 저장 전환(The Hacker News, 2024-06): https://thehackernews.com/2024/06/google-maps-timeline-data-to-be-stored.html
+- 구글 어시스턴트의 제미나이 전환(구글 블로그): https://blog.google/products/gemini/google-assistant-gemini-mobile/
+- 구글 어시스턴트 대체 일정(Business Today, 2026-08-06): https://www.businesstoday.in/technology/news/story/google-assistant-to-be-replaced-by-gemini-starting-september-on-android-and-wearos-547570-2026-08-06
+- Gemini 앱 활동 관리(Gemini 도움말, 한국어·안드로이드): https://support.google.com/gemini/answer/13278892?hl=ko&co=GENIE.Platform%3DAndroid
+- 페이스북 외부 활동 기능 설명(Meta Engineering, 2019): https://engineering.fb.com/2019/08/20/core-infra/off-facebook-activity/
+
+## 4장 딥페이크, 당신의 정체성이 복제된다
+
+### Intro. 내 얼굴로 만들어진 내가 아닌 나
+
+- 교육부 학교 딥페이크 피해 현황(쿠키뉴스, 2024-10-21): https://www.kukinews.com/article/view/kuk202410210118
+- 학교 딥페이크 피해 집계 보도(파이낸셜뉴스, 2024-10-30): https://www.fnnews.com/news/202410301102016945
+
+### 01. 딥페이크란 무엇인가: 더 진짜 같은 가짜
+
+- Microsoft VALL-E 3초 음성복제 보도: https://arstechnica.com/information-technology/2023/01/microsofts-new-ai-can-simulate-anyones-voice-with-3-seconds-of-audio/
+- 홍콩 딥페이크 화상회의 금융사기 보도: https://arstechnica.com/information-technology/2024/02/deepfake-scammer-walks-off-with-25-million-in-first-of-its-kind-ai-heist/
+- GAN 원 논문: https://arxiv.org/abs/1406.2661
+- 확산 모델 DDPM 논문: https://arxiv.org/abs/2006.11239
+- GAN 대비 확산모델 이미지 생성 성능 논문: https://arxiv.org/abs/2105.05233
+- Data & Society 딥페이크·cheap fake 보고서: https://datasociety.net/library/deepfakes-and-cheap-fakes/
+- NeurIPS 딥페이크 탐지 논문 DBLP: https://dblp.org/rec/conf/nips/HoJA20
+- ElevenLabs 즉석 음성복제 문서: https://elevenlabs.io/docs/voices/voice-lab/instant-voice-cloning
+- 서울대 딥페이크 사건 1심 판결 영문 보도: https://en.yna.co.kr/view/AEN20241030007000315
+- ElevenLabs 음성복제 업로드 파일 기준: https://help.elevenlabs.io/hc/en-us/articles/13440435385105-What-files-do-you-accept-for-voice-cloning
+- 홍콩 딥페이크 화상회의 금융사기 보도: https://hongkongfp.com/2024/02/05/multinational-loses-hk200-million-to-deepfake-video-conference-scam-hong-kong-police-say/
+- 한국 드라마 VFX·AI 얼굴 합성 활용 보도: https://koreajoongangdaily.joins.com/news/2024-01-02/entertainment/television/Impossible-is-made-possible-as-Korean-dramas-increasingly-use-VFX/1949117
+- Netflix 『살인자ㅇ난감』 시청 성과 보도: https://koreajoongangdaily.joins.com/news/2024-02-21/entertainment/television/A-Killer-Paradox-slays-it-on-Netflix-charts/1985733
+- JTBC 『웰컴투 삼달리』 송해 딥페이크 재현 보도: https://www.newsis.com/view/NISX20231204_0002545036
+- tvN 『회장님네 사람들』 박윤배 AI 디지털 휴먼 구현 보도: https://www.hankyung.com/article/202301301212i
+- 한국 학교 딥페이크 성범죄 수사 보도: https://koreajoongangdaily.joins.com/news/2024-08-26/national/socialAffairs/Police-investigate-deepfake-porn-at-schools-nationwide/2120731
+- 서울대 딥페이크 사건 1심 판결 보도: https://koreajoongangdaily.joins.com/news/2024-10-30/national/socialAffairs/SNU-graduate-sentenced-to-10-years-in-prison-over-deepfakes-of-more-than-60-women/2167079
+- MIT Sloan 딥페이크 개념 해설: https://mitsloan.mit.edu/ideas-made-to-matter/deepfakes-explained
+- AI 나체 합성 앱 앱스토어 유통 보도: https://tech.yahoo.com/ai/apple-intelligence/articles/deepfake-porn-apps-downloaded-705-150319104.html
+- Tech Transparency Project 누디파이 앱스토어 조사 발표: https://campaignforaccountability.org/ttp-report-nudify-apps-widely-available-in-apple-and-google-app-stores/
+- 딥페이크 앱 10초 얼굴 합성 실험 보도: https://www.newsis.com/view/NISX20240827_0002865107
+- YTN 텔레그램 봇 8초 나체 합성 실험 보도: https://www.ytn.co.kr/_cs/_ln_0103_202408302139140060_005.html
+- Reface 얼굴 합성 앱 반전 알림 보도: https://techcrunch.com/2022/02/27/reface-a-viral-face-swap-app-from-ukraine-adds-anti-war-push-notifications/
+- Reface 앱 다운로드 통계 AppBrain 자료: https://www.appbrain.com/app/reface-face-swap-ai-photo-app/video.reface.app
+- 서울대 딥페이크 사건 1심 판결 보도: https://v.daum.net/v/20241030153758808
+- Netflix 『살인자ㅇ난감』 시청 성과 보도: https://v.daum.net/v/VifMYSsdv0?f=p
+- Microsoft VALL-E 음성복제 도구 보도: https://voicebot.ai/2023/01/10/microsoft-debuts-3-second-voice-cloning-tool-vall-e/
+- 방송사 뉴스 콘텐츠 AI 학습 소송 및 AI 저작권 협의체: https://world.kbs.co.kr/service/news_view.htm?Seq_Code=190777&lang=e
+- 서울대 딥페이크 사건 1심 판결 영문 보도: https://www.asiae.co.kr/en/article/2024103015261580600
+- DEF CON·DARPA 딥페이크 탐지 연구 행사 보도: https://www.axios.com/2024/08/12/def-con-darpa-deepfake-lab
+- 선거 딥페이크와 거짓말쟁이의 배당 효과 연구: https://www.brennancenter.org/our-work/research-reports/deepfakes-elections-and-shrinking-liars-dividend
+- BuzzFeed·Jordan Peele 오바마 딥페이크 공익영상: https://www.buzzfeednews.com/article/craigsilverman/obama-jordan-peele-deepfake-video-debunk-buzzfeed
+- FTC 챗봇·딥페이크·음성복제 사기 경고: https://www.ftc.gov/business-guidance/blog/2023/03/chatbots-deepfakes-voice-clones-ai-deception-sale
+- FTC 음성복제 사기 소비자·기업 경고: https://www.ftc.gov/business-guidance/blog/2024/03/voice-cloning-time-consumers-and-businesses-raise-their-guard
+- 누디파이 앱스토어 유통 보도: https://www.gadgets360.com/ai/news/nudifying-ai-apps-google-play-store-apple-app-store-sexually-suggestive-content-report-10899609
+- 한국 딥페이크 범죄 표적화 통계 보도: https://www.koreatimes.co.kr/southkorea/law-crime/20240829/south-korea-most-targeted-by-deepfake-crimes-worldwide
+- 딥페이크 성범죄 처벌법 개정: https://www.law.go.kr/법령/성폭력범죄의처벌등에관한특례법
+- 딥페이크 용어 정의 및 사용례: https://www.merriam-webster.com/wordplay/deepfake-slang-definition-examples
+- 딥페이크 기술·사례 해설: https://www.molly.info/deepfakes
+- 한국 딥페이크 성범죄 확산 NPR 보도: https://www.npr.org/2024/09/06/nx-s1-5101891/south-korea-deepfake
+- 딥페이크 현황 보고서: https://www.securityhero.io/state-of-deepfakes/
+- 딥페이크 현황 보고서 임베드 자료: https://www.securityhero.io/state-of-deepfakes/?embed=true
+- 서울대 딥페이크 사건 관련 서울대 공식 입장: https://www.snu.ac.kr/snunow/press?bbsidx=166511&md=v
+- 누디파이 앱 확산 보도: https://www.theregister.com/2026/01/27/nudify_app_proliferation_shows_naked/
+- 딥페이크 포르노의 기원과 성차별 문제 보도: https://www.vice.com/en_us/article/nekqmd/deepfake-porn-origins-sexism-reddit-v25n2
+- 서울대 딥페이크 사건 1심 판결 보도: https://www.yna.co.kr/view/AKR20241030093651004
+- 딥페이크 생성·탐지 기술 조사 논문(Mirsky·Lee 2020): https://arxiv.org/abs/2004.11138
+- 드라마 속 배우 어린 시절 AI 합성 사례(뉴시스, 2024-02-17): https://www.newsis.com/view/NISX20240216_0002629672
+- 『회장님네 사람들』 고 박윤배 AI 구현(뉴시스, 2023-02-03): https://www.newsis.com/view/NISX20230203_0002180741
+- 2019년 베컴 말라리아 캠페인 9개 언어 합성(Synthesia): https://synthesia.io/post/david-beckham
+- 제니퍼 웩스턴 의원 AI 복제 음성 하원 연설(AP 전재, Fox 5 NY): https://www.fox5ny.com/news/virginia-rep-jennifer-wexton-delivers-house-speech-ai-cloned-voice
+- 리페이스 공식 누리집(누적 다운로드): https://reface.app/
+
+### 02. 당신의 사진이 범죄의 도구가 되다
+
+- 한국 텔레그램 딥페이크 성범죄 AP 보도: https://apnews.com/article/df98e1a6793a245ac14afe8ec2366101
+- 딥페이크 성범죄 피해 및 대응 보도: https://cm.asiae.co.kr/en/article/2024082919394919020
+- 딥페이크 성범죄 단속 및 검거 보도: https://cm.asiae.co.kr/en/article/2025041619373439573
+- 딥페이크 성범죄 처벌법 개정: https://en.yna.co.kr/view/AEN20241010004300315
+- 인하대 딥페이크 성범죄 수사 보도: https://koreajoongangdaily.joins.com/news/2024-08-20/national/kcampus/Police-probe-Telegram-chat-room-sharing-explicit-photos-of-Inha-University-Students/2116400
+- MBC 인하대 텔레그램 딥페이크 단독 보도: https://imnews.imbc.com/replay/2024/nwdesk/article/6628394_36515.html
+- 인하대 딥페이크 사건 후속 MBC 보도: https://imnews.imbc.com/news/2025/society/article/6702294_36718.html
+- 생성형 AI 기반 딥페이크 성범죄 증가 보도: https://koreajoongangdaily.joins.com/news/2024-08-30/national/socialAffairs/Generative-AI-drives-surge-in-deepfake-porn/2124606
+- 한국 딥페이크 성범죄 집중단속 검거 보도: https://koreajoongangdaily.joins.com/news/2025-04-17/national/socialAffairs/Police-arrest-nearly-1000-in-deepfake-sex-crime-crackdown/2287233
+- 딥페이크 겹지방 전국 확산·텔레그램 채널 규모 보도: https://www.fnnews.com/news/202408261943024438
+- 딥페이크 성범죄 집중단속 963명 검거·59명 구속 보도: https://www.fnnews.com/news/202504170600171269
+- 딥페이크 성범죄 처벌법 개정: https://view.asiae.co.kr/en/article/2024092619573866871
+- 서울대 딥페이크 사건 판결 보도: https://view.asiae.co.kr/en/article/2024103010002248425
+- 딥페이크 성범죄 처벌법 개정: https://world.kbs.co.kr/service/news_view.htm?Seq_Code=188362&lang=e
+- 딥페이크 성범죄 시정요구 증가 보도: https://www.ajunews.com/view/20231227132321096
+- 딥페이크 범죄 집중단속 정부 발표: https://www.korea.kr/news/policyNewsView.do?call_from=media_daum_bottom&newsId=148941987
+- 딥페이크 성범죄 대응 정부 정책뉴스: https://www.korea.kr/news/policyNewsView.do?newsId=148936363
+- 딥페이크 성범죄 대응 강화 관계부처 합동 자료: https://www.opm.go.kr/opm/news/press-release.do?articleNo=158049&attachNo=145278&mode=download
+- 법무부 딥페이크 성범죄 대응 자료: https://www.moj.go.kr/bbs/moj/168/475880/download.do
+- 한겨레 추적단 불꽃 딥페이크 성착취 생태계 기고: https://www.hani.co.kr/arti/society/women/1157266.html
+- 딥페이크 성범죄 영상물 시정요구 통계 보도: https://www.newsis.com/view/NISX20250212_0003063200
+- 딥페이크 현황 인포그래픽 자료: https://www.securityhero.io/state-of-deepfakes/assets/pdf/state-of-deepfake-infographic-2023.pdf
+- 서울대 딥페이크 사건 판결 보도: https://www.yna.co.kr/view/AKR20241030057300004
+- 서울대 딥페이크 사건 판결 보도(세계일보, 2024-10-30): https://www.segye.com/newsView/20241030516013
+- 서울대 딥페이크 사건 항소심 보도(이투데이, 2025-04-18): https://etoday.co.kr/news/view/2463348
+- 서울대 딥페이크 사건 영상물 규모(뉴데일리, 2024-10-30): https://www.newdaily.co.kr/site/data/html/2024/10/30/2024103000399.amp.html
+- 서울대 딥페이크 사건 수사 경과(노컷뉴스): https://www.nocutnews.co.kr/news/6153980
+- 텔레그램 딥페이크 피해 규모 보도(뉴시스, 2024-08-27): https://www.newsis.com/view/NISX20240827_0002864175
+- 디지털성범죄피해자지원센터 합성·편집 피해 지원 증가(경향신문, 2025-04-11): https://www.khan.co.kr/article/202504111006011
+- 디지털성범죄피해자지원센터 연도별 지원 실적(뉴시스, 2026-04-16): https://www.newsis.com/view/NISX20260416_0003593532
+- 청소년성보호법 개정(세계일보, 2024-09-26): https://www.segye.com/newsView/20240926519805
+- 딥페이크 성범죄 집중단속 결과(뉴시스, 2025-11-16): https://www.newsis.com/view/NISX20251114_0003403877
+- 딥페이크 성범죄 재판 결과(뉴시스, 2025-04-02): https://www.newsis.com/view/NISX20250402_0003123551
+- 성평등가족부, 「2025 디지털성범죄 피해자 지원 보고서」 발간 보도자료(2026-04-16): https://www.mogef.go.kr/nw/rpd/nw_rpd_s001d.do?mid=news405&bbtSn=711001
+
+### 03. 목소리를 훔치는 AI, 보이스피싱의 진화
+
+- ElevenLabs 음성 AI 투자 발표: https://elevenlabs.io/blog/series-d
+- VALL-E 신경 코덱 언어모델 TTS 논문: https://arxiv.org/abs/2301.02111
+- SBS 『그것이 알고싶다』 딥페이크·딥보이스 피싱 범죄 보도: https://news.sbs.co.kr/news/endPage.do?news_id=N1007618928
+- ElevenLabs 투자 유치 및 기업가치 보도: https://techcrunch.com/2026/02/04/elevenlabs-raises-500m-from-sequioia-at-a-11-billion-valuation/
+- 딥보이스 탐지 기술과 대응 현황 보도: https://v.daum.net/v/20230212100003284
+- 보이스피싱 피해액 1조 원 돌파 및 연도별 피해액 보도: https://www.mk.co.kr/news/society/11475921
+- 홍콩 딥페이크 화상회의 금융사기 보도: https://www.cfo.com/news/deepfake-cfo-hong-kong-25-million-fraud-cyber-crime/706529/
+- 딥보이스 탐지·음성보안 기술 보도: https://www.donga.com/news/article/all/20240927/130118023/1
+- 딥페이크 보이스피싱 피해 보도: https://www.hankyung.com/article/2024082952291
+- 검사 딥페이크·딥보이스 보이스피싱 및 검찰 탐지기술 연구개발 보도: https://m.go.seoul.co.kr/news/society/2024/04/01/20240401500181?cp=go&id=20240401500181
+- 홍콩 딥페이크 화상회의 금융사기 보도: https://www.scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe
+- 홍콩 딥페이크 화상회의 금융사기 보도: https://www.thestandard.com.hk/news/article/213122/HKs-first-deepfake-video-conference-scam-involving-HK200-million
+- 일레븐랩스 즉석 음성 복제 권장 분량(ElevenLabs Docs, 현재 주소): https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/instant-voice-cloning
+- 오픈AI Voice Engine 15초 음성 샘플(오픈AI): https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices/
+- 홍콩 딥페이크 화상회의 사기와 아럽(Dezeen, 2024-05-17): https://www.dezeen.com/2024/05/17/arup-victim-deepfake-video-scam/
+- 2024년 보이스피싱 피해액(아이뉴스24, 2026-09-23): https://m.inews24.com/v/2008688
+- 보이스피싱 건수·피해액 감소 집계(아이뉴스24): https://www.inews24.com/view/2001252
+- 가족 안전 단어 권고(FBI IC3 공익 안내, 2024-12-03): https://www.ic3.gov/psa/2024/psa241203
+- 경찰청 보이스피싱 예방 안내(전기통신금융사기 통합대응단): https://www.counterscam112.go.kr/bbs002/board/boardDetail.do?pageIndex=1&pageUnit=10&pstSn=5&searchCondition=1&searchKeyword=
+- 통신 3사 AI 보이스피싱 탐지 서비스(경향신문, 2026-02-12): https://www.khan.co.kr/article/202602121311001
+- 여신거래·비대면 계좌개설 안심차단(금융위원회): https://www.fsc.go.kr/no010101/84123
+
+### 04. 진실의 위기, 무엇을 믿을 것인가
+
+- 조선비즈 딥페이크·AI 허위정보 보도: https://biz.chosun.com/en/en-society/2025/10/14/KZDUEVDTZNA53OJTFN6S3TXNWM/
+- 조선비즈 딥페이크·AI 허위정보 보도: https://biz.chosun.com/en/en-society/2026/03/10/I3B3QEOZHBG75CB7INJL7THJAA/?outputType=amp
+- AI 허위정보와 선거 리스크 보도: https://cm.asiae.co.kr/en/article/2026012112451263037
+- 가봉 대통령 영상 딥페이크 의혹과 쿠데타 시도 보도: https://www.bbc.com/news/world-africa-46779828
+- 가봉 쿠데타와 딥페이크 의혹 분석: https://www.ifrei.org/article50-2019-Failed-Coup-in-Gabon-The-Deepfake-Theory
+- 가봉 대통령 영상 딥페이크 의혹 보도: https://www.motherjones.com/politics/2019/03/deepfake-gabon-ali-bongo/
+- Liars Dividend 정치 딥페이크 연구 논문: https://www.cambridge.org/core/journals/american-political-science-review/article/liars-dividend-can-politicians-claim-misinformation-to-evade-accountability/687FEE54DBD7ED0C96D72B26606AA073
+- MIT Technology Review 딥페이크 진실성 위기 칼럼: https://www.technologyreview.com/2019/10/10/132667/the-biggest-threat-of-deepfakes-isnt-the-deepfakes-themselves/
+- 선거 관련 딥페이크 고발 보도: https://koreajoongangdaily.joins.com/news/2025-05-29/national/2025presidential/NEC-files-charges-against-3-for-electionrelated-deepfakes/2319040
+- 대통령 딥페이크 투자 사기 수사 보도: https://koreajoongangdaily.joins.com/news/2025-10-14/national/socialAffairs/Police-investigate-deepfake-scam-depicting-President-Lee-promoting-fraudulent-AI-investment-platform/2419874
+- 한국 AI 기본법 워터마크 의무화 보도: https://koreajoongangdaily.joins.com/news/2026-01-22/business/tech/Koreas-groundbreaking-AI-law-requires-watermarks-on-generated-content-but-enforcement-gaps-remain/2506349
+- AI 딥페이크 탐지기술 정부 시연회: https://m.korea.kr/news/policyNewsView.do?newsId=156748184
+- 공직선거법 제82조의8 딥페이크 선거운동 제한: https://www.law.go.kr/법령/공직선거법/제82조의8
+- 선거 딥페이크 삭제요청 증가 및 AI 탐지모델 보도: https://www.yna.co.kr/view/AKR20260310090151530
+- 헌법재판소 전기통신기본법 허위통신 조항 위헌 결정: https://ccourt.go.kr/site/kor/ex/bbs/View.do?bcIdx=941574&cbIdx=1106
+- AI 기본법 일반 이용자 표시 의무 제외 보도: https://m.mk.co.kr/amp/11939815
+- AI 딥페이크와 허위정보 대응 보도: https://www.asiae.co.kr/en/article/2025101421144989985
+- 백악관 조작 영상 공유 논란 보도: https://www.buzzfeednews.com/article/charliewarzel/the-white-house-shared-a-doctored-video-to-support-punishing
+- Jim Acosta 백악관 영상 조작 논란 보도: https://time.com/5449401/jim-acosta-cnn-trump-video/
+- Jim Acosta 조작 영상 CBS 보도: https://www.cbsnews.com/news/jim-acosta-sarah-sanders-cnn-reporter-white-house-intern-video-doctored/
+- 딥페이크 탐지 취약성 설문조사 자료: https://www.iproov.com/press/study-reveals-deepfake-blindspot-detect-ai-generated-content
+- 미국 의회도서관 한국 AI 기본법 해설: https://www.loc.gov/item/global-legal-monitor/2026-02-20/south-korea-comprehensive-ai-legal-framework-takes-effect/
+- 오픈넷 딥페이크·표현의 자유 자료: https://www.opennetkorea.org/en/wp/7058
+- Pew Research 조작 영상 규제 여론조사: https://www.pewresearch.org/fact-tank/2019/06/14/about-three-quarters-of-americans-favor-steps-to-restrict-altered-videos-and-images
+- Pew Research 허위뉴스·조작 영상 인식 조사: https://www.pewresearch.org/journalism/2019/06/05/3-americans-think-made-up-news-and-videos-create-more-confusion-than-other-types-of-misinformation/
+- 선거 딥페이크·허위정보 보도: https://www.seoul.co.kr/news/politics/local-election2026/2026/04/22/20260422006003
+- 미국 상무부 한국 AI 기본법 시장 정보: https://www.trade.gov/market-intelligence/south-korea-ai-basic-act
+- 낸시 펠로시 조작 영상 확산 보도: https://www.washingtonpost.com/technology/2019/05/24/faked-pelosi-videos-slowed-make-her-appear-drunk-spread-across-social-media/
+- 낸시 펠로시 조작 영상 팩트체크: https://www.factcheck.org/2019/05/manipulated-video-targeting-pelosi-goes-viral/
+- 낸시 펠로시 조작 영상 PolitiFact 검증: https://www.politifact.com/factchecks/2019/may/24/politics-watchdog/viral-video-nancy-pelosi-speech-was-manipulated/
+- 가봉 봉고 대통령 뇌졸중 보도(Al Jazeera, 2018-10-29): https://www.aljazeera.com/news/2018/10/29/gabon-president-ali-bongo-hospitalised-in-saudi-arabia
+- 봉고 대통령 신년 연설 영상 논란(NPR, 2019-01-07): https://www.npr.org/2019/01/07/682847934/
+- '거짓말쟁이의 배당금' 개념(Chesney·Citron, California Law Review): https://www.californialawreview.org/print/deep-fakes-a-looming-challenge-for-privacy-democracy-and-national-security
+- '거짓말쟁이의 배당금' 논문 저장소 사본(BU Law): https://scholarship.law.bu.edu/faculty_scholarship/640/
+- 진짜 영상을 딥페이크라고 주장한 재판 사례(NPR, 2023-05-08): https://www.npr.org/2023/05/08/1174132413/people-are-trying-to-claim-real-videos-are-deepfakes-the-courts-are-not-amused
+- 펠로시 속도 조작 영상 분석(PolitiFact, 2019-05-28): https://www.politifact.com/article/2019/may/28/after-doctored-pelosi-video-goes-viral-expert-warn
+- 허위정보 형사 처벌 규정의 공백(《주간경향》, 2025-12-24): https://weekly.khan.co.kr/article/202512241428001
+- 미국인의 조작 뉴스 인식 조사(퓨 리서치, 2019-06-05): https://www.pewresearch.org/journalism/2019/06/05/many-americans-say-made-up-news-is-a-critical-problem-that-needs-to-be-fixed/
+- 정책브리핑, AI 기본법 시행(2026-01-21): https://www.korea.kr/news/policyNewsView.do?newsId=148958380
+- 국가법령정보센터, 정보통신망법(법률 제21305호, 2026-07-07 시행): https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=282481
+
+### 05. 딥페이크 탐지: 가짜를 잡아내는 실전 도구
+
+- AI Privacy Labs Hugging Face 실습 도구: https://huggingface.co/spaces/jangminhyeok/ai-privacy-labs
+- Hugging Face AI 모델·데모 플랫폼: https://huggingface.co/
+- Community Forensics 이미지 생성 탐지 논문: https://arxiv.org/abs/2411.04125
+- Community Forensics 이미지 생성 탐지 구현: https://github.com/JeongsooP/Community-Forensics
+- OwensLab Community Forensics 224 모델: https://huggingface.co/OwensLab/commfor-model-224
+- OwensLab Community Forensics 384 모델: https://huggingface.co/OwensLab/commfor-model-384
+- AI·딥페이크·실제 이미지 3분류 모델: https://huggingface.co/prithivMLmods/AI-vs-Deepfake-vs-Real-Siglip2
+- GenD 얼굴 딥페이크 탐지 모델: https://huggingface.co/yermandy/GenD_CLIP_L_14
+- GenD 얼굴 딥페이크 탐지 논문: https://arxiv.org/abs/2503.19683
+- GenD 얼굴 딥페이크 탐지 구현: https://github.com/yermandy/deepfake-detection
+- SuSy 생성기 출처 추정 모델: https://huggingface.co/HPAI-BSC/SuSy
+- SuSy 생성기 출처 추정 구현: https://github.com/HPAI-BSC/SuSy
+- AST 오디오 분류 모델 논문: https://arxiv.org/abs/2104.01778
+- MIT CSAIL AST 오디오 분류 논문 PDF: https://sls.csail.mit.edu/publications/2021/YuanGong_Interspeech-2021.pdf
+- AST-ASVspoof5 합성 음성 탐지 모델: https://huggingface.co/MattyB95/AST-ASVspoof5-Synthetic-Voice-Detection
+- ASVspoof5 음성 위조 탐지 평가계획: https://www.asvspoof.org/file/ASVspoof5___Evaluation_Plan_Phase2.pdf
+- KT 후후 AI 보이스피싱 탐지서비스 2.0 보도: https://www.asiae.co.kr/article/2025072910470010081
+- KT 문맥분석·음성인식 결합 보이스피싱 탐지서비스 상용화: https://www.fnnews.com/ampNews/202507291202011714
+- KT 후후 AI 보이스피싱 탐지서비스 성문·딥보이스 기능 보도: https://www.ajunews.com/view/20250729084626613
+- KT 후후 AI 보이스피싱 탐지서비스 탐지 정확도·피해 예방액 보도: https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03647366642239440
+- NIST 합성 미디어 탐지 프로그램: https://www.nist.gov/itl/iad/mig/synthetic-media-detection
+- Hugging Face Spaces ZeroGPU 이용 조건: https://huggingface.co/docs/hub/spaces-zerogpu
+- ASVspoof 5 음성 위조 탐지 데이터셋(arXiv 2408.08739): https://arxiv.org/abs/2408.08739
+- 정부·삼성·통신 3사 보이스피싱 탐지 시스템(블로터, 2026-02-12): https://www.bloter.net/news/articleView.html?idxno=654293
+- 통신사별 AI 보이스피싱 탐지 서비스(전자신문, 2026-02-12): https://m.etnews.com/20260212000065
+- LG유플러스 익시오 '안티딥보이스'(LG유플러스 뉴스룸): https://news.lguplus.com/19696
+
+## 5장 딥페이크와 AI 무단 학습을 막는 기술
+
+### Intro. AI에게 학습당한 내 그림, 되돌릴 수 없었다.
+
+- 이미지 보호 도구 우회 연구 언급(Promise Legal, 2026-05-08): https://blog.promise.legal/visual-artist-ai-training-opt-out-guide/
+
+### 01. AI는 어떻게 내 사진을 훔쳐가는가
+
+- AI 학습 데이터와 정보인권 발표자료: https://act.jinbo.net/wp/wp-content/uploads/2025/04/20250416_%EC%9D%B4%EC%9D%80%EC%9A%B0.pdf
+- GPT-3 학습 데이터 규모 논문: https://ailab-ua.github.io/courses/resources/GPT3_Brown_2020.pdf
+- Meta EU 이용자 데이터 AI 학습 중단 보도: https://arstechnica.com/tech-policy/2024/06/meta-halts-plans-to-train-ai-on-facebook-instagram-posts-in-eu/
+- 확산모델 학습 데이터 식별(CDI) 연구: https://arxiv.org/abs/2411.12858
+- 확산모델 학습 데이터 식별(CDI) 연구: https://cispa.de/en/research/publications/84567-cdi-copyrighted-data-identification-in-diffusion-models
+- NVIDIA StyleGAN 기술 블로그: https://developer.nvidia.com/blog/?p=17148
+- LAION 데이터셋 및 Have I Been Trained: https://haveibeentrained.com/
+- 정보인권연구소 AI 학습 데이터 자료: https://idr.jinbo.net/2359
+- 진보네트워크센터·정보인권연구소 Meta·X AI 학습 개인정보 신고: https://act.jinbo.net/wp/49948/
+- LAION 데이터셋 및 Have I Been Trained: https://laion.ai/blog/laion-400-open-dataset/
+- LAION 데이터셋 및 Have I Been Trained: https://laion.ai/blog/laion-5b/
+- LAION-5B CSAM 논란 후 안전성 검토: https://laion.ai/notes/laion-maintenance/
+- LAION 데이터셋 및 Have I Been Trained: https://laion.ai/blog/relaion-5b/
+- LAION 데이터셋 및 Have I Been Trained: https://laion.ai/laion-5b-a-new-era-of-open-large-scale-multi-modal-datasets/
+- Stanford Internet Observatory LAION-5B CSAM 보고서: https://stacks.stanford.edu/file/druid:kh752sm9123/ml_training_data_csam_report-2023-12-23.pdf
+- Spawning AI 학습 데이터 옵트아웃 도구: https://spawning.ai/
+- Spawning AI 작품 옵트아웃 요청 규모 보도: https://openfuture.eu/note/spawning-ai-announces-to-have-collected-opt-out-requests-for-80-million-artworks/
+- Spawning AI Do Not Train 계획 보도: https://techcrunch.com/2023/05/03/spawning-lays-out-its-plans-for-letting-creators-opt-out-of-generative-ai-training/
+- 알고리즘 시대 저작권 소송 해설: https://taylorhampton.co.uk/copyright-law-in-the-age-of-algorithms-the-case-reshaping-creative-rights/
+- Meta EU 사용자 데이터 AI 학습 일시 중단 보도: https://techcrunch.com/2024/06/14/meta-pauses-plans-to-train-ai-using-european-users-data-bowing-to-regulatory-pressure/
+- Clearview AI 얼굴 이미지 데이터베이스 규모: https://www.clearview.ai/post/how-we-store-and-search-30-billion-faces
+- 개인정보보호위원회 공개 데이터 AI 개발·서비스 처리 가이드라인 영문 보도자료: https://www.pipc.go.kr/eng/user/ltn/new/noticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=2591
+- 개인정보보호위원회 공개된 개인정보 AI 처리 안내서 원문: https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=10375
+- New York Times 빅테크 AI 학습 데이터 수집 보도: https://www.nytimes.com/2024/04/06/technology/tech-giants-harvest-data-artificial-intelligence.html
+- YouTube 영상 전사와 AI 학습 보도: https://www.theverge.com/2024/4/6/24122915/openai-youtube-transcripts-gpt-4-training-data-google
+- 커먼 크롤 크롤러 CCBot과 robots.txt(Common Crawl): https://commoncrawl.org/ccbot
+- 크네슈케 대 LAION 판결(Hogan Lovells AI 소송 추적): https://digital-client-solutions.hoganlovells.com/resources/ai-litigation-case-law-tracker/case/robert-kneschke-vs-laion-e-v
+- 오픈AI·구글의 유튜브 자막 학습 보도(Engadget, 2024-04-06): https://www.engadget.com/openai-and-google-reportedly-used-transcriptions-of-youtube-videos-to-train-their-ai-models-163531073.html
+- 메타 AI 학습 옵트아웃 방법(MIT Technology Review, 2024-06-14): https://www.technologyreview.com/2024/06/14/1093789/how-to-opt-out-of-meta-ai-training/
+- 메타 유럽 이용자 AI 학습 재개(메타 뉴스룸, 2025-04-14): https://about.fb.com/news/2025/04/making-ai-work-harder-for-europeans/
+- 메타 영국 이용자 AI 학습 재개(TechCrunch, 2024-09-13): https://techcrunch.com/2024/09/13/meta-reignites-plans-to-train-ai-using-uk-users-public-facebook-and-instagram-posts/
+- 아일랜드 DPC의 메타 AI 학습 관련 입장(The Register, 2025-05-22): https://www.theregister.com/2025/05/22/irish_data_protection_commission_gives/
+- X의 EU 이용자 그록 학습 중단 합의(Euronews, 2024-09-06): https://www.euronews.com/2024/09/06/irish-court-drops-privacy-case-after-x-agrees-to-never-use-eu-users-tweets-to-train-grok-a
+- X 그록 학습 중단과 아일랜드 DPC(RPC): https://rpclegal.com/snapshots/data-protection/autumn-2024/x-suspends-training-of-ai-chatbot-grok-following-irish-dpc-pressure
+- 링크드인 생성형 AI 학습 설정(링크드인 도움말): https://www.linkedin.com/help/linkedin/answer/a5538339
+- 링크드인 영국 이용자 데이터 학습 중단(TechCrunch, 2024-09-20): https://techcrunch.com/2024/09/20/linkedin-has-stopped-grabbing-u-k-users-data-for-ai/
+- 국내 플랫폼의 AI 학습 관련 보도(동아일보, 다음 뉴스): https://v.daum.net/v/20230805014032687
+- 생성형 AI 개인정보 안내서에 대한 시민단체 공동논평(참여연대): https://peoplepower21.org/publiclaw/1978869
+- 「개인정보 보호법」 AI 개발 특례 개정(전자신문, 2026-08-20): https://www.etnews.com/20260820000393
+- 「개인정보 보호법」 AI 학습 특례 해설(datalaw.kr): https://datalaw.kr/guides/pipa-ai-training-exception/
+- 문체부 생성형 AI 저작권 안내서(경향신문, 2023-12-27): https://www.khan.co.kr/article/202312271731001
+- Have I Been Trained 재개(Spawning 블로그, 2024-02-13): https://spawning.substack.com/p/have-i-been-trained-is-back
+- EU AI 학습 데이터 공개 양식(WilmerHale, 2025-07): https://wilmerhale.com/en/insights/blogs/wilmerhale-privacy-and-cybersecurity-law/european-commission-releases-mandatory-template-for-public-disclosure-of-ai-training-data
+- 《동아일보》, 네이버 약관 공정위 판단 유보(2025-06-06): https://www.donga.com/news/Economy/article/all/20250605/131755200/2
+
+### 02. 적대적 공격: AI의 눈을 속이는 마법
+
+- 적대적 예제 기초 논문: https://arxiv.org/abs/1412.6572
+- Glaze 스타일 모방 방지 논문: https://arxiv.org/abs/2302.04222
+- PhotoGuard 악의적 이미지 편집 방어: https://arxiv.org/abs/2302.06588
+- DiffusionGuard 악의적 이미지 편집 방어 논문: https://arxiv.org/abs/2410.05694
+- 적대적 예제 기초 논문: https://developer.nvidia.com/blog/combating-adversarial-attacks-barrage-random-transforms/
+- DiffusionGuard 공식 코드 저장소: https://github.com/choi403/DiffusionGuard
+- PhotoGuard 악의적 이미지 편집 방어: https://github.com/MadryLab/photoguard
+- Glaze 스타일 모방 방지 도구: https://glaze.cs.uchicago.edu/aboutus.html
+- Glaze 스타일 모방 방지 도구: https://glaze.cs.uchicago.edu/download.html
+- Google Gemini 앱 Nano Banana 2 공식 업데이트: https://workspaceupdates.googleblog.com/2026/02/introducing-nano-banana-2-in-gemini-app.html
+- PhotoGuard 악의적 이미지 편집 방어: https://gradientscience.org/photoguard/
+- MIT PhotoGuard 이미지 조작 방어 연구 보도: https://news.mit.edu/2023/using-ai-protect-against-ai-image-manipulation-0731
+- Nightshade 데이터 포이즈닝 도구: https://nightshade.cs.uchicago.edu/
+- Nightshade 데이터 포이즈닝 도구: https://nightshade.cs.uchicago.edu/downloads.html
+- OpenAI ChatGPT Images 2.0 공식 발표: https://openai.com/index/introducing-chatgpt-images-2-0/
+- OpenAI ChatGPT 이미지 편집 도움말: https://help.openai.com/en/articles/9055440-editing-your-images-with-dall-e%E2%80%8B
+- PhotoGuard 악의적 이미지 편집 방어: https://photoguard.csail.mit.edu/
+- 적대적 예제 기초 논문: https://research.google/pubs/explaining-and-harnessing-adversarial-examples/
+- Fawkes 얼굴 인식 회피 도구: https://sandlab.cs.uchicago.edu/fawkes/
+- Nightshade 데이터 포이즈닝 도구: https://techcrunch.com/2024/01/26/nightshade-the-tool-that-poisons-data-gives-artists-a-fighting-chance-against-ai/
+- Shawn Shan Glaze/Nightshade 연구자 소개: https://www.technologyreview.com/innovator/shawn-shan/
+- 적대적 예제 첫 보고(Szegedy 외, arXiv 1312.6199): https://arxiv.org/abs/1312.6199
+- 이미지 보호 도구 강건성 평가(Hönig 외 2024, arXiv 2406.12027): https://arxiv.org/abs/2406.12027
+- AI 아트 보호 도구 우회 연구 LightShed(케임브리지대, 2025-06-24): https://www.cst.cam.ac.uk/news/researchers-say-ai-art-protection-tools-still-leave-creators-risk
+- DiffusionGuard 연구(ICLR 2025): https://proceedings.iclr.cc/paper_files/paper/2025/hash/43b77cef2a83a25aa27d3271d209e4fd-Abstract-Conference.html
+- 오픈AI, ChatGPT Images 2.5 System Card(2026-09-08): https://deploymentsafety.openai.com/chatgpt-images-2-5
+- 구글, Nano Banana 2(2026-02-26): https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/
+- Gemini API, Nano Banana 2.1 모델 문서(2026-10-06 갱신): https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-2.1
+
+### 03. 데이터 포이즈닝: 무단 학습에 대응하기
+
+- Nightshade 데이터 포이즈닝 기술 보도: https://apnews.com/article/fa2c561a33c7b6714a7657255a3fbdf1
+- AntiPure 이미지 커스터마이징 방어 논문: https://arxiv.org/abs/2509.13922
+- Nightshade 데이터 포이즈닝 논문: https://arxiv.org/abs/2310.13828
+- Disney·Universal v. Midjourney 저작권 소송: https://arstechnica.com/ai/2025/06/in-landmark-suit-disney-and-universal-sue-midjourney-for-ai-character-theft/
+- AI 학습 데이터 보호 기술 보도: https://cm.asiae.co.kr/en/article/2025091820372867870
+- Nightshade 데이터 포이즈닝 도구: https://nightshade.cs.uchicago.edu/faq.html
+- Nightshade 데이터 포이즈닝 도구: https://nightshade.cs.uchicago.edu/guide.html
+- Nightshade 데이터 포이즈닝 도구: https://nightshade.cs.uchicago.edu/whatis.html
+- Midjourney 창업자 학습 이미지 수집 발언 보도: https://petapixel.com/2022/12/21/midjourny-founder-admits-to-using-a-hundred-million-images-without-consent/
+- AI 저작권·데이터 학습 분쟁 보도: https://view.asiae.co.kr/en/article/2025011318184544181
+- Disney·Universal v. Midjourney 저작권 소송: https://www.cnbc.com/2025/06/11/disney-universal-midjourney-ai-copyright.html
+- Getty Images v. Stability AI 영국 고등법원 사건 요약: https://www.judiciary.uk/judgments/getty-images-v-stability-ai/
+- Getty Images v. Stability AI 저작권 소송: https://www.judiciary.uk/wp-content/uploads/2025/11/Getty-Images-v-Stability-AI.pdf
+- Disney·Universal v. Midjourney 저작권 소송 법률 해설: https://www.law.georgetown.edu/tech-institute/research-insights/insights/disney-nbc-universal-and-dreamworks-file-major-ip-lawsuit-against-ai-image-generator/
+- 방송사 뉴스 콘텐츠 AI 학습 소송 기록: https://www.aiaaic.org/aiaaic-repository/ai-algorithmic-and-automation-incidents/naver-sued-for-using-broadcaster-content-to-train-ai-systems
+- 방송사 뉴스 콘텐츠 AI 학습 소송 및 AI 저작권 협의체: https://www.koreatimes.co.kr/www/nation/2025/01/281_390373.html
+- Getty Images v. Stability AI 저작권 소송: https://www.lw.com/en/insights/getty-images-v-stability-ai-english-high-court-rejects-secondary-copyright-claim
+- Disney·Universal v. Midjourney 저작권 소송: https://www.theguardian.com/technology/2025/jun/11/disney-universal-ai-lawsuit
+- 게티 이미지 대 스태빌리티 AI 소송(AI Lawsuit Tracker): https://ailawsuittracker.com/cases/getty-v-stability-ai/
+- 게티 이미지 스태빌리티 AI 제소와 워터마크(SiliconANGLE, 2023-02-06): https://siliconangle.com/2023/02/06/getty-images-sues-stability-ai-copyright-trademark-infringement/
+- 게티 대 스태빌리티 항소 허가(IPKat, 2026-01-07): https://ipkitten.blogspot.com/2026/01/permission-to-appeal-granted-in-getty.html
+- 미드저니 상대 영화사 소송 경과(Variety, 2026): https://variety.com/2026/film/news/midjourney-studios-ai-copyright-discovery-1236800902/
+- 지상파 3사 네이버 AI 학습 소송(한국기자협회): https://www.journalist.or.kr/news/article.html?no=59634
+- 문체부 AI-저작권 제도개선 협의체 발족(뉴스서울): https://newsseoul.co.kr/news/view/1065607822254860
+- AI 저작권 안내서·가이드라인 보도(다음 뉴스, 2025-06-13): https://v.daum.net/v/20250613082054349
+- 정부 AI 저작권 안내서 발표(정책브리핑): https://www.korea.kr/briefing/pressReleaseView.do?newsId=156746205
+- 「저작권법」 개정 논의(한국기자협회, 2026-01-15): https://www.journalist.or.kr/news/article.html?no=60135
+- LightShed 논문(USENIX Security 2025): https://www.usenix.org/conference/usenixsecurity25/presentation/foerster
+- 미슈콘 드 레이아, 생성형 AI 지식재산 소송 추적(2026-09-18 갱신, 2차 자료): https://www.mishcon.com/generative-ai-intellectual-property-cases-and-policy-tracker
+
+### 04. 디지털 워터마킹: 내 것이라는 증거를 남겨라
+
+- Google SynthID 개발자 문서: https://ai.google.dev/responsible/docs/safeguards/synthid
+- Google SynthID Detector 공개 보도: https://arstechnica.com/ai/2025/05/google-launches-online-portal-to-detect-watermarked-ai-content/
+- Adobe C2PA 창립 참여 발표: https://blog.adobe.com/en/publish/2021/02/22/adobe-continues-content-authenticity-commitment-founder-c2pa-standards-org
+- Adobe Content Credentials 도입·디지털 영양 성분표 비유: https://blog.adobe.com/en/publish/2023/03/21/new-era-attribution-with-content-credentials
+- Adobe TrustMark 공식 구현 및 기술 개요: https://github.com/adobe/trustmark
+- Adobe TrustMark 공식 문서: https://opensource.contentauthenticity.org/docs/trustmark/
+- Adobe TrustMark FAQ 및 C2PA 연동 설명: https://opensource.contentauthenticity.org/docs/trustmark/faq/
+- 디지털 이미지 워터마킹 기법 리뷰: https://www.mdpi.com/2078-2489/11/2/110
+- 오류정정코드 기반 강건 워터마킹 연구: https://jis-eurasipjournals.springeropen.com/articles/10.1186/1687-417X-2013-1
+- TrustMark 강건한 워터마킹 논문: https://arxiv.org/abs/2311.18297
+- TrustMark ICCV 2025 논문 PDF: https://openaccess.thecvf.com/content/ICCV2025/papers/Bui_TrustMark_Robust_Watermarking_and_Watermark_Removal_for_Arbitrary_Resolution_Images_ICCV_2025_paper.pdf
+- Google Gemini 이미지 검증 기능 발표: https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/
+- Google SynthID Detector 공개·100억 건 워터마킹 수치: https://blog.google/innovation-and-ai/products/google-synthid-ai-content-detector/
+- C2PA 창립 경위 및 참여기관 역사: https://c2pa.ai/history
+- C2PA 공식 연합 소개: https://c2pa.org/
+- C2PA 메타데이터 제거·스크린샷 한계 FAQ: https://c2pa.org/faqs/
+- C2PA 표준 작동 원리 해설: https://c2pa.org/specifications/specifications/2.2/explainer/Explainer.html
+- C2PA 2.2 표준 명세: https://c2pa.org/specifications/specifications/2.2/index.html
+- Content Credentials 용어 및 참여 기관 설명: https://contentcredentials.org/glossary/
+- Google SynthID 텍스트·비디오 워터마킹 공개: https://deepmind.google/discover/blog/watermarking-ai-generated-text-and-video-with-synthid/
+- Google DeepMind SynthID 기술 개요: https://deepmind.google/technologies/synthid/
+- SynthID 텍스트 워터마킹 Transformers 공개: https://huggingface.co/blog/synthid-text
+- Microsoft C2PA 설립 발표자료: https://news.microsoft.com/source/2021/02/22/technology-and-media-entities-join-forces-to-create-standards-group-aimed-at-building-trust-in-online-content/
+- C2PA 기술 FAQ: https://spec.c2pa.org/faq/
+- C2PA 2.0 표준 세부 명세: https://spec.c2pa.org/specifications/specifications/2.0/specs/C2PA_Specification.html
+- C2PA 2.2 표준 세부 명세: https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification.html
+- Adobe Content Credentials 확인 도구 도움말: https://helpx.adobe.com/ca/creative-cloud/apps/adobe-content-authenticity/content-credentials/view-content-credentials.html
+- Adobe Photoshop Content Credentials 사용 방법: https://www.adobe.com/learn/photoshop/web/secure-image-data-enable-content-credentials-photoshop
+- OpenAI 생성 이미지 C2PA/SynthID 및 메타데이터 한계: https://help.openai.com/en/articles/8912793-c2pa-in-dall-e-3?trk=public_post_comment-text
+- Google SynthID Detector 보도: https://techcrunch.com/2025/05/20/googles-new-synthid-detector-can-help-spot-ai-slop/
+- Leica Content Credentials 지원 카메라: https://leica-camera.com/en-US/photography/content-credentials
+- Nikon 콘텐츠 출처 인증 카메라 발표: https://www.nikon.com/company/news/2024/1017_01.html
+- Nikon Z6III C2PA/Content Credentials 설정 매뉴얼: https://onlinemanual.nikonimglib.com/z6III/en/adding_c2pa_426.html
+- Nikon Authenticity Service 콘텐츠 인증: https://www.nikonusa.com/content/nikon-authenticity-service
+- Sony Camera Verify 및 콘텐츠 출처 인증: https://www.sony.co.uk/presscentre/camera-verify-now-supports-video-for-external-sharing-of-authenticity-information
+- 니콘 Z6III C2PA 인증 서비스 중단(PetaPixel, 2025-09-22): https://petapixel.com/2025/09/22/nikon-cant-fully-solve-the-z6-iiis-c2pa-problems-alone/
+- 니콘 C2PA 인증 문제 보도(heise): https://heise.de/-10667707
+- 픽셀 카메라 콘텐츠 자격 증명의 포함 정보(구글 도움말): https://support.google.com/pixelcamera/answer/16507662
+- TrustMark 용량과 오류 정정 모드(어도비 GitHub CONFIG.md): https://raw.githubusercontent.com/adobe/trustmark/main/python/CONFIG.md
+- EU 인공지능법 제50조 적용 시점 개정(Regulation (EU) 2026/1744): https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1744
+- EUR-Lex, Regulation (EU) 2026/1744: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R1744
+- 구글 딥마인드, SynthID: https://deepmind.google/models/synthid/
+
+### 05. 메타데이터 제거: 나의 디지털 흔적 지우기
+
+- EXIF 1.0·EXIF 3.0 발표 이력 및 주요 변경점: https://iptc.org/news/exif-3-0-released-featuring-utf-8-support/
+- CIPA EXIF 3.0 공식 명세 PDF: https://www.cipa.jp/std/documents/e/DC-008-Translation-2023-E.pdf
+- CIPA EXIF 3.0 개요 자료: https://www.cipa.jp/std/documents/e/Exif3.0-Overview_E.pdf
+- CIPA 카메라 표준 문서 목록: https://www.cipa.jp/std/std-sec_e.html
+- Library of Congress의 EXIF 파일 포맷 설명: https://www.loc.gov/preservation/digital/formats/fdd/fdd000618.shtml
+- IPTC 사진 메타데이터 표준 설명: https://iptc.org/standards/photo-metadata/
+- IPTC 사진 메타데이터와 Google Images 안내: https://iptc.org/standards/photo-metadata/quick-guide-to-iptc-photo-metadata-and-google-images/
+- ExifTool 공식 도구 및 메타데이터 읽기·삭제 기능: https://exiftool.org/
+- ExifTool EXIF 태그 목록: https://exiftool.org/TagNames/EXIF.html
+- X 사진 업로드 시 EXIF 임시 보관 및 비공개 처리: https://help.x.com/en/using-x/posting-gifs-and-pictures
+- Meta 개인정보처리방침의 콘텐츠 메타데이터 수집 설명: https://www.facebook.com/privacy/explanation/
+- SNS 공개 이미지의 EXIF 노출 제한과 업로드 전 제거 권고: https://www.dni.gov/files/NCSC/documents/campaign/Identity_and_Privacy_Owners_Guide_Jan21.pdf
+- Google Drive 파일 업로드 및 다운로드 방식: https://support.google.com/drive/answer/2424368
+- Google Drive 파일 다운로드 도움말: https://support.google.com/drive/answer/2423534
+- Apple 사진 위치 메타데이터 확인·삭제·공유 제외 방법: https://support.apple.com/guide/personal-safety/manage-location-metadata-in-photos-ips0d7a5df82/web
+- Apple iPhone 사진 공유 시 날짜·위치·기기 메타데이터 포함 설명: https://support.apple.com/guide/iphone/share-photos-and-videos-iphf28f17237/ios
+- Samsung 갤러리 사진·영상 위치 데이터 제거 방법: https://www.samsung.com/us/support/answer/ANS10002535/
+- Samsung 갤러리 공유 시 위치 데이터 제거 옵션: https://www.samsung.com/nz/support/mobile-devices/removing-location-data-from-photos-in-the-gallery/
+- Windows 사진 메타데이터 확인·편집·제거 방법: https://www.windowscentral.com/software-apps/windows-11/how-to-edit-image-metadata-in-windows-11-and-windows-10
+- 카카오톡 사진 화질 옵션별 EXIF 보존 여부 실험: https://amateurteamblog.tistory.com/256
+- EXIF 개정 이력(ExifTool 변경 이력): https://exiftool.org/history.html
+- 맥 미리보기에서 사진 위치 정보 제거(publicspace.net): https://www.publicspace.net/blog/remove-metadata-from-photos-mac/
+- 2019년 일본 사진 배경으로 집을 찾아낸 사건(SCMP): https://amp.scmp.com/week-asia/people/article/3052704/
+- CIPA, 표준 개정 이력(Exif 3.1, 2026-01-30): https://www.cipa.jp/e/std/history_sec.html
+
+## 6장 대화형 AI 챗봇 프라이버시의 모든 것
+
+### 01. 챗봇 메모리: AI는 당신과의 대화를 기억한다
+
+- ChatGPT 메모리 인젝션/SpAIware 보안 연구: https://arstechnica.com/security/2024/09/false-memories-planted-in-chatgpt-give-hacker-persistent-exfiltration-channel/
+- ChatGPT 메모리 인젝션/SpAIware 보안 연구: https://arxiv.org/abs/2412.06090
+- Johann Rehberger의 ChatGPT 메모리 프로필 분석: https://embracethered.com/blog/posts/2025/chatgpt-how-does-chat-history-memory-preferences-work/
+- ChatGPT 데이터 컨트롤·임시 채팅·30일 삭제 정책: https://help.openai.com/en/articles/7730893-temporary-chat
+- ChatGPT 메모리 FAQ 및 민감정보 메모리 처리: https://help.openai.com/en/articles/8590148-memory-faq
+- ChatGPT 메모리 도입·무료 사용자 확대·과거 대화 참조 기능: https://openai.com/index/memory-and-new-controls-for-chatgpt/
+- ChatGPT 메모리 Plus 확대 및 Europe/Korea 제외 릴리스 노트: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+- ChatGPT 개인 플랜 모델 학습 기본값 및 옵트아웃: https://help.openai.com/en/articles/8983130-what-if-i-want-to-keep-my-history-on-but-disable-model-training
+- ChatGPT 대화·파일 보관 정책: https://help.openai.com/en/articles/8983778-chat-and-file-retention-policies-in-chatgpt
+- Claude 소비자용 모델 학습 데이터 사용 정책: https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training
+- Anthropic 2025년 9월·10월 개인정보 정책 변경 및 5년 보관: https://privacy.claude.com/en/articles/10301952-updates-to-our-privacy-policy
+- Claude 소비자용 데이터 보관 기간·삭제 처리: https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data
+- Simon Willison의 ChatGPT 메모리 사례: https://simonwillison.net/2025/May/21/chatgpt-new-memory/
+- Claude 메모리 Team·Pro·Max 출시 및 Incognito Chat 릴리스: https://support.claude.com/en/articles/12138966-release-notes
+- Gemini Apps Activity·인적 검토·18개월/3년/72시간 보관 정책: https://support.google.com/gemini/answer/13594961
+- ChatGPT 메모리와 건강 정보 사례: https://www.axios.com/newsletters/axios-ai-plus-cc128fe8-9e1b-42ca-8c75-b681425dca55
+- ChatGPT 메모리 첫 발표(Axios, 2024-02-13): https://www.axios.com/2024/02/13/chatgpt-memory-digital-remember-responses-openai
+- ChatGPT 메모리 확대 제공(Maginative, 2024-04-30): https://www.maginative.com/article/chatgpts-memory-feature-rolls-out-to-most-users-what-you-need-to-know/
+- ChatGPT 새 메모리 방식 도입(implicator.ai, 2026-06-04): https://www.implicator.ai/openai-will-expand-chatgpt-memory-to-free-users-after-5x-compute-cut/
+- ChatGPT 메모리 'dreaming' 기능 보도(PCWorld): https://www.pcworld.com/article/3158111/chatgpt-new-dreaming-feature-makes-it-way-better-at-remembering-you.html
+- ChatGPT 메모리 'dreaming' 발표(오픈AI): https://openai.com/index/chatgpt-memory-dreaming
+- Claude 대화 검색과 메모리(Claude 도움말): https://support.claude.com/en/articles/11817273
+- ChatGPT 과거 대화 참조 기능 도입(TechCrunch, 2025-04-10): https://techcrunch.com/2025/04/10/openai-updates-chatgpt-to-reference-your-other-chats/
+- ChatGPT 무료 이용자 메모리 업그레이드(BleepingComputer): https://bleepingcomputer.com/news/artificial-intelligence/chatgpt-rolls-out-memory-upgrade-for-free-users
+- 오픈AI 모델 개선용 데이터 이용 안내(오픈AI 도움말 5722486): https://help.openai.com/en/articles/5722486
+- 앤트로픽 상업용 서비스 학습 이용 정책(Claude 개인정보 센터): https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-training
+- 앤트로픽 소비자 약관 변경 보도(GIGAZINE, 2025-09-01): https://www.gigazine.net/gsc_news/en/20250901-anthropic-claude-updates-consumer-terms-privacy-policy
+- 오픈AI 소비자 서비스 데이터 이용 FAQ(도움말 7039943): https://help.openai.com/en/articles/7039943
+- ChatGPT 메모리 사례 보도(Axios, 2025-07-11): https://www.axios.com/2025/07/11/chatgpt-memory-update
+- ChatGPT macOS 앱 메모리 악용 시연(Embrace The Red, 2024-09-20): https://embracethered.com/blog/posts/2024/chatgpt-macos-app-persistent-data-exfiltration/
+- AI 챗봇 메모리 내용 분석 연구(arXiv 2602.01450): https://arxiv.org/abs/2602.01450
+- ChatGPT 메모리 프로필 보도(Tom's Guide): https://tomsguide.com/ai/chatgpts-new-memory-builds-a-profile-of-you-on-its-own-and-openai-admits-you-cant-see-all-of-it
+- 오픈AI, Temporary Chat FAQ: https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt
+- 오픈AI, Data usage for consumer services FAQ: https://help.openai.com/en/articles/7039943-data-usage-for-consumer-services-faq
+- 오픈AI, Memory FAQ: https://help.openai.com/en/articles/8590148-memory-in-chatgpt
+
+### 02. 절대 말하면 안되는 것들, 챗봇 입력 금지 리스트
+
+- OpenAI의 ChatGPT 민감정보 입력 주의 안내: https://openai.com/index/how-chatgpt-protects-privacy/
+- NCSC 생성형 AI 사용 시 민감정보·개인정보 입력 금지 권고: https://www.ncsc.gov.ie/pdfs/Cybersecurity_Guidance_on_Generative_AI_for_PSBs.pdf
+- 미국 HHS ChatGPT 사용 시 PII·PHI·금융·조달·CUI 입력 금지 평가자료: https://www.hhs.gov/sites/default/files/os-chatgpt-2025-pta-piav.pdf
+- 개인정보보호법 제3자 제공 동의 요건: https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1020398489
+- 개인정보보호법 제3자 제공 위반 벌칙: https://law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1020371597
+- SEC 투자자 안내의 암호자산 개인키·시드문구 공유 금지: https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0
+- 삼성전자 ChatGPT 기밀 입력 사고: https://www.techspot.com/news/98181-samsung-warns-employees-chatgpt-privacy-dangers-following-confidential.html
+- Samsung 직원 ChatGPT 기밀 입력 사고 보도: https://www.theregister.com/2023/04/06/samsung_reportedly_leaked_its_own/
+
+### 03. 프롬프트 인젝션: 해킹당하는 챗봇
+
+- Bing Chat 시스템 프롬프트 유출 사례: https://arstechnica.com/information-technology/2023/02/ai-powered-bing-chat-spills-its-secrets-via-prompt-injection-attack/
+- ChatGPT 플러그인 취약점 사례 모음: https://embracethered.com/blog/posts/2023/chatgpt-plugin-vulns-chat-with-code/
+- YouTube 자막 간접 프롬프트 인젝션 시연: https://embracethered.com/blog/posts/2023/chatgpt-plugin-youtube-indirect-prompt-injection/
+- WebPilot Markdown 기반 데이터 유출 시연: https://embracethered.com/blog/posts/2023/chatgpt-webpilot-data-exfil-via-markdown-injection/
+- ChatGPT 메모리 인젝션/SpAIware 보안 연구: https://embracethered.com/blog/posts/2024/chatgpt-memory-attack-persistent-data-exfiltration/
+- OWASP LLM01 Prompt Injection 위험 항목: https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+- OWASP Generative AI Security Project LLM Top 10: https://genai.owasp.org/llm-top-10/
+- Chevrolet 딜러십 챗봇 프롬프트 인젝션 사례: https://gmauthority.com/blog/2023/12/gm-dealer-chat-bot-agrees-to-sell-2024-chevy-tahoe-for-1/
+- OWASP CI/CD 자격증명 위생 위험 항목: https://owasp.org/www-project-top-10-ci-cd-security-risks/CICD-SEC-6-Insufficient-Credential-Hygiene
+- OWASP LLM 애플리케이션 보안 Top 10: https://owasp.org/www-project-top-10-for-large-language-model-applications/
+- OWASP LLM 애플리케이션 보안 Top 10: https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-2023-v09.pdf
+- OWASP LLM 애플리케이션 보안 Top 10: https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf
+- Bing Sydney 간접 프롬프트 인젝션 사건 정리: https://promptinjection.report/posts/bing-sydney-indirect-prompt-injection-incident
+- Simon Willison의 프롬프트 인젝션 개념 제기: https://simonwillison.net/2022/Sep/12/prompt-injection/
+- Simon Willison의 프롬프트 인젝션 해설: https://simonwillison.net/2023/May/2/prompt-injection-explained/
+- Chevrolet 딜러십 챗봇 프롬프트 인젝션 사례: https://supp.support/blog/chevy-tahoe-one-dollar-chatbot
+- 자동차 딜러십 챗봇 1달러 판매 해프닝 보도: https://the-decoder.com/people-buy-brand-new-chevrolets-for-1-from-a-chatgpt-chatbot/
+- AI Incident Navigator 프롬프트 인젝션 사건: https://www.airi-navigator.com/incidents/622
+- Chevrolet 딜러십 챗봇 프롬프트 인젝션 사례: https://www.businessinsider.com/car-dealership-chatbot-chatgpt-chevy-tahoe-1-dollar-2023-12
+- Chevrolet 딜러십 챗봇 프롬프트 인젝션 사례: https://www.carscoops.com/2023/12/chevy-dealers-chatgpt-bot-agrees-to-sell-2024-tahoe-for-1/
+- Chevrolet 딜러십 챗봇 프롬프트 인젝션 사례: https://www.envive.ai/post/case-study-chevy-dealerships-ai-chatbot
+- Air Canada 챗봇 오안내 책임 판결문: https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do
+- Air Canada 챗봇 오안내 책임 사례 보도: https://www.lawyerherald.com/articles/52398/20240219/tribunal-decides-air-canada-owes-passengers-chatbot-s-misleading-bereavement.htm
+- Air Canada 챗봇 오안내 책임 사례: https://www.skadden.com/-/media/files/publications/2024/02/recent_developments_that_could-_impact_how_companies_offer_ai_based_customer_service_chatbots/recent_developments_that_could_impact_how_companies_offer_aibased_customer_service_chatbots.pdf
+- Chevrolet 딜러십 챗봇 프롬프트 인젝션 사례: https://www.theautopian.com/chevy-dealers-ai-chatbot-allegedly-recommended-fords-gave-free-access-to-chatgpt/
+- Bing Chat Sydney 내부 규칙 노출 보도: https://www.theverge.com/2023/2/9/23592647/microsoft-bing-ai-chatbot-sydney-secret-rules
+- ChatGPT 플러그인 프롬프트 인젝션 위험 보도: https://www.tomshardware.com/news/chatgpt-plugins-prompt-injection
+- YouTube 자막 기반 ChatGPT 프롬프트 인젝션 보도: https://www.tomshardware.com/news/chatgpt-vulnerable-to-youtube-prompt-injection
+- DAN 6.0 ChatGPT jailbreak 예시: https://www.reddit.com/r/ChatGPT/comments/10vinun/presenting_dan_60/
+- 프롬프트 인젝션에 대한 영국 NCSC 경고(2025-12-10): https://www.ncsc.gov.uk/news/mistaking-ai-vulnerability-could-lead-to-large-scale-breaches
+- 간접 프롬프트 인젝션 개념(Greshake 외, arXiv 2302.12173): https://arxiv.org/abs/2302.12173
+- ChatGPT 플러그인 프롬프트 인젝션과 Zapier 사례(Simon Willison, 2023-05-19): https://simonwillison.net/2023/May/19/chatgpt-prompt-injection/
+- AI 브라우저의 프롬프트 인젝션 취약성에 대한 오픈AI 언급(TechCrunch, 2025-12-22): https://techcrunch.com/2025/12/22/openai-says-ai-browsers-may-always-be-vulnerable-to-prompt-injection-attacks/
+- 오픈AI 아틀라스 프롬프트 인젝션 대응(오픈AI): https://openai.com/index/hardening-atlas-against-prompt-injection/
+- 브레이브의 퍼플렉시티 코멧 취약점 연구(The Register, 2025-08-20): https://www.theregister.com/2025/08/20/perplexity_comet_browser_prompt_injection/
+- 구글, 웹 프롬프트 인젝션(2026-04): https://blog.google/security/prompt-injections-web/
+- 브레이브, Comet 프롬프트 인젝션: https://brave.com/blog/comet-prompt-injection/
+
+### 04. 안전하게 챗봇 사용하는 설정 가이드
+
+- ChatGPT 데이터 컨트롤 설정 기능: https://help.openai.com/en/articles/8983077-what-are-the-data-controls-settings
+- ChatGPT 모델 개선 데이터 사용 및 개인정보 포털 옵트아웃: https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance
+- ChatGPT 임시 채팅 보관·학습 제외·메모리 미생성: https://help.openai.com/en/articles/7730893-data-controls-faq
+- ChatGPT 메모리 설정과 삭제·비활성화 방법: https://help.openai.com/en/articles/8983136-what-is-memory
+- OpenAI 개인정보 포털: https://privacy.openai.com/
+- OpenAI 기업·API 데이터 기본 학습 제외 정책: https://openai.com/business-data/
+- OpenAI Enterprise 개인정보 보호 정책: https://openai.com/enterprise-privacy/
+- OpenAI NYT 데이터 보존 요구 대응 및 표준 보관 관행: https://openai.com/index/response-to-nyt-data-demands/
+- ChatGPT 주간 활성 사용자 규모: https://openai.com/index/how-people-are-using-chatgpt/
+- Claude 모델 개선 개인정보 설정 변경 방법: https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings
+- Claude Incognito Chat의 기록·메모리·학습 제외 및 보관: https://support.claude.com/en/articles/12260368-using-incognito-chats
+- Anthropic 모델 학습 정책 변경 및 동의 팝업 보도: https://www.theregister.com/2025/08/28/anthropic_five_year_data_retention/
+- Microsoft 365 Copilot 데이터·프라이버시·보안 정책: https://learn.microsoft.com/en-ie/copilot/microsoft-365/microsoft-365-copilot-privacy
+- Microsoft 365 Copilot 엔터프라이즈 데이터 보호와 학습 제외: https://learn.microsoft.com/en-us/microsoft-365/copilot/enterprise-data-protection
+- Microsoft Copilot 개인정보 FAQ: https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot
+- 오픈AI 모델 개선 데이터 이용 정책과 적용 범위(오픈AI 정책 페이지): https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/
+- ChatGPT 대화·파일 보관 정책(오픈AI 도움말 8983778): https://help.openai.com/articles/8983778
+- ChatGPT 데이터 내보내기(오픈AI 도움말 7260999): https://help.openai.com/en/articles/7260999
+- Gemini 앱 활동 관리·삭제(구글 도움말, 한국어): https://support.google.com/gemini/answer/13278892?hl=ko
+- 앤트로픽 상업용 서비스 모델 학습 정책(Claude 개인정보 센터): https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training
+- 앤트로픽 학습 동의 선택 화면(TechCrunch, 2025-08-28): https://techcrunch.com/2025/08/28/anthropic-users-face-a-new-choice-opt-out-or-share-your-data-for-ai-training/
+- 마이크로소프트 코파일럿 개인정보 제어(마이크로소프트 지원): https://support.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-privacy-controls
+- 마이크로소프트, 새 개인용 Copilot 개요(2026-08-18 적용): https://support.microsoft.com/en-us/privacy/microsoft-copilot/overview
+- 마이크로소프트, Copilot 개인정보 제어(한국어판 있음): https://support.microsoft.com/en-us/privacy/microsoft-copilot/privacy-controls
+- 마이크로소프트, Copilot 활동 기록(한국어판 있음): https://support.microsoft.com/en-us/privacy/microsoft-copilot/activity-history
+
+### 05. 직장과 학교에서의 AI 사용 규칙
+
+- 삼성전자 직원 ChatGPT 기밀 입력 사고 사례: https://www.techradar.com/news/samsung-workers-leaked-company-secrets-by-using-chatgpt
+- 삼성전자 생성형 AI 사내 사용 제한 및 국내 기업 가이드라인 대응: https://www.businesskorea.co.kr/news/articleView.html?idxno=114051
+- JPMorgan 직원 ChatGPT 사용 제한 보도: https://www.bloomberg.com/news/articles/2023-02-22/jpmorgan-restricts-staff-use-of-chatgpt
+- JPMorgan Chase와 미국 주요 은행의 ChatGPT 사용 제한: https://www.cnbc.com/2023/02/22/jpmorgan-chase-restricts-staff-use-of-chatgpt.html
+- Apple 직원 ChatGPT·GitHub Copilot 사용 제한 보도: https://www.reuters.com/technology/apple-restricts-use-chatgpt-wsj-2023-05-18/
+- Apple 직원 AI 도구 사용 제한 WSJ 보도: https://www.wsj.com/articles/apple-restricts-use-of-chatgpt-and-other-ai-tools-for-employees-2c88d5f
+- DeepSeek-R1 2025년 1월 공개 및 AWS 제공 설명: https://aws.amazon.com/blogs/aws/deepseek-r1-models-now-available-on-aws/
+- 한국 정부 부처 DeepSeek 업무망 차단 보도: https://en.yna.co.kr/view/AEN20250206007900315
+- 한국 부처 DeepSeek 접속 차단 Reuters 보도: https://www.reuters.com/technology/artificial-intelligence/south-korea-ministries-block-access-deepseek-security-concerns-2025-02-06/
+- 한국 공공기관 DeepSeek 접속 차단 보도: https://biz.chosun.com/en/en-policy/2025/02/05/JTWRMPVHPREVBOG7EIAEYWLDGE/
+- Kakao·LGU+·KB 등 국내 기업의 DeepSeek 사용 제한: https://koreajoongangdaily.joins.com/news/2025-02-05/business/tech/Kakao-LGU-ban-DeepSeeks-AI-app-due-to-security-concerns/2235926
+- 현대차·4대 금융그룹 등 DeepSeek 업무용 차단 보도: https://www.koreatimes.co.kr/amp/southkorea/20250217/chinas-deepseeks-ai-model-downloads-temporarily-blocked-in-south-korea-over-privacy-concerns
+- 개인정보보호위원회 DeepSeek 한국 앱 신규 다운로드 중단 영문 보도자료: https://www.pipc.go.kr/eng/user/ltn/new/noticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=2784
+- 개인정보보호위원회 DeepSeek 실태점검 및 국외 이전 시정권고 영문 보도자료: https://www.pipc.go.kr/eng/user/ltn/new/noticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=2819
+- 국정원 생성형 AI 보안 가이드라인 5대 수칙과 대학 배포 보도: https://www.seoul.co.kr/news/politics/2023/06/29/20230629500244
+- 경성대학교 생성형 AI 활용 가이드라인 자료: https://www.ks.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=33&mgr_seq=32&mode=view&board_seq=141554
+- 고려대학교 ChatGPT 활용 가이드라인 보도: https://www.donga.com/news/article/all/20230316/118368855/1
+- 월가 은행들의 ChatGPT 사용 제한(블룸버그, 2023-02-24): https://www.bloomberg.com/news/articles/2023-02-24/citigroup-goldman-sachs-join-chatgpt-crackdown-fn-reports
+- 애플 사내 ChatGPT·코파일럿 사용 제한(TechCrunch, 2023-05-19): https://techcrunch.com/2023/05/19/apple-reportedly-limits-internal-use-of-ai-powered-tools-like-chatgpt-and-GitHub-copilot
+- 아마존 직원 ChatGPT 이용 주의 공지(Voicebot, 2023-01-27): https://voicebot.ai/2023/01/27/amazon-employees-using-chatgpt-for-coding-and-customer-service-warned-not-to-share-company-information-with-ai-chatbot/
+- 기업 생성형 AI 사용 제한 이후 변화(헤럴드경제, 2026-05-25): https://www.heraldk.com/article/2026052520140966904
+- 정부 부처 딥시크 접속 차단(뉴시스, 2025-02-06): https://www.newsis.com/view/NISX20250206_0003056114
+- 공공기관 딥시크 사용 금지 확산(서울신문, 2025-02-07): https://m.go.seoul.co.kr/news/2025/02/07/20250207500021
+- 딥시크 국내 다운로드 재개(아주경제, 2025-04-28): https://www.ajunews.com/view/20250428164100969
+- 국정원 생성형 AI 보안 가이드라인 발표(블록미디어, 2023-06-11): https://www.blockmedia.co.kr/archives/324046
+- 대학 AI 가이드라인 개정(CIO Korea, 2025-12-10): https://www.cio.com/article/4103809/
+- 대학 AI 부정행위 사례(뉴시스, 2025-11-12): https://www.newsis.com/view/NISX20251112_0003399781
+- 삼성전자 뉴스룸, 외부 생성형 AI 도입(2026-06-11): https://news.samsung.com/kr/삼성전자-외부-생성형-ai-도입으로-ax-본격화
+
+## 부록 A. 나를 지키는 실전 도구함
+
+### 01. 프라이버시 필수 도구
+
+- 브라우저 추적 차단 도구: https://brave.com/shields/
+- 브라우저 추적 차단 도구: https://support.brave.com/hc/en-us/articles/360017909112-How-can-I-add-extensions-to-Brave
+- Mullvad VPN 월 5유로 고정 가격 및 2009년 이후 가격 유지: https://mullvad.net/en/pricing
+- Mullvad VPN 노로그 정책과 이메일 없는 번호 계정 방식: https://mullvad.net/en/help/no-logging-data-policy
+- Mullvad VPN 오픈소스 정책: https://mullvad.net/en/help/open-source
+- Proton VPN 무료 플랜·무제한 데이터·무광고·노로그: https://protonvpn.com/free-vpn/
+- Proton VPN 노로그 감사: https://protonvpn.com/blog/no-logs-audit/
+- Proton VPN 오픈소스 앱 공개: https://protonvpn.com/blog/open-source/
+- Proton VPN 요금제와 유료 기능: https://protonvpn.com/plans
+- IVPN 요금제: https://www.ivpn.net/en/pricing/
+- IVPN 개인정보 보호정책: https://www.ivpn.net/en/privacy/
+- IVPN 서비스와 멀티홉 등 기능: https://www.ivpn.net/en/services/
+- Bitwarden 개인용 비밀번호 관리자 제품: https://bitwarden.com/products/personal/
+- Bitwarden 개인용 요금제와 무료 플랜: https://bitwarden.com/pricing/
+- Bitwarden Password Manager 플랜 비교: https://bitwarden.com/help/password-manager-plans/
+- KeePassXC 오프라인 오픈소스 비밀번호 관리자: https://keepassxc.org/
+- Signal 종단간 암호화 메신저 공식 소개: https://signal.org/
+- Signal 개인정보 보호·종단간 암호화 신뢰성 FAQ: https://support.signal.org/hc/en-us/articles/360007320391-Is-it-private-Can-I-trust-it
+- Signal 전화번호 비공개와 사용자명 기능: https://support.signal.org/hc/en-us/articles/6712070553754-Phone-Number-Privacy-and-Usernames
+- Signal Sealed Sender 메타데이터 최소화 설계: https://signal.org/blog/sealed-sender/
+- Proton Mail 보안·암호화 기능: https://proton.me/mail/security
+- Proton Mail 요금제: https://proton.me/mail/pricing
+- Proton 서비스 전체 요금제: https://proton.me/pricing
+- Proton 오픈소스 정책: https://proton.me/blog/open-source
+- Tuta 보안 이메일 기능: https://tuta.com/secure-email/
+- Tuta 요금제: https://tuta.com/pricing
+- Tuta 양자내성 암호화 도입: https://tuta.com/blog/post-quantum-cryptography
+- Tuta 오픈소스 코드 저장소: https://github.com/tutao/tutanota
+- Cryptomator 개인용 클라이언트 측 파일 암호화: https://cryptomator.org/for-individuals/
+- Cryptomator 다운로드 및 데스크톱 앱: https://cryptomator.org/downloads/
+- Cryptomator 모바일 앱 가격: https://cryptomator.org/pricing/
+- VeraCrypt 디스크·파티션 암호화 도구: https://veracrypt.io/en/
+- Brave 브라우저 개인정보 보호 기능: https://brave.com/about
+- Firefox 다운로드 및 개인정보 보호 브라우저: https://www.mozilla.org/firefox/new/
+- Firefox 향상된 추적 방지 기능: https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop
+- Tor Browser 작동 방식과 프라이버시 보호: https://support.torproject.org/tor-browser/getting-started/about-tor-browser/
+- 프로톤 VPN 무료 플랜 서버(프로톤 지원 문서): https://protonvpn.com/support/change-server-free-plan
+- 프로톤 VPN 노로그 감사 보고서(Securitum, 2025): https://www.securitum.com/public-reports/securitum-protonvpn-nologs-2025.pdf
+- 안드로이드 VPN 앱 분석 연구(CSIRO 외 2016): https://research.csiro.au/isp/wp-content/uploads/sites/106/2016/08/paper-1.pdf
+- 카카오톡 비밀채팅 종단간 암호화(카카오 보도자료): https://www.kakaocorp.com/page/detail/7651
+- 시그널 법적 요청 응답 공개(Signal): https://signal.org/bigbrother/
+- 프로톤, Mail 가격표·시작 안내: https://proton.me/support/get-started-mail
+
+### 02. 로컬 LLM: 나만의 AI 만들기
+
+- Ollama 공식 문서 전체 안내: https://docs.ollama.com/
+- Ollama 다운로드 페이지와 macOS·Linux·Windows 설치 진입점: https://ollama.com/download
+- Ollama Windows 설치 및 시스템 요구사항: https://docs.ollama.com/windows
+- Ollama macOS 설치 및 시스템 요구사항: https://docs.ollama.com/macos
+- Ollama NVIDIA GPU 지원과 하드웨어 호환성: https://docs.ollama.com/gpu
+- Ollama 공식 모델 라이브러리: https://ollama.com/library
+- Ollama DeepSeek-R1 8B 모델 페이지: https://ollama.com/library/deepseek-r1:8b
+- Ollama Qwen3 4B 모델 페이지: https://ollama.com/library/qwen3:4b
+- Ollama Qwen3 8B 모델 페이지: https://ollama.com/library/qwen3:8b
+- Ollama Qwen3 14B 모델 페이지: https://ollama.com/library/qwen3:14b
+- DeepSeek-R1 공식 GitHub 저장소와 모델 계열 설명: https://github.com/deepseek-ai/DeepSeek-R1
+- Ollama MLX 기반 Apple Silicon 실행: https://ollama.com/blog/mlx
+- Ollama FAQ(앱 업데이트, OLLAMA_HOST): https://docs.ollama.com/faq
+- Ollama 클라우드 모델(Ollama 문서): https://docs.ollama.com/cloud
+- Ollama 윈도우 다운로드 페이지: https://ollama.com/download/windows
+- Ollama 웹 검색 기능 발표(Ollama 블로그): https://ollama.com/blog/web-search
+- Ollama 웹 검색 기능 문서: https://docs.ollama.com/capabilities/web-search
+- DeepSeek-R1 논문(arXiv 2501.12948): https://arxiv.org/abs/2501.12948
+
+## 부록 B. 긴급 상황 대응 매뉴얼과 신고처
+
+### 01. 딥페이크 피해촬영물 삭제지원 제도
+
+- 중앙 디지털성범죄피해자지원센터 설치 근거와 원스톱 지원 소개: https://d4u.stop.or.kr/main
+- 중앙 디지털성범죄피해자지원센터 상담·삭제지원·수사·법률·의료 연계 내용: https://d4u.stop.or.kr/support_consulting
+- 중앙 디지털성범죄피해자지원센터 온라인 상담 신청과 개인정보·민감정보 수집 동의 절차: https://d4u.stop.or.kr/consulting/new
+- 중앙 디지털성범죄피해자지원센터 삭제지원·유포 모니터링 절차: https://d4u.stop.or.kr/delete_consulting?tab=2
+- 중앙 디지털성범죄피해자지원센터 상담 신청 방법과 준비 자료 안내: https://d4u.stop.or.kr/info_consulting
+- 중앙 디지털성범죄피해자지원센터 2025년 국문 리플릿: https://d4u.stop.or.kr/download/2025%EB%85%84%20%EC%A4%91%EC%95%99%EB%94%94%EC%A7%80%ED%84%B8%EC%84%B1%EB%B2%94%EC%A3%84%ED%94%BC%ED%95%B4%EC%9E%90%EC%A7%80%EC%9B%90%EC%84%BC%ED%84%B0%20%EB%A6%AC%ED%94%8C%EB%A6%BF%28%EA%B5%AD%EB%AC%B8%29.pdf
+- 중앙 디지털성범죄피해자지원센터 FAQ와 사설 삭제업체와의 차이: https://d4u.stop.or.kr/faq/questions
+- 전국 17개 시·도 지역 디지털성범죄피해자지원센터 지원 내용: https://d4u.stop.or.kr/about/region/info
+- 중앙 디지털성범죄피해자지원센터 확대 출범과 1366 상담창구 일원화: https://www.korea.kr/news/policyNewsView.do?newsId=148941931
+- 중앙·지역 디성센터 법적 근거 확보와 1366 상담번호 일원화 보도: https://www.fnnews.com/news/202504161201244121
+- 성폭력방지법 제7조의3·제7조의4 삭제지원 및 디지털성범죄피해자지원센터 근거: https://www.law.go.kr/LSW/LsiJoLinkP.do?docType=JO&joNo=003700000&languageType=KO&lsNm=%EC%84%B1%ED%8F%AD%EB%A0%A5%EB%B0%A9%EC%A7%80+%EB%B0%8F+%ED%94%BC%ED%95%B4%EC%9E%90%EB%B3%B4%ED%98%B8+%EB%93%B1%EC%97%90+%EA%B4%80%ED%95%9C+%EB%B2%95%EB%A5%A0&paras=1
+- 성폭력처벌법 제14조의2 허위영상물 제작·반포 처벌 규정: https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1024887659
+- 경찰청 사이버범죄 신고시스템 사건처리 절차와 경찰서 방문 단계: https://ecrm.police.go.kr/minwon/crs/quick/process
+- ECRM 온라인 접수 후 14일 이내 경찰서 방문 안내: https://www.law.go.kr/LSW/cgmExpcInfoP.do?cgmExpcDatSeq=386092&mode=2&ofiClsCd=350128
+- 디지털 성범죄 피해 지원 관련 공공데이터(공공데이터포털): https://www.data.go.kr/data/15139936/fileData.do
+
+### 02. 개인정보 지우개 서비스와 잊힐 권리
+
+- 개인정보위 지우개 서비스 2024년 처리 통계와 지원 대상 확대: https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=10952
+- 개인정보위 지우개 서비스 홍보 영상과 30세 미만 신청 안내: https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS215&mCode=C040060000&nttId=10683
+- 개인정보위 지우개 서비스 시행 1년 처리 실적과 주요 사례 보도: https://www.boannews.com/media/view.asp?idx=129983
+- 개인정보 포털 지우개 서비스 신청 페이지: https://www.privacy.go.kr/delete.do
+- 개인정보 포털 개인정보 열람·정정·삭제 요구 서비스: https://www.privacy.go.kr/front/contents/cntntsView.do?contsNo=260
+- 개인정보 포털 개인정보 처리정지권 안내: https://www.privacy.go.kr/front/contents/cntntsView.do?contsNo=273
+- 개인정보보호법 제36조 정정·삭제 요구권: https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=900078747
+- 개인정보보호법 제37조 처리정지 및 동의 철회 요구권: https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=900078400
+- 개인정보보호법 제38조 권리행사의 방법과 대리 행사: https://www.law.go.kr/LSW/lsLinkCommonInfo.do?ancYnChk=&chrClsCd=010202&lsJoLnkSeq=1022695287
+- 정보통신망법 제44조의2 삭제 요청과 임시조치: https://www.law.go.kr/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=900628377
+- 개인정보침해 신고센터 신고 제도와 118 상담 안내: https://www.pipc.go.kr/np/default/page.do?mCode=D030050000
+- 개인정보분쟁조정위원회 분쟁조정: https://www.kopico.go.kr
+- Google Results about you 개인정보 검색 결과 모니터링·삭제 요청 기능: https://myactivity.google.com/results-about-you/
+- Google Results about you 사용 방법과 정책 요건: https://support.google.com/websearch/answer/12719076
+- Google 개인 콘텐츠 삭제 요청 절차: https://support.google.com/websearch/answer/3143948
+- Google 검색에서 삭제 가능한 개인정보 유형: https://support.google.com/websearch/answer/9673730
+- Google 오래된 콘텐츠 새로고침 도움말: https://support.google.com/websearch/answer/6349986
+- Google 오래된 콘텐츠 새로고침 도구: https://search.google.com/search-console/remove-outdated-content
+- 네이버 권리보호센터 신고 절차: https://help.naver.com/service/30041/contents/22860
+- 네이버 권리보호센터 임시조치 30일 안내: https://help.naver.com/service/30041/contents/22859?lang=ko&osType=COMMONOS
+- 네이버 권리보호센터 신고 카테고리: https://help.naver.com/service/5593/category/14927?lang=ko
+- 네이버 서치어드바이저 웹페이지 검색 제외 요청: https://searchadvisor.naver.com/guide/request-crawl
+- Daum 권리침해 신고와 임시조치 처리 절차: https://cs.daum.net/redbell/right/libelProcess.html
+- 카카오 권리침해 신고 대상·증빙서류·게시중단 절차: https://www.kakao.com/policy/right
+- 카카오 고객센터 권리침해 신고 접수: https://cs.kakao.com/requests?locale=ko&service=168
+- 지우개 서비스 대상 확대(정책브리핑, 2024-01-10): https://www.korea.kr/briefing/pressReleaseView.do?newsId=156610039
+- 「개인정보 보호법」 현행본(법률 제21445호, 2026-09-11 시행): https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283839
+- 「개인정보 보호법 시행령」 현행본(대통령령 제36671호): https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289537
+- 「정보통신망법」 현행본(법률 제21988호): https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290001
+- 인터넷 자기게시물 접근배제요청권 가이드라인(뉴스토마토, 2016): https://newstomato.com/ReadNews.aspx?no=650225
+- 개인정보침해 신고센터(한국인터넷진흥원): https://privacy.kisa.or.kr
+- 구글의 국내 법적 삭제 요청 정보 외부 공유와 개인정보위 조사(MTN, 2026-09-11): https://news.mtn.co.kr/news-detail/2026091110494441909
+- 정책브리핑, 개인정보위 보도자료(2024-05-22): https://www.korea.kr/briefing/pressReleaseView.do?newsId=156631817
+- 네이버 고객센터, 권리침해 신고 안내: https://help.naver.com/service/30041/contents/22836?lang=ko&osType=COMMONOS
+
+## 부록 C. 참고문헌
+
+### 01. 함께 읽으면 좋은 책, 다큐멘터리, 뉴스레터 등
+
+- 『감시 자본주의 시대』 원서와 쇼샤나 주보프 저자 정보: https://www.hbs.edu/faculty/Pages/item.aspx?num=56791
+- 『디지털 미니멀리즘』 도서 정보: https://www.calnewport.com/books/digital-minimalism/
+- 『Click Here to Kill Everybody』 도서 정보: https://www.schneier.com/books/click-here/
+- The Social Dilemma Netflix 공식 작품 정보: https://media.netflix.com/en/only-on-netflix/81254224
+- The Social Dilemma 공식 사이트와 참고자료: https://www.thesocialdilemma.com/
+- The Great Hack Netflix 공식 작품 정보: https://media.netflix.com/en/only-on-netflix/80117542
+- Coded Bias 공식 작품 소개와 Joy Buolamwini 연구 배경: https://www.codedbias.com/about
+- Terms and Conditions May Apply 제작사 Hyrax Films 작품 소개: https://www.hyraxfilms.com/films/
+- EFF 프라이버시·디지털 권리 단체 소개: https://www.eff.org/about/history
+- EFF EFFector 뉴스레터: https://www.eff.org/effector
+- Bruce Schneier 보안 전문가·저자 소개: https://www.schneier.com/
+- Schneier on Security Crypto-Gram 뉴스레터: https://www.schneier.com/crypto-gram/
+- The Markup 프라이버시 저널리즘 기관 소개: https://themarkup.org/about
+- The Markup Blacklight 웹 추적 검사 도구: https://themarkup.org/blacklight
+- 개인정보보호위원회 공식 사이트와 국내 개인정보 보호 정책 자료: https://www.pipc.go.kr/
+- 보안뉴스 국내 사이버 보안·개인정보 보도 자료: https://www.boannews.com/
+- 『감시 자본주의 시대』 한국어판 서지(알라딘): https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=269828862
+- '감시 자본주의' 용어의 기원(Wikipedia): https://en.wikipedia.org/wiki/Surveillance_capitalism
+- 『디지털 미니멀리즘』 한국어판 서지·절판(알라딘): https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=193411126
+- 칼 뉴포트 30일 디지털 정리 참가자 모집(칼 뉴포트 블로그): https://calnewport.com/on-analog-social-media/
+- 캐시 오닐 저자 소개와 원서 정보(캘빈대 강연 소개): https://www.calvin.edu/directory/series/cathy-oneil
+- 『대량살상 수학무기』 한국어판 서지(알라딘): https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=118337430
+- 『모두를 죽이려면 여기를 클릭하세요』 한국어판 서지·절판(알라딘): https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=193140428
+- 『Click Here to Kill Everybody』 원서 정보(Wikipedia): https://en.wikipedia.org/wiki/Click_Here_to_Kill_Everybody
+- 『소셜 딜레마』 한국 넷플릭스 작품 페이지: https://www.netflix.com/kr/title/81254224
+- The Social Dilemma 제작·공개·반론(Wikipedia): https://en.wikipedia.org/wiki/The_Social_Dilemma
+- 『거대한 해킹』 한국 넷플릭스 작품 페이지: https://www.netflix.com/kr/title/80117542
+- The Great Hack 제작·공개(Wikipedia): https://en.wikipedia.org/wiki/The_Great_Hack
+- 영국 ICO 케임브리지 애널리티카 조사 결론(MediaNama, 2020-10): https://www.medianama.com/2020/10/223-key-takeaways-from-uk-investigation-into-cambridge-analytica/
+- ICO 케임브리지 애널리티카 효과 평가(ITPro, 2020-10): https://itpro.com/policy-legislation/data-protection/357367/cambridge-analytica-project-was-ineffective-ico-claims
+- Coded Bias 제작·공개(Wikipedia): https://en.wikipedia.org/wiki/Coded_Bias
+- 『알고리즘의 편견』 한국 넷플릭스 페이지(국내 시청 불가 표시): https://www.netflix.com/kr/title/81328723
+- Terms and Conditions May Apply 작품 정보(Wikipedia): https://en.wikipedia.org/wiki/Terms_and_Conditions_May_Apply
+- HTTPS Everywhere 지원 종료 예고(EFF, 2021-09): https://www.eff.org/deeplinks/2021/09/https-actually-everywhere
+- HTTPS Everywhere 지원 종료(Wikipedia): https://en.wikipedia.org/wiki/HTTPS_Everywhere
+- Schneier on Security 블로그·Crypto-Gram 연혁: https://www.schneier.com/blog/about/
+- The Markup의 캘매터스 합류 발표(The Markup): https://themarkup.org/calmatters-strengthens-technology-reporting-capabilities-with-acquisition-of-the-markup
+- 캘매터스의 The Markup 인수 발표(캘매터스, 현재 주소): https://calmatters.org/inside-the-newsroom/2024/04/calmatters-acquires-themarkup/
+- 캘매터스의 The Markup 인수 보도(Axios, 2024-04-18): https://www.axios.com/2024/04/18/calmatters-acquires-the-markup
+
+## 여러 장에 걸쳐 참고한 자료
+
+- 실시간 입찰 광고 개념 해설: https://advertising.amazon.com/en-ca/library/guides/real-time-bidding
+- AP AI·프라이버시 보도: https://apnews.com/article/3482b8467c81830012a9283fd6b5f529
+- AP 데이터 프라이버시 보도: https://apnews.com/article/8d6cb3424ee410c641d0acdb154601f5
+- AP AI 생성 콘텐츠 보도: https://apnews.com/article/9b8ab3e079ae6962435f38eddb937b39
+- AP 기술·개인정보 보도: https://apnews.com/article/c52562f8c4760a81c4f76bc5fbdebad0
+- 확산모델 초기 논문: https://arxiv.org/abs/1503.03585
+- 물리 세계 적대적 예제 논문: https://arxiv.org/abs/1607.02533
+- 물리 세계 딥러닝 모델 공격 논문: https://arxiv.org/abs/1707.08945
+- 클린 라벨 데이터 포이즈닝 공격 논문: https://arxiv.org/abs/1804.00792
+- Fawkes 얼굴 인식 학습 방어 논문: https://arxiv.org/abs/2002.08327
+- Stable Diffusion 잠재 확산모델 논문: https://arxiv.org/abs/2112.10752
+- 확산모델 고속 샘플링 점진 증류 논문: https://arxiv.org/abs/2202.00512
+- JPEG 압축과 AI 편집 방어 우회 논문: https://arxiv.org/abs/2304.02234
+- ChatGPT 프롬프트 엔지니어링 jailbreak 실증 연구: https://arxiv.org/abs/2305.13860
+- 상용 언어모델 학습 데이터 추출 연구: https://arxiv.org/abs/2311.17035
+- GPT-3 학습 데이터 규모 논문: https://arxiv.org/pdf/2005.14165
+- 조선비즈 DeepSeek 보안 우려 보도: https://biz.chosun.com/en/en-society/2025/02/06/W3QZE42DY5CGTHA3NMQSXFINTE/
+- 조선비즈 AI·개인정보 보도: https://biz.chosun.com/it-science/ict/2025/04/07/SL5XJZJGPNCYHHFBASVZ5FH4XU/
+- Android 12 개인정보 보호 기능 공식 블로그: https://blog.google/products/android/android-12-privacy/
+- Facebook 이용자당 광고수익 통계: https://businesstats.com/facebooks-average-advertising-revenue-per-user/
+- 바이라인네트워크 AI 프라이버시 보도: https://byline.network/2026/01/16-606/
+- Lopez v. Apple Siri 녹음 소송 합의문: https://cdn.arstechnica.net/wp-content/uploads/2025/01/Lopez-v-Apple-Proposed-Settlement-Agreement-12-31-2024.pdf
+- Chrome 웹스토어 EFF 확장 프로그램 게시자: https://chromewebstore.google.com/publisher/electronic-frontier-found/uee155fce3653042847650b96a629f468
+- Google Cloud Text-to-Speech 서비스: https://cloud.google.com/text-to-speech
+- AI 딥페이크 범죄 대응 보도: https://cm.asiae.co.kr/en/article/2025012112335432559
+- 콜로라도 법무장관 개인정보보호 보도자료: https://coag.gov/press-releases/11-14-22/
+- Nightshade 데이터 포이즈닝 IEEE 논문: https://colab.ws/articles/10.1109%2Fsp54263.2024.00207
+- Content Credentials/C2PA 표준: https://contentcredentials.org/
+- Daum 고객센터: https://cs.daum.net/
+- Daum 메일 전송 취소 FAQ: https://cs.daum.net/faq/95/7580.html?faqId=11219
+- Daum 메일 FAQ 목록: https://cs.daum.net/m/faq/faqlist/11219?orderStr=REG_DT_DESC&pageNo=5
+- Daum 메일 보안 FAQ 목록: https://cs.daum.net/m/faq/faqlist/11227?orderStr=REG_DT_DESC&pageNo=4
+- Daum 명예훼손 게시물 신고 안내: https://cs.daum.net/redbell/right/libelReport.html
+- Daum 메일 전송 검색 결과: https://cs.daum.net/search.html?q=%EB%A9%94%EC%9D%BC%EC%A0%84%EC%86%A1&svcId=95&svcType=faq
+- Shawn Shan Glaze/Nightshade 연구자 소개: https://cs.uchicago.edu/news/ph-d-student-shawn-shan-named-mit-technology-reviews-35-innovators-under-35-and-innovator-of-the-year/
+- CS231n 이미지 분류 강의노트: https://cs231n.github.io/classification/
+- Stanford AI 이미지 생성 모델 학습 데이터 조사: https://cyber.fsi.stanford.edu/io/news/investigation-finds-ai-image-generation-models-trained-child-abuse
+- Latanya Sweeney 재식별 연구 논문: https://dataprivacylab.org/projects/identifiability/paper1.pdf
+- 미국 법원 개인정보 소송 문서: https://dd80b675424c132b90b3-e48385e382d2e5d17821a5e1d8e4c86b.ssl.cf1.rackcdn.com/external/govuscourtscand3459343360.pdf
+- Android 개발자 문서: https://developer.android.com/about/versions/16
+- Android 개발자 문서: https://developer.android.com/privacy-and-security/risks/sdk
+- Android 개발자 옵션 문서: https://developer.android.com/studio/debug/dev-options
+- Android 라이브러리 프로젝트 문서: https://developer.android.com/studio/projects/android-library
+- Apple App Store 개인정보 및 데이터 사용 문서: https://developer.apple.com/app-store/user-privacy-and-data-use/
+- Apple Xcode 멀티플랫폼 프레임워크 문서: https://developer.apple.com/documentation/xcode/creating-a-multi-platform-binary-framework-bundle
+- Meta/Facebook 공식 약관·정책 - facebook login: https://developers.facebook.com/docs/facebook-login/
+- Google Authorized Buyers RTB 문서: https://developers.google.com/authorized-buyers/rtb/start
+- Google Identity Platform 문서: https://developers.google.com/identity
+- APA 학습된 무기력 정의: https://dictionary.apa.org/learned-helplessness
+- DoD 정보인식·보호 모델 가이드: https://dir.texas.gov/sites/default/files/2024-07/DoD_IAPM_Guide_March_2021.pdf
+- GitHub Secret Scanning 문서: https://docs.github.com/en/code-security/secret-scanning/about-secret-scanning
+- FTC 상업 감시·데이터 보안 의견서 첨부자료: https://downloads.regulations.gov/FTC-2022-0053-1002/attachment_1.pdf
+- 개인정보 열람·정정·삭제 생활법령 안내: https://easylaw.go.kr/CSP/CnpClsMain.laf?ccfNo=2&cciNo=2&cnpClsNo=1&csmSeq=1257&popMenu=ov
+- 데이터 시장 규모 전망 자료: https://edgedelta.com/company/knowledge-center/data-market-size-and-forecast
+- EDPB ePrivacy 지침 적용범위 가이드라인: https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-022023-technical-scope-art-5-3-eprivacy-directive_en
+- 웹 비콘 개념 설명: https://en.wikipedia.org/wiki/Web_beacon
+- 한국 딥페이크 성범죄 처벌법 개정 보도: https://en.yna.co.kr/view/AEN20240930005500315
+- 한국 딥페이크 성범죄 수사·처벌 보도: https://en.yna.co.kr/view/AEN20250217003300315
+- Glaze 스타일 모방 방지 도구: https://glaze.cs.uchicago.edu/
+- Glaze 스타일 모방 방지 도구: https://glaze.cs.uchicago.edu/downloads.html
+- Glaze 스타일 모방 방지 도구: https://glaze.cs.uchicago.edu/webglaze.html
+- Glaze 스타일 모방 방지 도구: https://glaze.cs.uchicago.edu/what-is-glaze.html
+- StatCounter 한국 모바일 OS 점유율: https://gs.statcounter.com/os-market-share/mobile/south-korea/202
+- Apple Safari 개인정보 보호 브라우징 도움말: https://help.apple.com/safari/mac/8.0/en.lproj/sfri47acf5d6.html
+- Hugging Face 기술 블로그/모델 자료 - generation utils: https://huggingface.co/docs/transformers/en/internal/generation_utils
+- 영국 ICO 정치 캠페인 개인정보 지침: https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-political-campaigning/
+- Tistory 스마트폰 설정 참고 글: https://itslim.tistory.com/123
+- EXIF·GPS 메타데이터 위험 연구 논문: https://journal.kci.go.kr/jksci/archive/articlePdf?artiId=ART001724996
+- 생성형 AI와 선거 허위정보 담론 분석: https://knightcolumbia.org/content/dont-panic-yet-assessing-the-evidence-and-discourse-around-generative-ai-and-elections
+- KT KODE AI 보안 블로그 글: https://kode.kt.com/blog/article/8116
+- 성폭력처벌법 제14조 변경조문: https://law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=02&joNo=0014&lsiSeq=277347&urlMode=lsScJoRltInfoR
+- 디지털 보안·개인정보 보호 발표자료: https://lazarus.day/media/post/files/2023/04/19/230419ECA1B0EAB084EC9AA9_EBB3B4EC9588EC9DB8ECA19DED9484EBA19CEAB7B_E3ebGg4.pdf
+- Microsoft Azure Text-to-Speech 문서: https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech
+- Leica 카메라의 Content Credentials 및 C2PA 출처 인증 기능: https://leica-camera.com/en-int/press/content-credentials
+- AI 딥페이크 탐지기술 정부 시연회: https://m.korea.kr/briefing/policyBriefingView.do?newsId=156748184
+- 정부 개인정보 대청소 캠페인 보도자료: https://m.korea.kr/briefing/pressReleaseView.do?newsId=156169288
+- 디지털 뉴딜·데이터 정책 관련 정부 자료: https://m.korea.kr/news/policyFocusView.do?cardYn=&cateId=&cateIds=&dataValue=&exceptNewsId=&nCateIds=&nSectIds=&newsId=148880731&pageIndex=4&pkgId=49500701&pkgSubId=&pkgSubs=&repCode=&repText=&sectId=&sectIds=&srchWord=
+- 개인정보보호 정책 관련 정부 정책뉴스: https://m.korea.kr/news/policyNewsView.do?newsId=148939691
+- 개인정보보호·디지털 정책 관련 정부 정책뉴스: https://m.korea.kr/news/policyNewsView.do?newsId=156449232
+- 네이트 뉴스 개인정보·AI 보도: https://m.news.nate.com/view/20250122n17982
+- 노컷뉴스 개인정보·AI 보도: https://m.nocutnews.co.kr/news/noad6325842
+- 이루다 개인정보 활용 논란: https://m.segye.com/view/20210428516970
+- YES24 AI·프라이버시 도서 정보: https://m.yes24.com/Goods/Detail/124046714
+- YES24 개인정보보호 도서 정보: https://m.yes24.com/goods/detail/23614516
+- YES24 디지털 보안 도서 정보: https://m.yes24.com/goods/detail/73621191
+- 길벗 특별체험판 컴퓨터 실습 자료: https://marketing.gilbut.co.kr/qr/gilbut/it_manual/007110/%5B%ED%8A%B9%EB%B3%84%EC%B2%B4%ED%97%98%ED%8C%90%5D%20%EB%B6%80%EB%AA%A8%EB%8B%98%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%BB%B4%ED%93%A8%ED%84%B0%20%EB%AC%B4%EC%9E%91%EC%A0%95%20%EB%94%B0%EB%9D%BC%ED%95%98%EA%B8%B0.pdf
+- 뉴스 검증 가이드 자료: https://mediacentre.sseriga.edu/wp-content/uploads/2021/03/News-Verification-Guide-in-English.pdf
+- Microsoft Edge 확장 프로그램 스토어: https://microsoftedge.microsoft.com/addons/
+- 직장 내 AI 도입과 거버넌스 부족 보도: https://nationalcioreview.com/articles-insights/extra-bytes/more-ai-less-clarity-the-workplace-is-adopting-without-direction/
+- Retorio 영상면접 AI 평가 편향 보도: https://netzpolitik.org/2021/algorithmen-fuer-bewerbungen-das-buecherregal-im-hintergrund-hat-einfluss-darauf-ob-du-den-job-bekommst/
+- HBS hidden workers 연구 보도: https://news.harvard.edu/gazette/story/2021/09/new-study-says-hidden-workers-are-being-excluded/
+- 네이트 뉴스 AI·개인정보 보도: https://news.nate.com/view/20240214n22835
+- Northeastern 스마트폰 앱 감시 연구 보도: https://news.northeastern.edu/2018/07/06/is-your-smartphone-spying-on-you/
+- Northeastern 앱 감시 연구 후속 보도: https://news.northeastern.edu/2018/09/05/are-your-apps-spying-on-you-it-depends/
+- 방송사 뉴스 콘텐츠 AI 학습 소송 및 AI 저작권 협의체: https://news.sbs.co.kr/news/endPage.do?news_id=N1006299929
+- 방송사 뉴스 콘텐츠 AI 학습 소송 및 AI 저작권 협의체: https://news.sbs.co.kr/news/endPage.do?news_id=N1007588175
+- 방송사 뉴스 콘텐츠 AI 학습 소송 및 AI 저작권 협의체: https://news.sbs.co.kr/news/endPage.do?news_id=N1007779126
+- 국가생명윤리정책원 개인정보·생명윤리 자료: https://nibp.kr/page/portal701
+- Roach Motel 다크패턴 개념: https://old.deceptive.design/roach_motel/
+- NeurIPS 2022 데이터셋·벤치마크 논문: https://papers.nips.cc/paper_files/paper/2022/file/a1859debfb3b59d094f3504d5ebb6c25-Paper-Datasets_and_Benchmarks.pdf
+- 딥페이크의 프라이버시·민주주의·국가안보 위험 논문: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3213954
+- 개인정보 자기관리와 동의 역설 논문: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=534622
+- “숨길 것이 없다” 프라이버시 논증 비판 논문: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=998565
+- Google 교차기기 추적 특허 문서: https://patentimages.storage.googleapis.com/77/1a/f7/2a8b3da9f5c73f/WO2012001651A1.pdf
+- Google 광고 기술 정책: https://policies.google.com/technologies/ads?hl=en-US
+- Instagram 개인정보 처리방침: https://privacycenter.instagram.com/policy/
+- UC Berkeley 센서 프라이버시 연구 자료: https://ptolemy.berkeley.edu/projects/truststc/pubs/843.html
+- UC Berkeley 센서 보안 연구 자료: https://ptolemy.berkeley.edu/projects/truststc/pubs/844.html
+- 개인정보 처리방침 가독성 문제 해설: https://readable.com/blog/privacy-policies-are-a-disaster/
+- CSIRO 비식별화·프라이버시 연구 논문: https://research.csiro.au/ng/wp-content/uploads/sites/106/2016/08/paper-1.pdf
+- Google Search Console 도구: https://research.google.com/colaboratory/faq.html
+- Google Assistant 안전·개인정보 설명: https://safety.google/intl/en/products/assistant/
+- Fawkes 얼굴 인식 회피 도구: https://sandlab.cs.uchicago.edu/
+- Fawkes 얼굴 인식 회피 도구: https://sandlab.cs.uchicago.edu/glaze/index.html
+- YES24 독서노트 도서 정보: https://sarak.yes24.com/reading-note/book/74031339
+- KISA SEED 암호 알고리즘 정보: https://seed.kisa.or.kr/kisa/algorithm/EgovSeedInfo.do
+- Stable Diffusion 공개 출시 발표: https://stability.ai/news/stable-diffusion-public-release
+- 개인정보 처리방침 읽기 시간 연구 논문: https://storage.ghost.io/c/d5/17/d517bf5e-0944-433c-a10e-1dfe572602c5/content/files/bitstream/handle/1811/72839/isjlp_v4n3_543.pdf
+- Apple 사진 위치 메타데이터 관리 도움말: https://support.apple.com/en-gb/guide/personal-safety/ips0d7a5df82/web
+- Apple 스크린타임 앱 내 구입 차단 도움말: https://support.apple.com/en-us/102470
+- Apple iOS 18 업데이트 내역: https://support.apple.com/en-us/121161
+- Apple Preview PDF·이미지 보기 도움말: https://support.apple.com/guide/preview/view-pdfs-and-images-prvw11470/mac
+- iPhone 사진·비디오 정보 확인 도움말: https://support.apple.com/ko-kr/guide/iphone/iph0edb9c18f/ios
+- Safari 공식 지원 페이지: https://support.apple.com/safari
+- Android 광고 안전용 Google Play 서비스 도움말: https://support.google.com/android/answer/12461628
+- Google Authorized Buyers 실시간 입찰 개요: https://support.google.com/authorizedbuyers/answer/6138000
+- Chrome 공식 도움말 센터: https://support.google.com/chrome/
+- Chrome 시작 페이지·홈페이지 설정 도움말: https://support.google.com/chrome/answer/95314?co=GENIE.Platform%3DDesktop&hl=en
+- Google Play 광고 ID 개발자 정책 도움말: https://support.google.com/googleplay/android-developer/answer/6048248
+- Android 앱 권한 변경 도움말: https://support.google.com/googleplay/answer/9431959
+- Google Maps 타임라인 관리 도움말: https://support.google.com/maps/answer/6258979
+- Microsoft Edge 지원 문서: https://support.microsoft.com/en-us/edge
+- 카카오 광고 제작 가이드: https://t1.daumcdn.net/biz/DM/%EC%B9%B4%EC%B9%B4%EC%98%A4%EA%B4%91%EA%B3%A0%20%EC%A0%9C%EC%9E%91%EA%B0%80%EC%9D%B4%EB%93%9C_Guide_ver0.1_20180516.pdf
+- Cornell 생성형 AI와 학업윤리 가이드: https://teaching.cornell.edu/generative-artificial-intelligence/academic-integrity-and-ai
+- Chevrolet 딜러십 챗봇 프롬프트 인젝션 사례: https://tech.yahoo.com/ai/articles/car-dealership-added-ai-chatbot-215609452.html
+- FaceApp 신경망 얼굴 편집 앱 보도: https://techcrunch.com/2017/02/08/faceapp-uses-neural-networks-for-photorealistic-selfie-tweaks/
+- 개인정보 처리방침 읽기 소요 시간 TIME 보도: https://techland.time.com/2012/03/06/youd-need-76-work-days-to-read-all-your-privacy-policies-each-year/
+- 워싱턴대 Tech Policy Lab 프라이버시 연구 논문: https://techpolicylab.uw.edu/wp-content/uploads/2026/02/ssrn-2929643.pdf
+- Target 임신 예측 마케팅 사례 보도: https://time.com/archive/7236976/how-target-knew-a-high-school-girl-was-pregnant-before-her-parents/
+- 북한 라자루스 보안인증 SW·언론사 해킹 보도: https://v.daum.net/v/20230418120102998
+- KT AI 보이스피싱 탐지서비스 보도: https://v.daum.net/v/20250729120212121
+- 대통령 얼굴 합성 AI 투자 사기 영상 수사 보도: https://v.daum.net/v/20251014151453282
+- 이루다 개인정보 무단 이용 손해배상 판결 보도: https://v.daum.net/v/3pqEmMrR0s
+- 서울대 딥페이크 사건 명칭 비판 보도: https://v.daum.net/v/p8bFPC3IwK?f=p
+- 인하대 텔레그램 딥페이크 성범죄 보도: https://v.daum.net/v/qCG0gqf5dH?f=p
+- Bruce Schneier Click Here to Kill Everybody 도서 정보: https://wwnorton.com/books/click-here-to-kill-everybody
+- 아주프레스 카카오페이·알리페이 개인정보 제공 보도: https://www.ajupress.com/view/20240813150606612
+- Britannica 스테가노그래피 설명: https://www.britannica.com/technology/steganography
+- CISA 사회공학·피싱 방지 안내: https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks
+- CISA 진짜와 가짜 구별 교육 자료: https://www.cisa.gov/resources-tools/resources/resilience-series-graphic-novel-real-fake
+- CISA 생성형 AI 위험 고려사항 자료: https://www.cisa.gov/resources-tools/resources/risk-considerations-generative-ai
+- 칼 뉴포트 디지털 정리 실천법 보도: https://www.cnbc.com/2019/04/09/cal-newport-a-digital-declutter-can-help-you-reduce-smartphone-time.html
+- Coded Bias 출연진 정보: https://www.codedbias.com/cast
+- 미국 상원 데이터 브로커 조사 보고서: https://www.commerce.senate.gov/services/files/0d2b3642-6221-4888-a631-08f2f255b577
+- New York Times v. Microsoft/OpenAI 소송 기록: https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/
+- PIPC·법무부 Google/Meta 맞춤형 광고 제재소송 승소 보도자료 PDF: https://www.cppb.go.kr/bbs/moj_eng/49/477160/download.do
+- 개인정보보호위원회 Google·Meta 맞춤형 광고 제재 자료: https://www.dataguidance.com/sites/default/files/220915_jogan_gaeinjeongbowi_gugeulgwa_metayi_gaeinjeongbo_bulbeob_sujib_jejaejosa1gwa.pdf
+- Roach Motel 다크패턴 유형: https://www.deceptive.design/types/roach-motel
+- 이루다 개인정보 활용 논란: https://www.donga.com/news/article/all/20210428/106662670/1
+- 쿠팡 3,370만 명 개인정보 유출 민관합동조사단 보도: https://www.donga.com/news/It/article/all/20251130/132868289/1
+- 공인인증서 폐지·전자서명법 개정 보도: https://www.donga.com/news/Politics/article/all/20200520/101142291/1
+- 서울대 딥페이크 음란물 유포 사건 보도: https://www.donga.com/news/Society/article/all/20240522/125045836/1
+- 카카오 오픈채팅 개인정보 유출 과징금 보도: https://www.donga.com/news/Society/article/all/20240523/125081455/1
+- 동서대학교 생성형 AI 이용 가이드라인: https://www.dongseo.ac.kr/kr/index.php?pCode=guide_line01
+- EFF 이메일 지지자 기록: https://www.eff.org/deeplinks/2016/03/blast-past-effs-first-email-supporters
+- EFF 프라이버시 자료 - privacy badger: https://www.eff.org/pages/privacy-badger
+- EFF HTTPS Everywhere 도구: https://www.eff.org/uk/https-everywhere?sourcePath=httpseverywhere
+- EFF Behind the One-Way Mirror 보고서: https://www.eff.org/wp/behind-the-one-way-mirror
+- Meta 비즈니스 픽셀 도움말: https://www.facebook.com/business/help/331612538028890
+- Meta 비즈니스 맞춤 타깃 도움말: https://www.facebook.com/business/help/744354708981227
+- Facebook 개인정보 설정 도움말: https://www.facebook.com/help/1224342157705160
+- Meta/Facebook 공식 약관·정책: https://www.facebook.com/privacy/policies/uso/
+- FCC AI 생성 음성 로보콜 금지 결정: https://www.fcc.gov/document/fcc-makes-ai-generated-voices-robocalls-illegal
+- 파이낸셜뉴스 딥페이크·음성복제 보도: https://www.fnnews.com/ampNews/202310261623308014
+- 파이낸셜뉴스 AI 보이스피싱 보도: https://www.fnnews.com/ampNews/202402170930453920
+- 파이낸셜뉴스 딥페이크 성범죄 보도: https://www.fnnews.com/news/202408310911041868
+- 파이낸셜뉴스 서울대 딥페이크 사건 판결 보도: https://www.fnnews.com/news/202410301431055257
+- 파이낸셜뉴스 AI·개인정보 보도: https://www.fnnews.com/news/202503191830096255
+- 공정거래위원회 다크패턴 소비자피해주의보: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=42834
+- FTC 온라인 광고·마케팅 법규 안내: https://www.ftc.gov/business-guidance/resources/advertising-marketing-internet-rules-road
+- FTC 기업용 개인정보 보호 가이드: https://www.ftc.gov/business-guidance/resources/protecting-personal-information-guide-business
+- FTC 중소기업 피싱 대응 안내: https://www.ftc.gov/business-guidance/small-businesses/cybersecurity/phishing
+- FTC Cambridge Analytica 개인정보 수집 기만 행위 최종명령 보도자료: https://www.ftc.gov/news-events/news/press-releases/2019/12/ftc-issues-opinion-order-against-cambridge-analytica-deceiving-consumers-about-collection-facebook
+- FTC GoldenShores 손전등 앱 기만행위 제재 보도자료: https://www.ftc.gov/node/48269
+- FTC 모바일 개인정보 고지 투명성 보고서: https://www.ftc.gov/reports/mobile-privacy-disclosures-building-trust-through-transparency-federal-trade-commission-staff-report
+- FTC GoldenShores 손전등 앱 개인정보 침해 소장: https://www.ftc.gov/sites/default/files/documents/cases/131205goldenshorescmpt.pdf
+- LSB 이미지 스테가노그래피 설명: https://www.geeksforgeeks.org/computer-graphics/lsb-based-image-steganography-using-matlab/
+- Google 검색 서비스: https://www.google.com
+- Google Assistant 개인정보 소송 장문 통지문: https://www.googleassistantprivacylitigation.com/assets/documents/In%20re%20Google%20Assistant%20Long%20Form%20Notice_Final.pdf
+- Jordan Peele 오바마 딥페이크 영상 보도: https://www.gq.com/story/jordan-peele-made-a-fake-obama-video-to-prove-how-easily-conned-we-are
+- 디지털 기록 기반 민감 성향 예측 연구: https://www.gsb.stanford.edu/faculty-research/publications/private-traits-attributes-are-predictable-digital-records-human
+- 한국경제 AI 음성복제 보도: https://www.hankyung.com/article/2023041866951
+- Google Assistant 개인정보 소송 법원 문서: https://www.heise.de/downloads/18/5/0/1/6/7/9/5/gov.uscourts.cand.345331.549.0.pdf
+- 미국 HHS HIPAA Privacy Rule: https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html
+- Furious 7 디지털 배우 재현 보도: https://www.hollywoodreporter.com/movies/movie-news/furious-7-filmmakers-faced-a-785903/
+- Tristan Harris 인물 소개: https://www.humanetech.com/team/tristan-harris
+- IAB OpenRTB 가이드라인: https://www.iab.com/guidelines/openrtb/
+- OpenRTB API Specification 2.5 문서: https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf
+- IBM 데이터 유출 비용 보고서: https://www.ibm.com/reports/data-breach
+- ICCL 미국·유럽 실시간 입찰 데이터 방송 규모 보고서: https://www.iccl.ie/digital-data/iccl-report-on-the-scale-of-real-time-bidding-data-broadcasts-in-the-u-s-and-europe/
+- 인천연구원 데이터 브로커 보고서: https://www.ii.re.kr/base/linked/report/preview?atchSeq=1&boardNo=15768&div=A1&projcd=1023GH0043&seq=3
+- 일요신문 개인정보·AI 보도: https://www.ilyo.co.kr/?ac=article_view&entry_id=486732
+- IMDb The Social Dilemma 작품 정보: https://www.imdb.com/title/tt2084953/
+- AI 면접 배경 책장 효과 보도: https://www.inverse.com/input/culture/a-bookshelf-in-your-job-screening-video-makes-you-more-hirable-to-ai
+- ElevenLabs 기업가치 및 투자 보도: https://www.investing.com/news/company-news/elevenlabs-triples-valuation-to-11-billion-in-new-funding-round-93CH-4485766
+- IVPN 앱 오픈소스 공개 정책: https://www.ivpn.net/en/apps-open-source/
+- 한국소비자원 개인정보 소비자 피해 자료: https://www.kca.go.kr/eng/sub.do?menukey=6007&mode=view&no=1003607319&page=3
+- 경향신문 개인정보·AI 보도: https://www.khan.co.kr/article/202406061133001
+- 경향신문 AI·디지털 범죄 보도: https://www.khan.co.kr/article/202508160700021
+- 한국형사·법무정책연구원 딥페이크 범죄 자료: https://www.kicj.re.kr/library/search/detail/CATTOZ000000073964
+- 한국체육대학교 AI 교육 가이드: https://www.knsu.ac.kr/ctl/edu/ai-edu.do
+- 프라이버시와 인터넷 연구자료 저장소: https://www.lakeforest.edu/academics/majors-and-minors/public-policy/public-policy-analysis-challenge/2022-2023-challenge-privacy-and-the-internet/research-repository-2023
+- 정보통신망법 제44조의2 임시조치 헌재 결정: https://www.law.go.kr/detcInfoP.do?detcSeq=162177&vSct=2016%ED%97%8C%EB%A7%88275
+- 개인정보 보호법 본문: https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20251002&lsiSeq=270351&urlMode=lsInfoP
+- 개인정보 보호법 제75조 과태료: https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=900079006
+- 개인정보 보호법 제71~73조 벌칙: https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=900079259
+- 개인정보 보호법 시행령 제41조 개인정보 열람절차: https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=900081146
+- 성폭력방지 및 피해자보호 등에 관한 법률 PDF: https://www.law.go.kr/LSW/lsPdfPrint.do?ancYnChk=0&bylChaChk=N&efGubun=Y&efYd=20240419&joAllCheck=Y&joEfOutPutYn=on&lsiSeq=250027&mokChaChk=N
+- 남녀고용평등과 일·가정 양립 지원에 관한 법률 시행규칙 제정·개정이유: https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010202&lsId=006909&lsRvsGubun=all
+- 인공지능기본법 조문: https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법
+- LG 모바일 사업 종료 발표: https://www.lgnewsroom.com/2021/04/lg-to-close-mobile-phone-business-worldwide/
+- Simon Willison LLM 팟캐스트 인터뷰: https://www.listennotes.com/podcasts/teaching-python/episode-150-llms-with-simon-N_hL0areGHJ/
+- 데이터 브로커 산업 학술 논문: https://www.mdpi.com/1424-8220/19/16/3622
+- 데이터 브로커 산업 학술 논문: https://www.mdpi.com/2227-9709/9/3/54
+- Microsoft Edge InPrivate 브라우징 기능: https://www.microsoft.com/en-us/edge/features/inPrivate?form=MT0160
+- 매일경제 AI·프라이버시 보도: https://www.mk.co.kr/news/it/11934180
+- 과학기술정보통신부 AI 정책 보도자료: https://www.msit.go.kr/bbs/view.do?sCode=user&mId=113&mPid=112&pageIndex=&bbsSeqNo=94&nttSeqNo=3185361
+- 머니투데이 AI·개인정보 보도: https://www.mt.co.kr/industry/2024/07/01/2024070112372281103
+- NDTV Profit 누디파이 앱 보도: https://www.ndtvprofit.com/business/amid-groks-nudity-case-nudify-apps-on-apple-app-store-google-play-making-millions-report-10897921/amp/1
+- 중앙선거관리위원회 딥페이크 선거 보도자료: https://www.nec.go.kr/site/nec/ex/bbs/View.do?bcIdx=232430&cbIdx=1090
+- Netflix The Social Dilemma 작품 정보: https://www.netflix.com/title/81254224
+- 뉴스아시아 AI·개인정보 보도: https://www.newsasia.kr/news/article.html?no=309952
+- 뉴시스 AI 음성복제 범죄 보도: https://www.newsis.com/view/NISX20231026_0002498140
+- 뉴시스 AI·개인정보 보도: https://www.newsis.com/view/NISX20250424_0003151949
+- 뉴시스 AI 딥페이크 대응 보도: https://www.newsis.com/view/NISX20260121_0003484769
+- 뉴스핌 AI·개인정보 보도: https://www.newspim.com/news/view/20250718000536
+- NIST AI 위험관리 프레임워크: https://www.nist.gov/itl/ai-risk-management-framework
+- NIST 스테가노그래피 설명: https://www.nist.gov/itl/ssd/software-quality-group/steganography
+- 청소년 개인정보·디지털 이용 관련 연구자료: https://www.nypi.re.kr/board/view?bbsId=BOARD00023&regNo=7fIG6hZTlU
+- 낸시 펠로시 조작 영상 NYT 보도: https://www.nytimes.com/2019/06/11/us/politics/nancy-pelosi-video.html
+- OECD AI 사고·위험 미디어 보고 동향 보고서: https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/trends-in-ai-incidents-and-hazards-reported-by-the-media_7c824ca9/4f5ff43c-en.pdf
+- OECD 다크패턴 보고서: https://www.oecd.org/en/publications/dark-commercial-patterns_44f5e846-en.html
+- 국무조정실 보이스피싱 범정부 TF 2024년 중점 대응 방향 보도자료 PDF: https://www.opm.go.kr/opm/news/press-release.do?articleNo=156117&attachNo=140907&mode=download
+- Oracle Advertising 종료 FAQ: https://www.oracle.com/contracts/docs/oracle-advertising-end-of-life-faqs.pdf?download=false
+- 개인정보위 인터넷 자기게시물 접근배제 요청권 가이드라인: https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=7047
+- 개인정보위 이루다 개발사 스캐터랩 제재 보도자료: https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=7298
+- 프레시안 보도: https://www.pressian.com/pages/articles/40749
+- 개인정보 포털 개인정보 유출 신고 안내: https://www.privacy.go.kr/front/contents/cntntsView.do?contsNo=275
+- 개인정보 포털 개인정보 분쟁조정 안내: https://www.privacy.go.kr/front/contents/cntntsView.do?contsNo=344
+- 개인정보 포털 개인정보 손해배상제도 안내: https://www.privacy.go.kr/front/contents/cntntsView.do?contsNo=376
+- 쇼샤나 주보프 감시 자본주의 도서 정보: https://www.publicaffairsbooks.com/titles/shoshana-zuboff/the-age-of-surveillance-capitalism/9781610395700/
+- 암호화 수출 규제 해설: https://www.reedsmith.com/en/perspectives/2000/01/new-export-regulations-on-encryption
+- Resemble AI 음성 합성 제품: https://www.resemble.ai/products
+- Science 컴퓨터 기반 성격 판단 연구 논문: https://www.science.org/doi/10.1126/science.1256297
+- ScienceDirect AI·프라이버시 연구 논문: https://www.sciencedirect.com/science/article/pii/S0040162523004742
+- ScienceDirect 정보보안·프라이버시 연구 논문: https://www.sciencedirect.com/science/article/pii/S0167404818303031
+- 세계일보 AI 음성복제 보도: https://www.segye.com/newsView/20230402513298
+- 서울신문 딥페이크 범죄 보도: https://www.seoul.co.kr/news/society/2024/04/01/20240401500181
+- Facebook 키보드 감정 추론 특허 보도: https://www.silicon.de/41650189/facebook-erhaelt-patent-auf-erkennung-der-gefuehlslage-via-tastatureingabe/amp
+- SK쉴더스 보안 트렌드 자료: https://www.skshieldus.com/blog-security/security-trend-idx-16
+- Sony 콘텐츠 출처 인증 카메라 기능: https://www.sony.net/Products/di/en-us/ca_c3p/
+- 무료 서비스와 개인정보 거래 비판 글: https://www.techdirt.com/2012/12/20/stop-saying-if-youre-not-paying-youre-product/
+- 누디파이 앱스토어 유통 조사: https://www.techtransparencyproject.org/articles/nudify-apps-widely-available-in-apple-and-google-app-stores
+- 쇼샤나 주보프 감시 자본주의 인터뷰: https://www.theguardian.com/books/2019/oct/04/shoshana-zuboff-surveillance-capitalism-assault-human-automomy-digital-privacy
+- 협성대학교 생성형 AI 활용 안내: https://www.uhs.ac.kr/uhs/4666/subview.do
+- USENIX Security 2023 Glaze 논문 발표: https://www.usenix.org/conference/usenixsecurity23/presentation/shan
+- VRT Tim Verheyden 음성비서 녹음 보도자 페이지: https://www.vrt.be/vrtnws/en/tag/tim-verheyden/
+- 낸시 펠로시 조작 영상 확산 보도: https://www.washingtonpost.com/technology/2019/05/23/faked-pelosi-videos-slowed-make-her-appear-drunk-spread-across-social-media/
+- 영화 『Furious 7』 VFX 제작 사례: https://www.wetafx.co.nz/films/filmography/furious-7/
+- 유발 하라리·트리스탄 해리스 AI 대담: https://www.wired.com/story/artificial-intelligence-yuval-noah-harari-tristan-harris/
+- 여성신문 이루다 개인정보 활용 논란 보도: https://www.womennews.co.kr/news/articleView.html?idxno=210978
+- YES24 프라이버시 도서 정보: https://www.yes24.com/Product/Goods/49866464
+- YES24 AI·보안 도서 정보: https://www.yes24.com/product/goods/99476695
+- 청년일보 AI·개인정보 보도: https://www.youthdaily.co.kr/news/article.html?no=138280
+- Sam Altman ChatGPT 출시 트윗: https://x.com/sama/status/1599668808285028353
+- ZDNet Korea AI·개인정보 보도: https://zdnet.co.kr/view/?no=20241113150346
